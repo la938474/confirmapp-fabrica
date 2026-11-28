@@ -1,10 +1,21 @@
 {
- "leido": "2026-11-28T19:11:37+00:00",
+ "leido": "2026-11-28T20:07:17+00:00",
  "resumen": {
-  "pendientes_por_publicar": 23,
+  "pendientes_por_publicar": 22,
   "comentarios_7_dias": 1,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-22-dental-sinvscon-pro",
+    "giro": "dental",
+    "gancho": "¿Cuál consultorio eres tú? Sin vs con Confirmapp",
+    "fecha": "2026-11-28",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-22-tutorial-bodas",
     "giro": "bodas",
@@ -32,7 +43,7 @@
     "giro": "dental",
     "gancho": "Mismo paciente. Misma cita. Sin vs con Confirmapp",
     "fecha": "2026-11-27",
-    "vistas": 4,
+    "vistas": 5,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
