@@ -1,10 +1,21 @@
 {
- "leido": "2026-11-29T14:59:46+00:00",
+ "leido": "2026-11-29T15:59:41+00:00",
  "resumen": {
-  "pendientes_por_publicar": 21,
+  "pendientes_por_publicar": 20,
   "comentarios_7_dias": 1,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-23-barberia-antes-despues",
+    "giro": "barberia",
+    "gancho": "Antes: cortabas con una mano y contestabas WhatsApp con la otra",
+    "fecha": "2026-11-29",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-22-dental-sillon-vacio",
     "giro": "dental",
@@ -32,7 +43,7 @@
     "giro": "bodas",
     "gancho": "¿Te casas? Así se usa Confirmapp Bodas en 4 pasos",
     "fecha": "2026-11-28",
-    "vistas": 5,
+    "vistas": 6,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
