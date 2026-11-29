@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif}
+.bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,var(--c1),var(--c2) 75%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(#ffffff1f 3px,transparent 3px);background-size:54px 54px;mask-image:radial-gradient(circle at 50% 50%,transparent 33%,#000 60%)}
+.ring{position:absolute;left:50%;top:50%;width:820px;height:820px;transform:translate(-50%,-50%);border-radius:50%;border:14px solid #ffffff55}
+.cir{position:absolute;left:50%;top:50%;width:700px;height:700px;transform:translate(-50%,-50%);border-radius:50%;
+ background:radial-gradient(circle at 35% 30%,#ffffff55,#ffffff14 60%);border:6px solid #ffffff88;box-shadow:0 30px 80px #0005, inset 0 -20px 50px #0002;display:grid;place-items:center}
+.e{font-size:380px;line-height:1;filter:drop-shadow(0 20px 30px #0004)}
+.ok{position:absolute;left:calc(50% + 190px);top:calc(50% + 190px);width:150px;height:150px;border-radius:50%;background:#40c057;border:10px solid #fff;display:grid;place-items:center;color:#fff;font-size:90px;font-weight:900;box-shadow:0 10px 30px #0005}
+</style></head><body><div class="bg"></div><div class="dots"></div><div class="ring"></div><div class="cir"><div class="e" id="e"></div></div><div class="ok">✓</div>
+<script>const q=new URLSearchParams(location.search);document.body.style.setProperty('--c1',q.get('c1'));document.body.style.setProperty('--c2',q.get('c2'));document.getElementById('e').textContent=q.get('e');</script></body></html>

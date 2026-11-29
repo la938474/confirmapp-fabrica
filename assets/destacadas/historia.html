@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#fff}
+.bg{position:absolute;inset:0;background:linear-gradient(165deg,var(--c1) 0%,var(--c2) 55%,#0b1226 100%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(#ffffff18 3px,transparent 3px);background-size:54px 54px}
+.w{position:absolute;inset:0;padding:170px 80px 0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.cir{width:300px;height:300px;border-radius:50%;background:#ffffff2e;border:6px solid #ffffff88;display:grid;place-items:center;font-size:170px;box-shadow:0 20px 50px #0004}
+.k{margin-top:46px;font-size:40px;font-weight:800;letter-spacing:6px;opacity:.85}
+h1{font-size:92px;line-height:1.05;font-weight:900;margin-top:14px}
+h1{text-shadow:0 4px 14px #0007}h1 span{color:#ffd43b;text-shadow:0 0 2px #000a,0 4px 14px #000a}
+.l{margin-top:48px;width:100%;display:flex;flex-direction:column;gap:22px}
+.r{display:flex;align-items:center;gap:28px;background:#ffffff1f;border:2px solid #ffffff30;border-radius:34px;padding:30px 36px;text-align:left;font-size:40px;font-weight:700;backdrop-filter:blur(4px)}
+.r i{font-style:normal;font-size:62px}.r small{display:block;font-size:30px;font-weight:500;opacity:.85;margin-top:4px}
+.cta{position:absolute;left:80px;right:80px;bottom:150px;background:#fff;color:#0b1226;border-radius:40px;padding:36px;text-align:center;box-shadow:0 20px 50px #0005}
+.cta b{display:block;font-size:56px;font-weight:900}.cta span{font-size:38px;font-weight:700;color:#1d5fd6}
+</style></head><body><div class="bg"></div><div class="dots"></div>
+<div class="w"><div class="cir" id="e"></div><div class="k">CONFIRMAPP PARA</div><h1 id="t"></h1>
+<div class="l">
+ <div class="r"><i>🤖</i><div>Autochat WhatsApp IA<small>Contesta y agenda citas por ti, 24/7</small></div></div>
+ <div class="r"><i>🔗</i><div>Autoagenda<small>Tus <span class="cl"></span> eligen su horario libre</small></div></div>
+ <div class="r"><i>✅</i><div>Confirmación por WhatsApp<small>Un día antes confirman con un toque</small></div></div>
+ <div class="r"><i>🎁</i><div>Tarjeta de lealtad<small>Juntan sellos en su celular</small></div></div>
+</div></div>
+<div class="cta"><b>7 días gratis, sin tarjeta</b><span>confirmapp.com.mx</span></div>
+<script>const q=new URLSearchParams(location.search),$=id=>document.getElementById(id);
+document.body.style.setProperty('--c1',q.get('c1'));document.body.style.setProperty('--c2',q.get('c2'));
+$('e').textContent=q.get('e');$('t').innerHTML=q.get('t');document.querySelectorAll('.cl').forEach(x=>x.textContent=q.get('cl'));</script></body></html>

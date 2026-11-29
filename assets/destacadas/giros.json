@@ -1,0 +1,19 @@
+[
+ ["empieza","Empieza aquí","📲","#1d5fd6","#0b1226","cualquier negocio con citas","clientes"],
+ ["dental","Dental","🦷","#12b886","#087f5b","dentistas","pacientes"],
+ ["ortodoncia","Ortodoncia","😁","#15aabf","#0b7285","ortodoncistas y especialistas","pacientes"],
+ ["medico","Médicos","🩺","#339af0","#1864ab","consultorios médicos","pacientes"],
+ ["psicologia","Psicólogos","🧠","#845ef7","#5f3dc4","psicólogos","pacientes"],
+ ["nutricion","Nutrición","🥗","#82c91e","#5c940d","nutriólogos","pacientes"],
+ ["barberia","Barbería","💈","#e03131","#1b2a4a","barberías","clientes"],
+ ["salon","Estilistas","✂️","#f06595","#a61e4d","salones de belleza","clientas"],
+ ["unas","Uñas","💅","#cc5de8","#862e9c","estudios de uñas","clientas"],
+ ["spa","Spa","💆","#d4a373","#8a5a2b","spas","clientes"],
+ ["tatuaje","Tatuajes","✒️","#495057","#121417","estudios de tatuaje","clientes"],
+ ["canina","Est. canina","🐶","#fcc419","#e67700","estéticas caninas","clientes"],
+ ["veterinaria","Veterinaria","🐾","#ff922b","#c2410c","veterinarias","clientes"],
+ ["entrenador","Entrenador","🏋️","#ff6b6b","#c92a2a","entrenadores","clientes"],
+ ["tutor","Tutores","📚","#4c6ef5","#2b3a9e","maestros y tutores","alumnos"],
+ ["consultor","Consultores","💼","#868e96","#343a40","consultores, abogados y contadores","clientes"],
+ ["bodas","Bodas","🔔","#e9c46a","#9c6b1c","bodas y eventos","clientes"]
+]
