@@ -278,5 +278,133 @@
   "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu veterinaria",
   "formato": "app-en-vivo",
   "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-barberia",
+  "fecha": "2026-11-30",
+  "giro": "barberia",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para barberías)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-canina",
+  "fecha": "2026-11-30",
+  "giro": "canina",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para estéticas caninas)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-consultor",
+  "fecha": "2026-11-30",
+  "giro": "consultor",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para consultores, abogados y contadores)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-dental",
+  "fecha": "2026-11-30",
+  "giro": "dental",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para dentistas)",
+  "formato": "confi",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-entrenador",
+  "fecha": "2026-11-30",
+  "giro": "entrenador",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para entrenadores)",
+  "formato": "confi",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-especialista-dental",
+  "fecha": "2026-11-30",
+  "giro": "especialista_dental",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para ortodoncistas y especialistas dentales)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-medico",
+  "fecha": "2026-11-30",
+  "giro": "medico",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para consultorios médicos)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-nutricion",
+  "fecha": "2026-11-30",
+  "giro": "nutricion",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para nutriólogos)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-otro",
+  "fecha": "2026-11-30",
+  "giro": "otro",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para cualquier negocio con citas)",
+  "formato": "confi",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-psicologia",
+  "fecha": "2026-11-30",
+  "giro": "psicologia",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para psicólogos)",
+  "formato": "confi",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-salon",
+  "fecha": "2026-11-30",
+  "giro": "salon",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para salones de belleza)",
+  "formato": "confi",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-spa",
+  "fecha": "2026-11-30",
+  "giro": "spa",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para spas)",
+  "formato": "confi",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-tatuaje",
+  "fecha": "2026-11-30",
+  "giro": "tatuaje",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para estudios de tatuaje)",
+  "formato": "confi",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-confi-tutor",
+  "fecha": "2026-11-30",
+  "giro": "tutor",
+  "gancho": "11:47 p. m. Te escribe un alumno… (Confi para maestros y tutores)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-unas",
+  "fecha": "2026-11-30",
+  "giro": "unas",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para estudios de uñas)",
+  "formato": "confi",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-confi-veterinaria",
+  "fecha": "2026-11-30",
+  "giro": "veterinaria",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para veterinarias)",
+  "formato": "confi",
+  "voz": "alex_grave"
  }
 ]

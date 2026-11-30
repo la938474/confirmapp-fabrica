@@ -1,0 +1,308 @@
+[
+ {
+  "id": "confi-otro",
+  "giro": "otro",
+  "voz": "alex_grave",
+  "quien": "un cliente",
+  "cliente": "Carlos Méndez",
+  "servicio": "tu cita",
+  "emoji": "💬",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para cualquier negocio con citas)",
+  "texto": "Agenda de citas por WhatsApp para cualquier negocio con citas 💬 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprendedores #pymesmexico #agendadigital #citasporwhatsapp #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un cliente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, aunque sea de noche, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu negocio. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ],
+  "negocio": "Tu negocio",
+  "traje": ""
+ },
+ {
+  "id": "confi-medico",
+  "giro": "medico",
+  "voz": "dora_brillante",
+  "quien": "un paciente",
+  "cliente": "Carlos Méndez",
+  "servicio": "una consulta",
+  "emoji": "🩺",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para consultorios médicos)",
+  "texto": "Agenda de citas por WhatsApp para consultorios médicos 🩺 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprendedores #medico #consultorio #cdmx #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un paciente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú descansas para la consulta de mañana, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu consultorio. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-dental",
+  "giro": "dental",
+  "voz": "alex_grave",
+  "quien": "un paciente",
+  "cliente": "Carlos Méndez",
+  "servicio": "una limpieza",
+  "emoji": "🦷",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para dentistas)",
+  "texto": "Agenda de citas por WhatsApp para dentistas 🦷 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#negociosmexico #dentista #odontologia #monterrey #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un paciente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, y tu sillón no se queda vacío, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu consultorio dental. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-especialista-dental",
+  "giro": "especialista_dental",
+  "voz": "dora_brillante",
+  "quien": "un paciente",
+  "cliente": "Carlos Méndez",
+  "servicio": "una valoración de ortodoncia",
+  "emoji": "😁",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para ortodoncistas y especialistas dentales)",
+  "texto": "Agenda de citas por WhatsApp para ortodoncistas y especialistas dentales 😁 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#pymesmexico #ortodoncia #odontologia #guadalajara #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un paciente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, y cuida cada ajuste de tus pacientes, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu clínica. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-psicologia",
+  "giro": "psicologia",
+  "voz": "alex_grave",
+  "quien": "un paciente",
+  "cliente": "Carlos Méndez",
+  "servicio": "una sesión",
+  "emoji": "🧠",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para psicólogos)",
+  "texto": "Agenda de citas por WhatsApp para psicólogos 🧠 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprenderenmexico #psicologia #terapia #mexico #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un paciente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, con calma y discreción, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu consulta. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-nutricion",
+  "giro": "nutricion",
+  "voz": "dora_brillante",
+  "quien": "un paciente",
+  "cliente": "Carlos Méndez",
+  "servicio": "una consulta de nutrición",
+  "emoji": "🥗",
+  "gancho": "11:47 p. m. Te escribe un paciente… (Confi para nutriólogos)",
+  "texto": "Agenda de citas por WhatsApp para nutriólogos 🥗 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#tipsdenegocio #nutricion #nutriologo #monterrey #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un paciente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, para que nadie falte a su seguimiento, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu consultorio de nutrición. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-salon",
+  "giro": "salon",
+  "voz": "alex_grave",
+  "quien": "una clienta",
+  "cliente": "Mariana Ruiz",
+  "servicio": "corte y tinte",
+  "emoji": "💇‍♀️",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para salones de belleza)",
+  "texto": "Agenda de citas por WhatsApp para salones de belleza 💇‍♀️ Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprendedores #salondebelleza #estilista #guadalajara #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe una clienta.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú terminas un tinte, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu salón. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-unas",
+  "giro": "unas",
+  "voz": "dora_brillante",
+  "quien": "una clienta",
+  "cliente": "Mariana Ruiz",
+  "servicio": "uñas acrílicas",
+  "emoji": "💅",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para estudios de uñas)",
+  "texto": "Agenda de citas por WhatsApp para estudios de uñas 💅 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#negociosmexico #unas #nailart #cdmx #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe una clienta.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, sin que se te arruine el esmalte, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu estudio de uñas. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-spa",
+  "giro": "spa",
+  "voz": "alex_grave",
+  "quien": "una clienta",
+  "cliente": "Mariana Ruiz",
+  "servicio": "un masaje relajante",
+  "emoji": "🧖‍♀️",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para spas)",
+  "texto": "Agenda de citas por WhatsApp para spas 🧖‍♀️ Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#pymesmexico #spa #masajes #mexico #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe una clienta.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, sin romper la calma de tu spa, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu spa. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-barberia",
+  "giro": "barberia",
+  "voz": "dora_brillante",
+  "quien": "un cliente",
+  "cliente": "Carlos Méndez",
+  "servicio": "corte y barba",
+  "emoji": "💈",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para barberías)",
+  "texto": "Agenda de citas por WhatsApp para barberías 💈 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprenderenmexico #barberia #barbershop #monterrey #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un cliente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú terminas un fade, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu barbería. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-tatuaje",
+  "giro": "tatuaje",
+  "voz": "alex_grave",
+  "quien": "un cliente",
+  "cliente": "Carlos Méndez",
+  "servicio": "una sesión de tatuaje",
+  "emoji": "✒️",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para estudios de tatuaje)",
+  "texto": "Agenda de citas por WhatsApp para estudios de tatuaje ✒️ Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#tipsdenegocio #tatuajes #tattoo #cdmx #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un cliente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú sigues tatuando, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu estudio. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-canina",
+  "giro": "canina",
+  "voz": "dora_brillante",
+  "quien": "una clienta",
+  "cliente": "Sofía Mena",
+  "servicio": "baño y corte para su perrito",
+  "emoji": "🐶",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para estéticas caninas)",
+  "texto": "Agenda de citas por WhatsApp para estéticas caninas 🐶 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprendedores #esteticacanina #grooming #guadalajara #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe una clienta.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú bañas a un peludito, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu estética canina. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-veterinaria",
+  "giro": "veterinaria",
+  "voz": "alex_grave",
+  "quien": "una clienta",
+  "cliente": "Sofía Mena",
+  "servicio": "una vacuna para su perrito",
+  "emoji": "🐾",
+  "gancho": "11:47 p. m. Te escribe una clienta… (Confi para veterinarias)",
+  "texto": "Agenda de citas por WhatsApp para veterinarias 🐾 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#negociosmexico #veterinaria #mascotas #mexico #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe una clienta.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú atiendes a un peludito, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu veterinaria. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-tutor",
+  "giro": "tutor",
+  "voz": "dora_brillante",
+  "quien": "un alumno",
+  "cliente": "Carlos Méndez",
+  "servicio": "una clase de matemáticas",
+  "emoji": "📚",
+  "gancho": "11:47 p. m. Te escribe un alumno… (Confi para maestros y tutores)",
+  "texto": "Agenda de citas por WhatsApp para maestros y tutores 📚 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#pymesmexico #clasesparticulares #tutorias #monterrey #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un alumno.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú preparas tu clase, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tus clases. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-entrenador",
+  "giro": "entrenador",
+  "voz": "alex_grave",
+  "quien": "un cliente",
+  "cliente": "Carlos Méndez",
+  "servicio": "un entrenamiento",
+  "emoji": "🏋️",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para entrenadores)",
+  "texto": "Agenda de citas por WhatsApp para entrenadores 🏋️ Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprenderenmexico #entrenadorpersonal #fitness #cdmx #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un cliente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú das tu clase, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tus entrenamientos. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ },
+ {
+  "id": "confi-consultor",
+  "giro": "consultor",
+  "voz": "dora_brillante",
+  "quien": "un cliente",
+  "cliente": "Carlos Méndez",
+  "servicio": "una asesoría",
+  "emoji": "💼",
+  "gancho": "11:47 p. m. Te escribe un cliente… (Confi para consultores, abogados y contadores)",
+  "texto": "Agenda de citas por WhatsApp para consultores, abogados y contadores 💼 Conoce a Confi, tu recepcionista con IA: contesta, agenda y confirma por ti, aunque sean las 11:47 p. m. 🌙\nMándaselo a alguien que sigue contestando a mano 👊\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#tipsdenegocio #contador #abogados #mexico #confirmapp",
+  "frases": [
+   "Son las once cuarenta y siete de la noche… y te escribe un cliente.",
+   "Confi, tu amigo de Confirm ap, lo lee, entiende qué quiere, y revisa tu agenda.",
+   "Le contesta al instante, mientras tú estás en junta, y le aparta su cita.",
+   "Un día antes, le manda su recordatorio, y confirma con un toque.",
+   "Y la cita cae solita en tu agenda de Gúgol o Áutluk.",
+   "Confirm ap: la recepcionista con i a para tu despacho. Pruébalo siete días gratis, en confirm ap punto com punto eme equis."
+  ]
+ }
+]
