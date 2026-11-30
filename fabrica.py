@@ -418,6 +418,40 @@ def solo_app(g, wav, out, tmp):
        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-movflags', '+faststart', out)
 
 
+def hacer_confi(ruta):
+    """Videos de "Confi", el amigo virtual de Confirmapp (assets/anim/confi.html): `python3 fabrica.py confi guiones/<x>.json`.
+    Cada guion: id, giro, voz, gancho, texto, frases (6: una por escena) y opcionales negocio, servicio, cliente, quien, emoji."""
+    sys.path[:0] = [R, f'{R}/tts']
+    import kok
+    hoy = datetime.date.today().isoformat(); os.makedirs(f'{R}/salida', exist_ok=True)
+    for g in json.load(open(ruta)):
+        G = GIROS[g['giro']]; vid = g['id'] if g['id'][:4].isdigit() else f"{hoy}-{g['id']}"
+        T = f'{R}/trabajo/confi/{vid}'; os.makedirs(T, exist_ok=True); partes, marcas, t = [], [], 0.0
+        for i, x in enumerate(g['frases']):
+            raw, o = f'{T}/{i}.raw.wav', f'{T}/{i}.wav'
+            kok.guardar(kok.decir(x, g.get('voz', 'alex_grave'), float(g.get('velocidad', 1.1))), raw)
+            sh('ffmpeg', '-y', '-v', 'error', '-i', raw, '-af', FILTRO_VOZ + ',apad=pad_dur=0.45', '-ar', '44100', '-ac', '1', o)
+            partes.append(o); marcas.append(round(t, 2)); t += dur(o)
+        open(f'{T}/l.txt', 'w').write('\n'.join(f"file '{x}'" for x in partes))
+        sh('ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{T}/l.txt', f'{T}/voz.wav')
+        D = round(t, 2)
+        q = urllib.parse.urlencode({'negocio': g.get('negocio', G.get('negocio', 'Tu negocio')), 'servicio': g.get('servicio', G['servicios'][0]),
+                                    'cliente': g.get('cliente', 'Carlos Méndez'), 'quien': g.get('quien', 'un ' + G.get('cliente', 'cliente')),
+                                    'emoji': g.get('emoji', G.get('emoji', '💬')), 'c': ','.join(str(m) for m in marcas[1:6])})
+        sh('node', f'{A}/anim/grabar.js', f'{A}/anim/confi.html', q, str(D), f'{T}/v.mp4', env={**os.environ, 'ANCHO': '1080', 'ALTO': '1920'})
+        efectos([(0, 0, 0)] + [(m, 0, 0) for m in marcas[1:6]], D, f'{T}/sfx.wav')
+        out = f'{R}/salida/{vid}.mp4'
+        sh('ffmpeg', '-y', '-v', 'error', '-i', f'{T}/v.mp4', '-i', f'{T}/voz.wav', '-stream_loop', '-1', '-i', f'{A}/musica.wav', '-i', f'{T}/sfx.wav',
+           '-filter_complex', f"[1:a]aresample=44100[va];[2:a]aresample=44100,volume=0.12,atrim=0:{D},afade=t=out:st={max(0, D - 1.5)}:d=1.5[ma];"
+           "[3:a]aresample=44100[sa];[va][ma][sa]amix=inputs=3:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5[a]",
+           '-map', '0:v', '-map', '[a]', '-t', str(D), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
+           '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out)
+        sh('ffmpeg', '-y', '-v', 'error', '-i', out, '-frames:v', '1', '-q:v', '3', out[:-4] + '.jpg')
+        json.dump({'giro': g['giro'], 'gancho': g['gancho'], 'texto': g['texto'], 'formato': 'confi', 'voz': g.get('voz', '')},
+                  open(f'{R}/salida/{vid}.json', 'w'), ensure_ascii=False)
+        print('✓', vid, round(dur(out), 1), 's', flush=True)
+
+
 def hacer_app(ruta):
     """Videos "app en vivo" (sin avatar): `python3 fabrica.py app guiones/<archivo>.json`.
     Cada guion: id, giro, voz, gancho, gancho_pantalla, sub, emoji, texto, frases, pantallas (como los de avatar) y opcionales
@@ -571,4 +605,5 @@ if __name__ == '__main__':
     elif len(sys.argv) >= 2 and sys.argv[1] == 'publicar': publicar()
     elif len(sys.argv) >= 2 and sys.argv[1] == 'avatares': avatares()
     elif len(sys.argv) >= 3 and sys.argv[1] == 'app': hacer_app(sys.argv[2])
+    elif len(sys.argv) >= 3 and sys.argv[1] == 'confi': hacer_confi(sys.argv[2])
     else: print(__doc__)

@@ -1,0 +1,172 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* "Confi", el amigo virtual de Confirmapp (personaje propio: la burbuja del logo con palomita).
+   Video 1080x1920 en 6 escenas. q: negocio, servicio, cliente, quien ("un cliente"), emoji, c (cortes "t1,t2,t3,t4,t5" en s) */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#0b3d2e;background:#dff5ea}
+.bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#f2fbf6,#cdeedd 70%)}
+.pts{position:absolute;inset:0;background-image:radial-gradient(#0b7a5c14 3px,transparent 3px);background-size:56px 56px}
+.esc{position:absolute;inset:0;opacity:0}
+.tit{position:absolute;left:60px;right:60px;top:150px;text-align:center}
+.tit h1{font-size:100px;font-weight:900;letter-spacing:-2px;line-height:1;color:#0b5a43}
+.tit p{font-size:52px;font-weight:700;margin-top:18px;color:#16352b}
+/* celular */
+.cel{position:absolute;left:170px;top:470px;width:560px;height:1140px;border-radius:80px;background:#111;padding:18px;box-shadow:0 40px 80px #0b3d2e40}
+.pan{width:100%;height:100%;border-radius:64px;overflow:hidden;position:relative}
+.lock{background:linear-gradient(180deg,#0e3b2f,#0a6b4f 60%,#0e3b2f)}
+.lock .d{color:#d7f5e8;text-align:center;font-size:30px;margin-top:110px}.lock .h{color:#fff;text-align:center;font-size:170px;font-weight:800;letter-spacing:-4px}
+.notif{position:absolute;left:28px;right:28px;top:440px;background:#ffffffee;border-radius:34px;padding:26px 28px;box-shadow:0 10px 30px #0004}
+.notif .a{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:800;color:#111}.notif .a i{width:42px;height:42px;border-radius:12px;background:#25d366;display:grid;place-items:center;font-style:normal;color:#fff;font-size:26px}
+.notif .a small{margin-left:auto;font-weight:500;color:#666;font-size:24px}.notif .m{font-size:32px;margin-top:10px;color:#222}
+/* lista */
+.lista{position:absolute;left:110px;right:110px;top:520px;display:flex;flex-direction:column;gap:30px}
+.it{display:flex;align-items:center;gap:30px;background:#fff;border-radius:34px;padding:30px 34px;box-shadow:0 12px 30px #0b3d2e1f;border:4px solid transparent}
+.it.on{border-color:#12b886}
+.ck{width:76px;height:76px;border-radius:50%;border:5px solid #b7d9cb;display:grid;place-items:center;font-size:44px;color:#fff;flex:none}
+.it.on .ck{background:#12b886;border-color:#12b886}
+.it b{font-size:42px;display:block}.it span{font-size:31px;color:#47705f}
+/* chat */
+.chat{position:absolute;left:90px;right:90px;top:500px;height:1000px;border-radius:50px;overflow:hidden;background:#efeae2;box-shadow:0 30px 60px #0b3d2e33}
+.chat .hd{background:#0b6b50;color:#fff;padding:34px 40px;display:flex;gap:24px;align-items:center}
+.chat .hd .av{width:88px;height:88px;border-radius:50%;background:#fff3;display:grid;place-items:center;font-size:50px}.chat .hd b{font-size:40px;display:block}.chat .hd small{font-size:28px;opacity:.85}
+.bur{margin:26px 30px 0;max-width:720px;padding:24px 28px 14px;border-radius:30px;font-size:36px;line-height:1.35;background:#fff;box-shadow:0 2px 4px #0002}
+.bur.yo{margin-left:auto;background:#d9fdd3;border-radius:30px 8px 30px 30px}.bur.ia{border-radius:8px 30px 30px 30px}
+.bur .h{font-size:22px;color:#667781;text-align:right;margin-top:4px}
+.dots{display:inline-flex;gap:10px;padding:10px 6px}.dots i{width:16px;height:16px;border-radius:50%;background:#8696a0}
+.pill{position:absolute;left:50%;transform:translateX(-50%);background:#0b6b50;color:#fff;border-radius:999px;padding:18px 36px;font-size:36px;font-weight:800;white-space:nowrap;box-shadow:0 10px 24px #0b3d2e40}
+/* recordatorio */
+.rec{position:absolute;left:110px;right:110px;top:560px}
+.rec .msg{background:#fff;border-radius:36px;padding:34px;font-size:38px;line-height:1.35;box-shadow:0 20px 40px #0b3d2e26}
+.rec .bt{margin-top:22px;border-top:3px solid #eee;padding-top:22px;text-align:center;font-size:40px;font-weight:800;color:#0b6b50}
+.est{margin-top:40px;background:#fff;border-radius:36px;padding:30px 36px;display:flex;align-items:center;gap:24px;font-size:38px;font-weight:700;box-shadow:0 20px 40px #0b3d2e1f}
+.est .s{margin-left:auto;border-radius:999px;padding:12px 26px;font-size:32px;font-weight:800}
+.dedo{position:absolute;width:120px;height:120px;border-radius:50%;background:#ffffff88;border:7px solid #0b3d2e;opacity:0;z-index:9}
+/* agenda */
+.cal{position:absolute;left:150px;right:150px;top:500px;height:1080px;background:#fff;border-radius:60px;box-shadow:0 30px 60px #0b3d2e33;padding:46px 40px;overflow:hidden}
+.cal .t{font-size:46px;font-weight:900}.cal .t small{float:right;font-size:28px;background:#e6f7ef;color:#0b6b50;padding:8px 20px;border-radius:999px}
+.hr{position:absolute;left:40px;right:40px;height:2px;background:#eef1f0}.hr span{position:absolute;top:-16px;font-size:26px;color:#8a9a94}
+.ap{position:absolute;left:160px;right:40px;border-radius:22px;padding:16px 22px;font-size:30px;font-weight:700}
+.ap small{display:block;font-weight:500;font-size:25px;opacity:.85}
+/* cierre */
+#e6{background:linear-gradient(180deg,#07291f,#0b3d2e 60%,#062118)}
+.logo{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:230px;height:230px;border-radius:60px;background:linear-gradient(135deg,#2fd5a6,#0f9b7a);display:grid;place-items:center;box-shadow:0 20px 50px #0008}
+.c6{position:absolute;left:60px;right:60px;top:620px;text-align:center;color:#fff}
+.c6 h2{font-size:78px;font-weight:900;line-height:1.08}.c6 h2 span{color:#3ee6b0}
+.web{display:inline-block;margin-top:50px;background:#25d366;color:#04281c;border-radius:999px;padding:30px 60px;font-size:64px;font-weight:900;box-shadow:0 0 0 10px #25d36633}
+.c6 p{font-size:46px;font-weight:700;margin-top:30px;opacity:.95}
+#confi{position:absolute;left:0;top:0;width:200px;height:230px;transform-origin:100px 220px;z-index:8}
+</style></head><body><div class="bg"></div><div class="pts"></div>
+
+<div class="esc" id="e1"><div class="tit"><h1>11:47 p. m.</h1><p>Te escribe QUIEN…</p></div>
+ <div class="cel"><div class="pan lock"><div class="d">lunes 30 de noviembre</div><div class="h">11:47</div>
+ <div class="notif" id="n1"><div class="a"><i>✆</i>WhatsApp<small>ahora</small></div><div class="m"><b>CLIENTE</b><br>¿Tienes lugar mañana a las 5? 🙏</div></div></div></div></div>
+
+<div class="esc" id="e2"><div class="tit"><h1>Confi lo entiende</h1><p>y revisa tu agenda</p></div>
+ <div class="lista">
+  <div class="it" id="l1"><div class="ck">✓</div><div><b>Lee el mensaje</b><span>a cualquier hora</span></div></div>
+  <div class="it" id="l2"><div class="ck">✓</div><div><b>Sabe que es tu negocio</b><span>NEGOCIO</span></div></div>
+  <div class="it" id="l3"><div class="ck">✓</div><div><b>Entiende qué pide</b><span>SERVICIO · mañana 5:00 p. m.</span></div></div>
+  <div class="it" id="l4"><div class="ck">✓</div><div><b>Revisa tu agenda</b><span>las 5:00 están libres</span></div></div>
+  <div class="it" id="l5"><div class="ck">✓</div><div><b>Aparta la cita</b><span>sin empalmes</span></div></div>
+ </div></div>
+
+<div class="esc" id="e3"><div class="tit"><h1>Contesta al instante</h1><p>aunque sean las 11:47 p. m.</p></div>
+ <div class="chat"><div class="hd"><div class="av">EMOJI</div><div><b>NEGOCIO</b><small id="st">en línea</small></div></div>
+  <div class="bur yo" id="b1">¿Tienes lugar mañana a las 5? 🙏<div class="h">11:47 p. m. ✓✓</div></div>
+  <div class="bur ia" id="b0"><span class="dots"><i></i><i></i><i></i></span></div>
+  <div class="bur ia" id="b2">¡Claro, NOMBRE! 🙌 Te aparto mañana a las <b>5:00 p. m.</b> para SERVICIO ✅<div class="h">11:47 p. m.</div></div>
+  <div class="bur ia" id="b3">Un día antes te llega tu recordatorio por WhatsApp 📲<div class="h">11:47 p. m.</div></div>
+ </div><div class="pill" id="p3" style="top:1540px">⚡ Contestó en segundos</div></div>
+
+<div class="esc" id="e4"><div class="tit"><h1>Un día antes</h1><p>confirma con un toque</p></div>
+ <div class="rec"><div class="msg" id="rm">Hola NOMBRE 👋 te recordamos tu cita <b>mañana a las 5:00 p. m.</b> en NEGOCIO. ¿Nos confirmas?
+  <div class="bt" id="bc">✅ Confirmar</div><div class="bt" style="color:#c92a2a">❌ Cancelar</div></div>
+  <div class="est"><span>CLIENTE · 5:00 p. m.</span><span class="s" id="es"></span></div></div></div>
+
+<div class="esc" id="e5"><div class="tit"><h1>Y cae en tu agenda</h1><p>Google Calendar u Outlook</p></div>
+ <div class="cal"><div class="t">martes 1 <small>Confirmapp</small></div>
+  <div class="hr" style="top:200px"><span>3 pm</span></div><div class="hr" style="top:400px"><span>4 pm</span></div>
+  <div class="hr" style="top:600px"><span>5 pm</span></div><div class="hr" style="top:800px"><span>6 pm</span></div>
+  <div class="ap" style="top:215px;height:160px;background:#e6f7ef;color:#0b6b50">✅ Laura Paz<small>3:00 p. m. · confirmó</small></div>
+  <div class="ap" style="top:415px;height:120px;background:#fff4d6;color:#8a5a00">🟡 Jorge Ríos<small>4:00 p. m. · esperando</small></div>
+  <div class="ap" id="nueva" style="top:615px;height:160px;background:#0b6b50;color:#fff">✅ CLIENTE<small>SERVICIO · 5:00 p. m. · agendó Confi</small></div>
+ </div></div>
+
+<div class="esc" id="e6"><div class="logo"><svg width="150" height="150" viewBox="0 0 100 100"><path d="M18 20h64a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12H40L22 90l4-14h-8A12 12 0 0 1 6 64V32a12 12 0 0 1 12-12z" fill="#fff"/><path d="M30 48l12 12 26-26" stroke="#12b886" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="c6"><h2>Tu recepcionista<br>con IA <span>por WhatsApp</span></h2><div class="web">confirmapp.com.mx</div><p>7 días gratis · sin tarjeta</p></div></div>
+
+<div class="dedo" id="dedo"></div>
+
+<svg id="confi" viewBox="0 0 200 230" overflow="visible">
+ <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fe0b5"/><stop offset="1" stop-color="#0e9474"/></linearGradient></defs>
+ <ellipse id="sombra" cx="100" cy="222" rx="62" ry="10" fill="#0b3d2e" opacity=".18"/>
+ <g id="cuerpo">
+  <rect x="62" y="186" width="26" height="30" rx="12" fill="#0b6b50"/><rect x="112" y="186" width="26" height="30" rx="12" fill="#0b6b50"/>
+  <g id="bi"><path d="M34 118 q-26 4 -30 30" stroke="#0e9474" stroke-width="13" fill="none" stroke-linecap="round"/><circle cx="4" cy="150" r="12" fill="#4fe0b5" stroke="#0e9474" stroke-width="4"/></g>
+  <g id="bd"><path d="M166 118 q26 -4 30 -30" stroke="#0e9474" stroke-width="13" fill="none" stroke-linecap="round"/><circle cx="196" cy="86" r="12" fill="#4fe0b5" stroke="#0e9474" stroke-width="4"/></g>
+  <path d="M58 22h84a40 40 0 0 1 40 40v74a40 40 0 0 1-40 40H86l-36 26 8-28a40 40 0 0 1-40-38V62a40 40 0 0 1 40-40z" fill="url(#cg)" stroke="#0b6b50" stroke-width="5"/>
+  <ellipse cx="70" cy="48" rx="28" ry="12" fill="#fff" opacity=".35" transform="rotate(-20 70 48)"/>
+  <g id="ojos"><ellipse cx="76" cy="88" rx="19" ry="23" fill="#fff"/><ellipse cx="124" cy="88" rx="19" ry="23" fill="#fff"/>
+   <circle id="pi" cx="79" cy="92" r="10" fill="#14262e"/><circle id="pd" cx="127" cy="92" r="10" fill="#14262e"/>
+   <circle cx="83" cy="87" r="3.5" fill="#fff"/><circle cx="131" cy="87" r="3.5" fill="#fff"/></g>
+  <ellipse cx="58" cy="122" rx="12" ry="7" fill="#ff8fab" opacity=".55"/><ellipse cx="142" cy="122" rx="12" ry="7" fill="#ff8fab" opacity=".55"/>
+  <path id="boca" d="M82 122 q18 22 36 0 q-18 8 -36 0z" fill="#14262e"/><path d="M92 131 q8 6 16 0 q-8 -3 -16 0z" fill="#ff6b8b"/>
+  <circle cx="160" cy="158" r="22" fill="#fff" stroke="#0b6b50" stroke-width="4"/><path d="M149 158l7 7 14-14" stroke="#12b886" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</svg>
+
+<script>
+const q=new URLSearchParams(location.search), cli=q.get('cliente')||'Carlos Méndez';
+const R={NEGOCIO:q.get('negocio')||'Tu negocio',SERVICIO:q.get('servicio')||'tu cita',CLIENTE:cli,NOMBRE:cli.split(' ')[0],QUIEN:q.get('quien')||'un cliente',EMOJI:q.get('emoji')||'💬'};
+for(const k in R) document.body.innerHTML=document.body.innerHTML.replaceAll(k,R[k]);
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>1-Math.pow(1-x,3);
+const pop=(id,k,dy=30)=>{const e=$(id);e.style.opacity=k;e.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${.85+.15*ease(k)})`;};
+// Confi: x,y = centro de los pies; s = escala; brazo derecho: 'saluda' | 'apunta' | 'arriba'
+function confi(t,x,y,s,brazo,salto=1,mira=0){
+  const b=Math.abs(Math.sin(t*5.2))*22*salto, sq=1+.05*Math.sin(t*10.4)*salto;
+  $('confi').style.transform=`translate(${x-100}px,${y-220-b}px) scale(${s*sq},${s/sq})`;
+  $('sombra').setAttribute('rx',62-b*.8);
+  const bd=brazo=='saluda'?-25+35*Math.sin(t*9):brazo=='apunta'?40:brazo=='arriba'?-60+10*Math.sin(t*8):10*Math.sin(t*3);
+  $('bd').setAttribute('transform',`rotate(${bd} 166 118)`);
+  $('bi').setAttribute('transform',`rotate(${brazo=='arriba'?60-10*Math.sin(t*8):8*Math.sin(t*3+1)} 34 118)`);
+  const parp=(t%3.2)>3.05?.12:1; $('ojos').setAttribute('transform',`translate(0 ${88*(1-parp)}) scale(1 ${parp})`);
+  $('pi').setAttribute('cx',79+mira*5);$('pd').setAttribute('cx',127+mira*5);
+}
+function dedo(id,t,t0,t1){const r=$(id).getBoundingClientRect(),d=$('dedo'),ap=cl(t,t0,t0+.3),sal=cl(t,t1,t1+.25),tap=cl(t,t0+.35,t0+.55);
+ d.style.opacity=ap*(1-sal);d.style.left=(r.left+r.width/2-60+(1-ap)*140)+'px';d.style.top=(r.top+r.height/2-60+(1-ap)*240)+'px';
+ d.style.transform=`scale(${1-.25*Math.sin(Math.PI*tap)})`;}
+window.pintar=function(t,D){
+  const C=(q.get('c')||'').split(',').filter(Boolean).map(Number); const T=C.length==5?C:[D*.17,D*.36,D*.55,D*.72,D*.86];
+  const ini=[0,...T], fin=[...T,D], E=['e1','e2','e3','e4','e5','e6'];
+  let k=0; for(let i=0;i<6;i++) if(t>=ini[i]) k=i;
+  E.forEach((id,i)=>{const a=cl(t,ini[i]-.001,ini[i]+.25), z=i<5?cl(t,fin[i]-.2,fin[i]+.05):0, v=i==0?1-z:a*(1-z);
+    $(id).style.opacity=v; $(id).style.transform=`translateX(${(1-a)*(i?140:0)-z*140}px)`;});
+  const u=t-ini[k], L=fin[k]-ini[k]; $('dedo').style.opacity=0;
+  if(k==0){ // la notificación ya está en la portada; Confi entra brincando y la señala
+    const n=$('n1'); n.style.transform=`scale(${1+.04*Math.sin(t*6)})`;
+    confi(t,880,1700,1.7,u<1.4?'saluda':'apunta',1,-1);
+  } else if(k==1){
+    ['l1','l2','l3','l4','l5'].forEach((id,i)=>{const a=cl(u,.15+i*L*.16,.4+i*L*.16);pop(id,a);$(id).classList.toggle('on',a>=1&&u>.45+i*L*.16);});
+    const fila=Math.min(4,Math.floor(cl(u,0,L*.85)*5)); confi(t,960,600+fila*176+150,1.0,'apunta',.7,-1);
+  } else if(k==2){
+    pop('b1',cl(u,.1,.35)); const ty=u>.4&&u<L*.38; $('b0').style.display=ty?'block':'none';
+    $('b0').querySelectorAll('i').forEach((d,i)=>d.style.transform=`translateY(${-9*Math.max(0,Math.sin(t*9-i*.9))}px)`);
+    $('st').textContent=ty?'Confi está escribiendo…':'en línea';
+    $('b2').style.display=u>=L*.38?'block':'none'; pop('b2',cl(u,L*.38,L*.38+.3));
+    $('b3').style.display=u>=L*.62?'block':'none'; pop('b3',cl(u,L*.62,L*.62+.3)); pop('p3',cl(u,L*.5,L*.5+.3),-30);
+    $('p3').style.transform+=' translateX(-50%)';
+    confi(t,880,1810,1.4,'arriba',.8,0);
+  } else if(k==3){
+    pop('rm',cl(u,.1,.4)); const tp=L*.45; if(u>tp-.4) dedo('bc',u,tp-.4,tp+.6);
+    const ok=u>tp+.15; $('es').textContent=ok?'✅ Confirmó':'🟡 Esperando'; $('es').style.background=ok?'#d3f9d8':'#fff4d6'; $('es').style.color=ok?'#2b8a3e':'#8a5a00';
+    $('es').style.transform=`scale(${1+.25*Math.sin(Math.PI*cl(u,tp+.15,tp+.45))})`;
+    confi(t,820,1760,1.6,ok?'arriba':'apunta',ok?1.3:.6,-1);
+  } else if(k==4){
+    const a=ease(cl(u,.4,1.1)); $('nueva').style.transform=`translateX(${(1-a)*800}px)`; $('nueva').style.opacity=cl(u,.4,.6);
+    confi(t,900,1800,1.4,a<1?'apunta':'saluda',1,1);
+  } else {
+    $('e6').querySelector('.web').style.transform=`scale(${1+.04*Math.sin(t*5)})`;
+    confi(t,540,1800,2.2,'saluda',1,0);
+  }
+};
+pintar(0,20);
+</script></body></html>
