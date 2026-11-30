@@ -438,7 +438,7 @@ def hacer_confi(ruta):
         D = round(t, 2)
         q = urllib.parse.urlencode({'negocio': g.get('negocio', G.get('negocio', 'Tu negocio')), 'servicio': g.get('servicio', G['servicios'][0]),
                                     'cliente': g.get('cliente', 'Carlos Méndez'), 'quien': g.get('quien', 'un ' + G.get('cliente', 'cliente')),
-                                    'emoji': g.get('emoji', G.get('emoji', '💬')), 'traje': g.get('traje', g['giro']),
+                                    'emoji': g.get('emoji', G.get('emoji', '💬')), 'traje': g.get('traje', g['giro']), 'tema': g.get('tema', ''),
                                     'c': ','.join(str(m) for m in marcas[1:6])})
         sh('node', f'{A}/anim/grabar.js', f'{A}/anim/confi.html', q, str(D), f'{T}/v.mp4', env={**os.environ, 'ANCHO': '1080', 'ALTO': '1920'})
         efectos([(0, 0, 0)] + [(m, 0, 0) for m in marcas[1:6]], D, f'{T}/sfx.wav')

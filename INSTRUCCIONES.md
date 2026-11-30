@@ -147,7 +147,7 @@ Confi es una **C** verde con carita y la palomita del logo, vestida según el gi
 barbería, uñas largas pintadas en uñas, perrito en veterinaria y estética canina, libreta y lápiz en psicología, etc.; ver `T` en
 `assets/anim/confi.html`). `python3 fabrica.py confi guiones/<x>.json` hace 6 escenas: 11:47 p. m. te escribe un cliente →
 Confi lo entiende → contesta al instante → recordatorio y confirma → cae en tu agenda → cierre. Ejemplo: `guiones/2026-11-30-confi.json`.
-No copiar mascotas ni anuncios de otras marcas.
+Cada giro lleva su propio color (`tema` en el guion: "fondo,acento,brillo"); Confi se queda verde. No copiar mascotas ni anuncios de otras marcas.
 
 ## Videos con avatar IA (HeyGen a mano + todo lo demás automático)
 Luis prefiere la calidad de HeyGen (plan gratis, a mano). El flujo:

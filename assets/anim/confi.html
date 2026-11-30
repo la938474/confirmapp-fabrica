@@ -3,16 +3,17 @@
    Video 1080x1920 en 6 escenas. q: negocio, servicio, cliente, quien ("un cliente"), emoji, c (cortes "t1,t2,t3,t4,t5" en s) */
 *{box-sizing:border-box;margin:0}
 body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#0b3d2e;background:#dff5ea}
-.bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,#f2fbf6,#cdeedd 70%)}
-.pts{position:absolute;inset:0;background-image:radial-gradient(#0b7a5c14 3px,transparent 3px);background-size:56px 56px}
+body{--c1:#e6fcf5;--ac:#0b5a43;--ac2:color-mix(in srgb,var(--ac) 55%,#000);--hi:color-mix(in srgb,var(--ac) 35%,#fff)}
+.bg{position:absolute;inset:0;background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--c1) 60%,#fff),color-mix(in srgb,var(--c1) 82%,var(--ac)) 75%)}
+.pts{position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--ac) 12%,transparent) 3px,transparent 3px);background-size:56px 56px}
 .esc{position:absolute;inset:0;opacity:0}
 .tit{position:absolute;left:60px;right:60px;top:150px;text-align:center}
-.tit h1{font-size:100px;font-weight:900;letter-spacing:-2px;line-height:1;color:#0b5a43}
+.tit h1{font-size:100px;font-weight:900;letter-spacing:-2px;line-height:1;color:var(--ac)}
 .tit p{font-size:52px;font-weight:700;margin-top:18px;color:#16352b}
 /* celular */
 .cel{position:absolute;left:170px;top:470px;width:560px;height:1140px;border-radius:80px;background:#111;padding:18px;box-shadow:0 40px 80px #0b3d2e40}
 .pan{width:100%;height:100%;border-radius:64px;overflow:hidden;position:relative}
-.lock{background:linear-gradient(180deg,#0e3b2f,#0a6b4f 60%,#0e3b2f)}
+.lock{background:linear-gradient(180deg,var(--ac2),var(--ac) 60%,var(--ac2))}
 .lock .d{color:#d7f5e8;text-align:center;font-size:30px;margin-top:110px}.lock .h{color:#fff;text-align:center;font-size:170px;font-weight:800;letter-spacing:-4px}
 .notif{position:absolute;left:28px;right:28px;top:440px;background:#ffffffee;border-radius:34px;padding:26px 28px;box-shadow:0 10px 30px #0004}
 .notif .a{display:flex;align-items:center;gap:14px;font-size:28px;font-weight:800;color:#111}.notif .a i{width:42px;height:42px;border-radius:12px;background:#25d366;display:grid;place-items:center;font-style:normal;color:#fff;font-size:26px}
@@ -20,37 +21,37 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans
 /* lista */
 .lista{position:absolute;left:110px;right:110px;top:520px;display:flex;flex-direction:column;gap:30px}
 .it{display:flex;align-items:center;gap:30px;background:#fff;border-radius:34px;padding:30px 34px;box-shadow:0 12px 30px #0b3d2e1f;border:4px solid transparent}
-.it.on{border-color:#12b886}
+.it.on{border-color:var(--ac)}
 .ck{width:76px;height:76px;border-radius:50%;border:5px solid #b7d9cb;display:grid;place-items:center;font-size:44px;color:#fff;flex:none}
-.it.on .ck{background:#12b886;border-color:#12b886}
+.it.on .ck{background:var(--ac);border-color:var(--ac)}
 .it b{font-size:42px;display:block}.it span{font-size:31px;color:#47705f}
 /* chat */
 .chat{position:absolute;left:90px;right:90px;top:500px;height:1000px;border-radius:50px;overflow:hidden;background:#efeae2;box-shadow:0 30px 60px #0b3d2e33}
-.chat .hd{background:#0b6b50;color:#fff;padding:34px 40px;display:flex;gap:24px;align-items:center}
+.chat .hd{background:var(--ac);color:#fff;padding:34px 40px;display:flex;gap:24px;align-items:center}
 .chat .hd .av{width:88px;height:88px;border-radius:50%;background:#fff3;display:grid;place-items:center;font-size:50px}.chat .hd b{font-size:40px;display:block}.chat .hd small{font-size:28px;opacity:.85}
 .bur{margin:26px 30px 0;max-width:720px;padding:24px 28px 14px;border-radius:30px;font-size:36px;line-height:1.35;background:#fff;box-shadow:0 2px 4px #0002}
 .bur.yo{margin-left:auto;background:#d9fdd3;border-radius:30px 8px 30px 30px}.bur.ia{border-radius:8px 30px 30px 30px}
 .bur .h{font-size:22px;color:#667781;text-align:right;margin-top:4px}
 .dots{display:inline-flex;gap:10px;padding:10px 6px}.dots i{width:16px;height:16px;border-radius:50%;background:#8696a0}
-.pill{position:absolute;left:50%;transform:translateX(-50%);background:#0b6b50;color:#fff;border-radius:999px;padding:18px 36px;font-size:36px;font-weight:800;white-space:nowrap;box-shadow:0 10px 24px #0b3d2e40}
+.pill{position:absolute;left:50%;transform:translateX(-50%);background:var(--ac);color:#fff;border-radius:999px;padding:18px 36px;font-size:36px;font-weight:800;white-space:nowrap;box-shadow:0 10px 24px #0b3d2e40}
 /* recordatorio */
 .rec{position:absolute;left:110px;right:110px;top:560px}
 .rec .msg{background:#fff;border-radius:36px;padding:34px;font-size:38px;line-height:1.35;box-shadow:0 20px 40px #0b3d2e26}
-.rec .bt{margin-top:22px;border-top:3px solid #eee;padding-top:22px;text-align:center;font-size:40px;font-weight:800;color:#0b6b50}
+.rec .bt{margin-top:22px;border-top:3px solid #eee;padding-top:22px;text-align:center;font-size:40px;font-weight:800;color:var(--ac)}
 .est{margin-top:40px;background:#fff;border-radius:36px;padding:30px 36px;display:flex;align-items:center;gap:24px;font-size:38px;font-weight:700;box-shadow:0 20px 40px #0b3d2e1f}
 .est .s{margin-left:auto;border-radius:999px;padding:12px 26px;font-size:32px;font-weight:800}
 .dedo{position:absolute;width:120px;height:120px;border-radius:50%;background:#ffffff88;border:7px solid #0b3d2e;opacity:0;z-index:9}
 /* agenda */
 .cal{position:absolute;left:150px;right:150px;top:500px;height:1080px;background:#fff;border-radius:60px;box-shadow:0 30px 60px #0b3d2e33;padding:46px 40px;overflow:hidden}
-.cal .t{font-size:46px;font-weight:900}.cal .t small{float:right;font-size:28px;background:#e6f7ef;color:#0b6b50;padding:8px 20px;border-radius:999px}
+.cal .t{font-size:46px;font-weight:900}.cal .t small{float:right;font-size:28px;background:var(--c1);color:var(--ac);padding:8px 20px;border-radius:999px}
 .hr{position:absolute;left:40px;right:40px;height:2px;background:#eef1f0}.hr span{position:absolute;top:-16px;font-size:26px;color:#8a9a94}
 .ap{position:absolute;left:160px;right:40px;border-radius:22px;padding:16px 22px;font-size:30px;font-weight:700}
 .ap small{display:block;font-weight:500;font-size:25px;opacity:.85}
 /* cierre */
-#e6{background:linear-gradient(180deg,#07291f,#0b3d2e 60%,#062118)}
+#e6{background:linear-gradient(180deg,var(--ac2),var(--ac) 60%,var(--ac2))}
 .logo{position:absolute;left:50%;top:330px;transform:translateX(-50%);width:230px;height:230px;border-radius:60px;background:linear-gradient(135deg,#2fd5a6,#0f9b7a);display:grid;place-items:center;box-shadow:0 20px 50px #0008}
 .c6{position:absolute;left:60px;right:60px;top:620px;text-align:center;color:#fff}
-.c6 h2{font-size:78px;font-weight:900;line-height:1.08}.c6 h2 span{color:#3ee6b0}
+.c6 h2{font-size:78px;font-weight:900;line-height:1.08}.c6 h2 span{color:var(--hi)}
 .web{display:inline-block;margin-top:50px;background:#25d366;color:#04281c;border-radius:999px;padding:30px 60px;font-size:64px;font-weight:900;box-shadow:0 0 0 10px #25d36633}
 .c6 p{font-size:46px;font-weight:700;margin-top:30px;opacity:.95}
 #confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:8}
@@ -88,7 +89,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans
   <div class="hr" style="top:600px"><span>5 pm</span></div><div class="hr" style="top:800px"><span>6 pm</span></div>
   <div class="ap" style="top:215px;height:160px;background:#e6f7ef;color:#0b6b50">✅ Laura Paz<small>3:00 p. m. · confirmó</small></div>
   <div class="ap" style="top:415px;height:120px;background:#fff4d6;color:#8a5a00">🟡 Jorge Ríos<small>4:00 p. m. · esperando</small></div>
-  <div class="ap" id="nueva" style="top:615px;height:160px;background:#0b6b50;color:#fff">✅ CLIENTE<small>SERVICIO · 5:00 p. m. · agendó Confi</small></div>
+  <div class="ap" id="nueva" style="top:615px;height:160px;background:var(--ac);color:#fff">✅ CLIENTE<small>SERVICIO · 5:00 p. m. · agendó Confi</small></div>
  </div></div>
 
 <div class="esc" id="e6"><div class="logo"><svg width="150" height="150" viewBox="0 0 100 100"><path d="M18 20h64a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12H40L22 90l4-14h-8A12 12 0 0 1 6 64V32a12 12 0 0 1 12-12z" fill="#fff"/><path d="M30 48l12 12 26-26" stroke="#12b886" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -129,6 +130,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans
 const q=new URLSearchParams(location.search), cli=q.get('cliente')||'Carlos Méndez';
 const R={NEGOCIO:q.get('negocio')||'Tu negocio',SERVICIO:q.get('servicio')||'tu cita',CLIENTE:cli,NOMBRE:cli.split(' ')[0],QUIEN:q.get('quien')||'un cliente',EMOJI:q.get('emoji')||'💬'};
 for(const k in R) document.body.innerHTML=document.body.innerHTML.replaceAll(k,R[k]);
+if(q.get('tema')){const [c1,ac,hi]=q.get('tema').split(',');document.body.style.setProperty('--c1',c1);document.body.style.setProperty('--ac',ac);if(hi)document.body.style.setProperty('--hi',hi);}
 const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>1-Math.pow(1-x,3);
 const pop=(id,k,dy=30)=>{const e=$(id);e.style.opacity=k;e.style.transform=`translateY(${(1-ease(k))*dy}px) scale(${.85+.15*ease(k)})`;};
 // Confi: x,y = centro de los pies; s = escala; brazo derecho: 'saluda' | 'apunta' | 'arriba'
