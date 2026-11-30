@@ -420,7 +420,8 @@ def solo_app(g, wav, out, tmp):
 
 def hacer_confi(ruta):
     """Videos de "Confi", el amigo virtual de Confirmapp (assets/anim/confi.html): `python3 fabrica.py confi guiones/<x>.json`.
-    Cada guion: id, giro, voz, gancho, texto, frases (6: una por escena) y opcionales negocio, servicio, cliente, quien, emoji."""
+    Cada guion: id, giro, voz, gancho, texto, frases (6: una por escena) y opcionales negocio, servicio, cliente, quien, emoji,
+    traje (por defecto el giro: bata, mandil, uñas, perrito… ver T en confi.html)."""
     sys.path[:0] = [R, f'{R}/tts']
     import kok
     hoy = datetime.date.today().isoformat(); os.makedirs(f'{R}/salida', exist_ok=True)
@@ -437,7 +438,8 @@ def hacer_confi(ruta):
         D = round(t, 2)
         q = urllib.parse.urlencode({'negocio': g.get('negocio', G.get('negocio', 'Tu negocio')), 'servicio': g.get('servicio', G['servicios'][0]),
                                     'cliente': g.get('cliente', 'Carlos Méndez'), 'quien': g.get('quien', 'un ' + G.get('cliente', 'cliente')),
-                                    'emoji': g.get('emoji', G.get('emoji', '💬')), 'c': ','.join(str(m) for m in marcas[1:6])})
+                                    'emoji': g.get('emoji', G.get('emoji', '💬')), 'traje': g.get('traje', g['giro']),
+                                    'c': ','.join(str(m) for m in marcas[1:6])})
         sh('node', f'{A}/anim/grabar.js', f'{A}/anim/confi.html', q, str(D), f'{T}/v.mp4', env={**os.environ, 'ANCHO': '1080', 'ALTO': '1920'})
         efectos([(0, 0, 0)] + [(m, 0, 0) for m in marcas[1:6]], D, f'{T}/sfx.wav')
         out = f'{R}/salida/{vid}.mp4'

@@ -142,6 +142,13 @@ arriba del celular. Mismo formato de `frases`/`pantallas` que los de avatar, má
 (lo que pide el cliente en el chat), `situaciones` ("emoji|hora|texto;…", una por frase de autochat antes de la última) y `premio`.
 Ejemplo completo: `guiones/2026-11-26-app-en-vivo.json` (uno por giro). Deja todo en salida/ listo para `publicar`.
 
+## Videos de Confi (amigo virtual de Confirmapp; Luis lo aprobó el 30-nov)
+Confi es una **C** verde con carita y la palomita del logo, vestida según el giro (bata y estetoscopio en médico, mandil negro en
+barbería, uñas largas pintadas en uñas, perrito en veterinaria y estética canina, libreta y lápiz en psicología, etc.; ver `T` en
+`assets/anim/confi.html`). `python3 fabrica.py confi guiones/<x>.json` hace 6 escenas: 11:47 p. m. te escribe un cliente →
+Confi lo entiende → contesta al instante → recordatorio y confirma → cae en tu agenda → cierre. Ejemplo: `guiones/2026-11-30-confi.json`.
+No copiar mascotas ni anuncios de otras marcas.
+
 ## Videos con avatar IA (HeyGen a mano + todo lo demás automático)
 Luis prefiere la calidad de HeyGen (plan gratis, a mano). El flujo:
 1. Cada lunes GitHub (`avatar-ia.yml` → `avatar_ia.py --kit`) prepara en `kit-heygen/<num>-<personaje>/` la foto
