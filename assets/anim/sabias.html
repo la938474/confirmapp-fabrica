@@ -1,0 +1,132 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Formato "¿Sabías que…?" con Confi: un solo mundo ilustrado que la cámara recorre de noche a día, subtítulo palabra por palabra
+   arriba y etiqueta grande abajo. q: d = JSON {beats:[{t0,t1,esc,et,ws:[[palabra,ini,fin]…]}], negocio, emoji, quien, lugar, traje,
+   ac (acento), suelo, dia (color del cielo de día)} */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif;background:#0b1533}
+#mundo{position:absolute;left:0;top:0;width:8640px;height:1920px;transform-origin:0 0}
+#cielo{position:absolute;inset:0}
+.est{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff}
+#luna{position:absolute;left:760px;top:330px;width:170px;height:170px;border-radius:50%;background:#fff3bf;box-shadow:0 0 80px 20px #fff3bf55}
+#luna:after{content:'';position:absolute;left:46px;top:-14px;width:170px;height:170px;border-radius:50%;background:#13204a}
+#sol{position:absolute;left:5650px;top:700px;width:260px;height:260px;border-radius:50%;background:radial-gradient(#fff3bf,#ffd43b);box-shadow:0 0 140px 50px #ffd43b88}
+#suelo{position:absolute;left:0;top:1480px;width:8640px;height:440px}
+.mata{position:absolute;top:1452px;width:70px;height:40px;border-radius:40px 40px 0 0}
+.obj{position:absolute}
+/* casa y negocio */
+.casa{left:240px;top:1060px;width:420px;height:420px}
+.neg{left:1260px;top:880px;width:700px;height:600px;background:#e9ecef;border-radius:20px 20px 0 0;box-shadow:inset 0 -30px 0 #ced4da}
+.neg .letrero{position:absolute;left:60px;right:60px;top:-70px;height:120px;border-radius:24px;display:flex;align-items:center;justify-content:center;gap:20px;color:#fff;font-size:46px;font-weight:900}
+.neg .ven{position:absolute;top:120px;width:170px;height:170px;border-radius:14px;background:#1c2541;border:10px solid #adb5bd}
+.neg .puerta{position:absolute;left:260px;bottom:0;width:180px;height:300px;background:#495057;border-radius:12px 12px 0 0}
+.cerr{position:absolute;left:290px;top:340px;width:120px;padding:10px 0;text-align:center;background:#e03131;color:#fff;font-weight:900;font-size:26px;border-radius:10px;transform-origin:60px -30px}
+/* teléfono */
+.tel{width:600px;height:1040px;border-radius:70px;background:#111;padding:18px;box-shadow:0 40px 80px #0007}
+.tel .p{width:100%;height:100%;border-radius:54px;background:#efeae2;overflow:hidden;position:relative}
+.tel .hd{height:150px;color:#fff;display:flex;align-items:flex-end;gap:18px;padding:0 28px 22px;font-size:32px;font-weight:800}
+.tel .hd i{width:70px;height:70px;border-radius:50%;background:#fff3;display:grid;place-items:center;font-style:normal;font-size:38px}
+.b{margin:22px 22px 0;max-width:470px;padding:20px 24px 12px;border-radius:26px;font-size:32px;line-height:1.3;background:#fff;box-shadow:0 2px 3px #0002}
+.b.yo{margin-left:auto;background:#d9fdd3}
+.b small{display:block;text-align:right;font-size:20px;color:#667781;margin-top:4px}
+.chips{display:flex;gap:12px;margin:14px 0 4px}.chips span{flex:1;text-align:center;border:3px solid #ced4da;border-radius:16px;padding:10px 0;font-weight:800;font-size:28px}
+.chips span.on{color:#fff}
+.btn{margin-top:14px;text-align:center;border-radius:18px;padding:16px;font-weight:900;font-size:32px;color:#fff}
+.sello{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:60px;font-weight:900;color:#fff;background:#2f9e44;border-radius:30px;padding:24px 40px;box-shadow:0 20px 40px #0005;white-space:nowrap}
+/* antes */
+.fant{left:3560px;top:880px;width:440px;height:600px}
+.reloj{left:3360px;top:560px;width:200px;height:200px;border-radius:50%;background:#f8f9fa;border:12px solid #868e96}
+.reloj i{position:absolute;left:calc(50% - 4px);top:50%;width:8px;height:70px;background:#212529;border-radius:4px;transform-origin:4px 0}
+/* lugar */
+.lugar{left:6600px;top:800px;width:840px;height:700px}
+.marco{position:absolute;left:7620px;top:620px;width:600px;height:200px;border-radius:40px;background:#fff;box-shadow:0 20px 40px #0003;display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900}
+/* fijo en pantalla */
+#sub{position:absolute;left:50px;right:50px;top:250px;text-align:center;font-size:80px;font-weight:900;line-height:1.2;color:#fff;text-shadow:0 4px 14px #000a,0 0 3px #000;z-index:20}
+#sub span{display:inline-block;margin:0 10px;padding:0 10px;border-radius:14px;border:6px solid transparent}
+#sub span.ya{opacity:.72}
+#eti{position:absolute;left:50%;top:1540px;transform:translateX(-50%);font-size:64px;font-weight:900;letter-spacing:2px;color:#fff;background:#000b;padding:18px 40px;border-radius:24px;border:7px solid #fff;white-space:nowrap;z-index:20}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:8}
+</style></head><body>
+<div id="mundo"><div id="cielo"></div><div id="luna"></div><div id="sol"></div><div id="suelo"></div>
+ <!-- 0 casa dormida -->
+ <svg class="obj casa" viewBox="0 0 420 420"><path d="M20 200 L210 40 L400 200z" fill="#c2410c"/><rect x="60" y="190" width="300" height="230" fill="#ffe8cc"/>
+  <rect x="100" y="240" width="90" height="90" rx="8" fill="#13204a" stroke="#adb5bd" stroke-width="8"/><rect x="240" y="300" width="80" height="120" rx="8" fill="#8a5a2b"/>
+  <text id="zzz" x="150" y="230" font-size="60" font-weight="900" fill="#fff">Z z z</text></svg>
+ <!-- 1 negocio cerrado -->
+ <div class="obj neg"><div class="letrero" id="letrero">EMOJI NEGOCIO</div><div class="ven" style="left:60px"></div><div class="ven" style="right:60px"></div><div class="puerta"></div><div class="cerr" id="cerr">CERRADO</div></div>
+ <!-- 2 mensaje -->
+ <div class="obj tel" id="t2" style="left:2400px;top:420px"><div class="p"><div class="hd hdc"><i>👤</i>QUIENMAY nuevo</div>
+  <div class="b yo" id="m2">Hola, ¿tienes lugar mañana? 🙏<small>11:00 p. m. ✓✓</small></div></div></div>
+ <!-- 3 antes: sin respuesta -->
+ <div class="obj reloj" id="reloj"><i id="mh"></i><i id="mm" style="height:50px;width:10px"></i></div>
+ <svg class="obj fant" viewBox="0 0 440 600"><g id="persona" stroke="#fff" stroke-width="8" stroke-dasharray="18 14" fill="none"><circle cx="220" cy="140" r="70"/><path d="M120 560 v-200 a100 100 0 0 1 200 0 v200"/></g>
+  <g id="cruz" stroke="#e03131" stroke-width="26" stroke-linecap="round"><path id="x1" d="M80 120 L360 520"/><path id="x2" d="M360 120 L80 520"/></g></svg>
+ <!-- 4 Confi agenda -->
+ <div class="obj tel" id="t4" style="left:4560px;top:420px"><div class="p"><div class="hd hdc"><i>🤖</i>Confi · NEGOCIO</div>
+  <div class="b yo">Hola, ¿tienes lugar mañana? 🙏<small>11:00 p. m. ✓✓</small></div>
+  <div class="b" id="m4">¡Claro! 😊 Tengo estos horarios:<div class="chips"><span>10:00</span><span>12:30</span><span id="c5">5:00</span></div><small>11:00 p. m.</small></div>
+  <div class="b" id="m4b">✅ Listo, te agendé mañana a las <b>5:00 p. m.</b><small>11:00 p. m.</small></div></div></div>
+ <!-- 5 recordatorio -->
+ <div class="obj tel" id="t5" style="left:5640px;top:420px"><div class="p"><div class="hd hdc"><i>✓</i>Confirmapp</div>
+  <div class="b" id="m5">Hola 👋 te recordamos tu cita <b>mañana a las 5:00 p. m.</b> ¿Confirmas?<div class="btn acbg" id="bconf">Confirmar</div><small>9:00 a. m.</small></div>
+  <div class="sello" id="sello">✅ Confirmó</div></div></div>
+ <!-- 6 lugar ocupado -->
+ <div class="obj lugar" id="lugar"></div>
+ <!-- 7 cierre -->
+ <div class="obj" id="cta" style="left:7640px;top:560px;width:800px;text-align:center">
+  <div style="width:190px;height:190px;margin:0 auto;border-radius:50px;display:grid;place-items:center" class="acbg"><svg width="130" height="130" viewBox="0 0 100 100"><path d="M18 20h64a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12H40L22 90l4-14h-8A12 12 0 0 1 6 64V32a12 12 0 0 1 12-12z" fill="#fff"/><path d="M30 48l12 12 26-26" stroke="#12b886" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div style="font-size:84px;font-weight:900;color:#0b1533;margin-top:30px;line-height:1.05">Confirmapp</div>
+  <div style="display:inline-block;margin-top:30px;background:#25d366;color:#04281c;border-radius:999px;padding:26px 56px;font-size:60px;font-weight:900">confirmapp.com.mx</div>
+  <div style="font-size:46px;font-weight:800;color:#0b1533;margin-top:26px">7 días gratis · sin tarjeta</div></div>
+</div>
+<div id="sub"></div><div id="eti"></div>
+<script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}');
+const AC=d.ac||'#0b7285', SUELO=d.suelo||'#2b8a3e', DIA=d.dia||'#a5d8ff', HI=d.hi||'#ffd43b';
+document.body.innerHTML=document.body.innerHTML.replaceAll('QUIENMAY',(d.quien||'cliente').replace(/^./,c=>c.toUpperCase())).replaceAll('NEGOCIO',d.negocio||'Tu negocio').replaceAll('EMOJI',d.emoji||'📅');
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+confiCrear($('mundo'),d.traje||'');
+$('cielo').style.background=`linear-gradient(90deg,#0b1533 0,#13204a 3300px,#3b2a5c 4700px,#f08c4a 5500px,#ffd8a8 6100px,${DIA} 6700px,${DIA} 8640px)`;
+$('suelo').style.background=`linear-gradient(180deg,${SUELO},color-mix(in srgb,${SUELO} 60%,#000))`;
+document.querySelectorAll('.hdc,.acbg').forEach(e=>e.style.background=AC);
+$('letrero').style.background=AC;
+for(let i=0;i<70;i++){const s=document.createElement('div');s.className='est';s.style.left=(i*97%4600)+'px';s.style.top=(80+(i*263%1100))+'px';s.style.opacity=(.3+(i%5)/7)*(1-(i*97%4600)/5200);$('mundo').insertBefore(s,$('luna'));}
+for(let i=0;i<60;i++){const m=document.createElement('div');m.className='mata';m.style.left=(i*149%8640)+'px';m.style.background=`color-mix(in srgb,${SUELO} 70%,#fff)`;m.style.transform=`scale(${.6+(i%4)/4})`;$('mundo').insertBefore(m,$('suelo').nextSibling);}
+// lugar: ilustración propia si existe, si no un emoji grande en un marco
+$('lugar').innerHTML=d.lugar&&d.lugar.endsWith('.svg')?`<img src="../ilus/${d.lugar}" style="width:840px"><div style="position:absolute;left:330px;top:150px;font-size:170px">😊</div>`:
+ `<div style="width:840px;height:620px;border-radius:60px;background:#fff;box-shadow:0 30px 60px #0003;display:grid;place-items:center;font-size:340px">${d.lugar||d.emoji||'😊'}</div>`;
+$('eti').style.borderColor=HI;
+for(let i=0;i<12;i++){const m=document.createElement('b');m.style.cssText=`position:absolute;left:50%;top:50%;width:8px;height:22px;margin:-11px 0 0 -4px;background:#495057;border-radius:3px;transform:rotate(${i*30}deg) translateY(-72px)`;$('reloj').appendChild(m);}
+const B=d.beats||[], CX=i=>i*1080+540;
+const CONFI=[[780,1530,1.2,'saluda',1],[1000+1080,1530,1.2,'apunta',1],[2160+880,1530,1.2,'apunta',.6],[3240+860,1530,0,'',0],[4320+880,1530,1.25,'apunta',.8],[5400+880,1530,1.25,'arriba',1.2],[6480+900,1530,1.25,'saluda',1],[7560+540,1640,1.9,'saluda',1]];
+window.pintar=function(t,D){
+  let k=0; B.forEach((b,i)=>{if(t>=b.t0)k=i;}); const b=B[k]||{t0:0,t1:D,esc:0,ws:[]}, u=t-b.t0, L=b.t1-b.t0;
+  const prev=B[k-1]?B[k-1].esc:b.esc, tr=ease(cl(u,0,.7));
+  const cx=CX(prev)+(CX(b.esc)-CX(prev))*tr, z=1.0+.05*cl(u,0,L)+.04*Math.sin(Math.PI*tr)*(prev!=b.esc);
+  $('mundo').style.transform=`translate(${540-cx*z}px,${960-960*z}px) scale(${z})`;
+  // Confi camina de un lugar al otro
+  const pa=CONFI[prev], pb=CONFI[b.esc], cxp=pa[0]+(pb[0]-pa[0])*tr, cyp=pa[1]+(pb[1]-pa[1])*tr, sc=pa[2]+(pb[2]-pa[2])*tr;
+  $('confi').style.opacity=sc>.05?1:0; if($('perro')) $('perro').style.opacity=sc>.05?1:0;
+  confi(t,cxp,cyp,Math.max(.01,sc),tr<1&&prev!=b.esc?'':pb[3],tr<1&&prev!=b.esc?1.5:pb[4],1);
+  // detalles vivos
+  $('zzz').setAttribute('transform',`translate(${10*Math.sin(t*2)} ${-12*Math.abs(Math.sin(t*1.5))})`);
+  $('cerr').style.transform=`rotate(${8*Math.sin(t*2.2)}deg)`;
+  const e=t-(B.find(x=>x.esc==2)||{t0:0}).t0; $('m2').style.opacity=cl(e,.3,.6); $('m2').style.transform=`scale(${.8+.2*ease(cl(e,.3,.6))})`;
+  const a3=t-(B.find(x=>x.esc==3)||{t0:0}).t0; $('mh').style.transform=`rotate(${a3*180}deg)`;$('mm').style.transform=`rotate(${a3*25}deg)`;
+  $('persona').setAttribute('transform',`translate(${Math.max(0,a3-.4)*60} 0)`);
+  const xs=cl(a3,1,1.4), xs2=cl(a3,1.3,1.7); $('x1').style.strokeDasharray='500';$('x1').style.strokeDashoffset=500*(1-xs);$('x2').style.strokeDasharray='500';$('x2').style.strokeDashoffset=500*(1-xs2);
+  const a4=t-(B.find(x=>x.esc==4)||{t0:0}).t0, b4=B.find(x=>x.esc==4), L4=b4?b4.t1-b4.t0:3;
+  $('m4').style.opacity=cl(a4,.5,.8); const on=a4>L4*.55; $('c5').className=on?'on':''; $('c5').style.background=on?AC:''; $('c5').style.borderColor=on?AC:'';
+  $('m4b').style.opacity=cl(a4,L4*.75,L4*.75+.3);
+  const b5=B.filter(x=>x.esc==5), a5=t-(b5[0]||{t0:0}).t0, tc=b5[1]?b5[1].t0-b5[0].t0+.3:2;
+  $('m5').style.opacity=cl(a5,.3,.6); $('bconf').style.transform=`scale(${1-.08*Math.sin(Math.PI*cl(a5,tc,tc+.3))})`;
+  const sl=cl(a5,tc+.3,tc+.6); $('sello').style.opacity=sl; $('sello').style.transform=`translate(-50%,-50%) scale(${.5+.5*ease(sl)+.1*Math.sin(Math.PI*sl)}) rotate(-6deg)`;
+  // subtítulo palabra por palabra (bloques de 3)
+  const ws=b.ws||[]; let w=-1; ws.forEach((x,i)=>{if(t>=x[1])w=i;});
+  if(t<0.04&&B[0]){$('sub').innerHTML=B[0].ws.map((x,i)=>`<span style="${i<2?`border-color:${HI}`:''}">${x[0]}</span>`).join('');}
+  else if(w<0){$('sub').innerHTML='';} else {const g=Math.floor(w/3)*3; $('sub').innerHTML=ws.slice(g,w+1).map((x,i)=>`<span class="${g+i<w?'ya':''}" style="${g+i==w?`border-color:${HI}`:''}">${x[0]}</span>`).join('');}
+  // etiqueta
+  const et=b.et||''; $('eti').textContent=et; const ep=cl(u,.15,.45); $('eti').style.opacity=et?ep:0; $('eti').style.transform=`translateX(-50%) scale(${.6+.4*ease(ep)})`;
+};
+pintar(0,30);
+</script></body></html>

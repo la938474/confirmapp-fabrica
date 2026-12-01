@@ -14,7 +14,10 @@ tin = [i.name for i in sess.get_inputs() if i.name not in ('style', 'speed')][0]
 V = dict(np.load(D + 'voices.bin'))
 
 def estilo(nombre):
-    MEZ = {'dora_brillante': [('ef_dora', .72), ('af_heart', .28)], 'alex_grave': [('em_alex', .7), ('am_michael', .3)]}
+    MEZ = {'dora_brillante': [('ef_dora', .72), ('af_heart', .28)], 'alex_grave': [('em_alex', .7), ('am_michael', .3)],
+           'santa_calido': [('em_santa', .78), ('am_puck', .22)], 'dora_suave': [('ef_dora', .8), ('af_bella', .2)],
+           'alex_joven': [('em_alex', .72), ('am_puck', .28)], 'dora_clara': [('ef_dora', .75), ('af_nova', .25)],
+           'santa_firme': [('em_santa', .75), ('am_onyx', .25)]}
     if nombre in MEZ: return sum(V[k] * w for k, w in MEZ[nombre])
     return V[nombre]
 
