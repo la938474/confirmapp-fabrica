@@ -406,5 +406,141 @@
   "gancho": "11:47 p. m. Te escribe una clienta… (Confi para veterinarias)",
   "formato": "confi",
   "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-sabias-barberia",
+  "fecha": "2026-11-30",
+  "giro": "barberia",
+  "gancho": "¿Sabías que tu barbería puede agendar clientes mientras tú haces un fade?",
+  "formato": "sabias",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-sabias-bodas",
+  "fecha": "2026-11-30",
+  "giro": "bodas",
+  "gancho": "¿Sabías que puedes saber cuántos invitados van a tu boda sin llamarle a nadie?",
+  "formato": "sabias",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-11-30-sabias-canina",
+  "fecha": "2026-11-30",
+  "giro": "canina",
+  "gancho": "¿Sabías que los dueños de perritos pueden agendar el baño a cualquier hora?",
+  "formato": "sabias",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-11-30-sabias-consultor",
+  "fecha": "2026-11-30",
+  "giro": "consultor",
+  "gancho": "¿Sabías que tu despacho puede agendar asesorías mientras tú estás en junta?",
+  "formato": "sabias",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-sabias-dental",
+  "fecha": "2026-11-30",
+  "giro": "dental",
+  "gancho": "¿Sabías que tu agenda puede trabajar mientras tú duermes? (dental)",
+  "formato": "sabias",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-11-30-sabias-entrenador",
+  "fecha": "2026-11-30",
+  "giro": "entrenador",
+  "gancho": "¿Sabías que tus clientes pueden apartar su entrenamiento mientras tú das clase?",
+  "formato": "sabias",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-11-30-sabias-especialista-dental",
+  "fecha": "2026-11-30",
+  "giro": "especialista_dental",
+  "gancho": "¿Sabías que tu clínica puede recordar cada cita de tus pacientes sin que tú escribas un mensaje?",
+  "formato": "sabias",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-11-30-sabias-medico",
+  "fecha": "2026-11-30",
+  "giro": "medico",
+  "gancho": "¿Sabías que tu consultorio puede agendar citas aunque ya hayas cerrado?",
+  "formato": "sabias",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-11-30-sabias-nutricion",
+  "fecha": "2026-11-30",
+  "giro": "nutricion",
+  "gancho": "¿Sabías que puedes recordarle su cita a cada paciente sin mandar un solo mensaje?",
+  "formato": "sabias",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-11-30-sabias-otro",
+  "fecha": "2026-11-30",
+  "giro": "otro",
+  "gancho": "¿Sabías que tu negocio puede contestar mensajes mientras tú duermes?",
+  "formato": "sabias",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-sabias-psicologia",
+  "fecha": "2026-11-30",
+  "giro": "psicologia",
+  "gancho": "¿Sabías que tus pacientes pueden agendar su sesión sin que tú interrumpas tu consulta?",
+  "formato": "sabias",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-11-30-sabias-salon",
+  "fecha": "2026-11-30",
+  "giro": "salon",
+  "gancho": "¿Sabías que tu salón puede agendar clientas mientras tú estás pintando un cabello?",
+  "formato": "sabias",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-11-30-sabias-spa",
+  "fecha": "2026-11-30",
+  "giro": "spa",
+  "gancho": "¿Sabías que tu spa puede contestar mensajes sin romper la calma de un masaje?",
+  "formato": "sabias",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-11-30-sabias-tatuaje",
+  "fecha": "2026-11-30",
+  "giro": "tatuaje",
+  "gancho": "¿Sabías que tu estudio puede apartar sesiones mientras tú sigues tatuando?",
+  "formato": "sabias",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-11-30-sabias-tutor",
+  "fecha": "2026-11-30",
+  "giro": "tutor",
+  "gancho": "¿Sabías que tus alumnos pueden apartar su clase sin escribirte mil mensajes?",
+  "formato": "sabias",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-11-30-sabias-unas",
+  "fecha": "2026-11-30",
+  "giro": "unas",
+  "gancho": "¿Sabías que puedes agendar clientas sin tocar el celular con las uñas recién pintadas?",
+  "formato": "sabias",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-11-30-sabias-veterinaria",
+  "fecha": "2026-11-30",
+  "giro": "veterinaria",
+  "gancho": "¿Sabías que tu veterinaria puede agendar vacunas aunque ya hayas cerrado?",
+  "formato": "sabias",
+  "voz": "dora_clara"
  }
 ]
