@@ -427,7 +427,7 @@ def hacer_sabias(ruta):
     import kok
     hoy = datetime.date.today().isoformat(); os.makedirs(f'{R}/salida', exist_ok=True)
     for g in json.load(open(ruta)):
-        G = GIROS[g['giro']]; vid = g['id'] if g['id'][:4].isdigit() else f"{hoy}-{g['id']}"
+        G = GIROS.get(g['giro'], GIROS['otro']); vid = g['id'] if g['id'][:4].isdigit() else f"{hoy}-{g['id']}"
         T = f'{R}/trabajo/sabias/{vid}'; os.makedirs(T, exist_ok=True); partes, beats, t = [], [], 0.0
         for i, (x, esc, et) in enumerate(g['frases']):
             raw, o = f'{T}/{i}.raw.wav', f'{T}/{i}.wav'
@@ -440,7 +440,7 @@ def hacer_sabias(ruta):
         sh('ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{T}/l.txt', f'{T}/voz.wav')
         D = round(t, 2)
         datos = {'beats': beats, 'negocio': g.get('negocio', G.get('negocio', 'Tu negocio')), 'emoji': g.get('emoji', G.get('emoji', '📅')),
-                 'quien': g.get('quien', G.get('cliente', 'cliente')), 'lugar': g.get('lugar', ''), 'traje': g.get('traje', g['giro']),
+                 'quien': g.get('quien', G.get('cliente', 'cliente')), 'lugar': g.get('lugar', ''), 'traje': g.get('traje', g['giro']), 'html': g.get('html', {}),
                  **{k: g[k] for k in ('ac', 'suelo', 'dia', 'hi') if k in g}}
         q = urllib.parse.urlencode({'d': json.dumps(datos, ensure_ascii=False)})
         sh('node', f'{A}/anim/grabar.js', f'{A}/anim/sabias.html', q, str(D), f'{T}/v.mp4', env={**os.environ, 'ANCHO': '1080', 'ALTO': '1920'})

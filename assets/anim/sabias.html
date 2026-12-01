@@ -7,8 +7,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans
 #mundo{position:absolute;left:0;top:0;width:8640px;height:1920px;transform-origin:0 0}
 #cielo{position:absolute;inset:0}
 .est{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff}
-#luna{position:absolute;left:760px;top:330px;width:170px;height:170px;border-radius:50%;background:#fff3bf;box-shadow:0 0 80px 20px #fff3bf55}
-#luna:after{content:'';position:absolute;left:46px;top:-14px;width:170px;height:170px;border-radius:50%;background:#13204a}
+#luna{position:absolute;left:760px;top:330px;width:170px;height:170px;border-radius:50%;background:transparent;box-shadow:inset 46px -16px 0 0 #fff3bf;filter:drop-shadow(0 0 30px #fff3bf88)}
 #sol{position:absolute;left:5650px;top:700px;width:260px;height:260px;border-radius:50%;background:radial-gradient(#fff3bf,#ffd43b);box-shadow:0 0 140px 50px #ffd43b88}
 #suelo{position:absolute;left:0;top:1480px;width:8640px;height:440px}
 .mata{position:absolute;top:1452px;width:70px;height:40px;border-radius:40px 40px 0 0}
@@ -48,25 +47,25 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans
 </style></head><body>
 <div id="mundo"><div id="cielo"></div><div id="luna"></div><div id="sol"></div><div id="suelo"></div>
  <!-- 0 casa dormida -->
- <svg class="obj casa" viewBox="0 0 420 420"><path d="M20 200 L210 40 L400 200z" fill="#c2410c"/><rect x="60" y="190" width="300" height="230" fill="#ffe8cc"/>
+ <svg class="obj casa" viewBox="0 0 420 420"><path id="techo" d="M20 200 L210 40 L400 200z" fill="#c2410c"/><rect x="60" y="190" width="300" height="230" fill="#ffe8cc"/>
   <rect x="100" y="240" width="90" height="90" rx="8" fill="#13204a" stroke="#adb5bd" stroke-width="8"/><rect x="240" y="300" width="80" height="120" rx="8" fill="#8a5a2b"/>
   <text id="zzz" x="150" y="230" font-size="60" font-weight="900" fill="#fff">Z z z</text></svg>
  <!-- 1 negocio cerrado -->
  <div class="obj neg"><div class="letrero" id="letrero">EMOJI NEGOCIO</div><div class="ven" style="left:60px"></div><div class="ven" style="right:60px"></div><div class="puerta"></div><div class="cerr" id="cerr">CERRADO</div></div>
  <!-- 2 mensaje -->
- <div class="obj tel" id="t2" style="left:2400px;top:420px"><div class="p"><div class="hd hdc"><i>👤</i>QUIENMAY nuevo</div>
+ <div class="obj tel" id="t2" style="left:2400px;top:420px"><div class="p"><div class="hd hdc" id="h2"><i>👤</i>QUIENMAY nuevo</div>
   <div class="b yo" id="m2">Hola, ¿tienes lugar mañana? 🙏<small>11:00 p. m. ✓✓</small></div></div></div>
  <!-- 3 antes: sin respuesta -->
  <div class="obj reloj" id="reloj"><i id="mh"></i><i id="mm" style="height:50px;width:10px"></i></div>
  <svg class="obj fant" viewBox="0 0 440 600"><g id="persona" stroke="#fff" stroke-width="8" stroke-dasharray="18 14" fill="none"><circle cx="220" cy="140" r="70"/><path d="M120 560 v-200 a100 100 0 0 1 200 0 v200"/></g>
   <g id="cruz" stroke="#e03131" stroke-width="26" stroke-linecap="round"><path id="x1" d="M80 120 L360 520"/><path id="x2" d="M360 120 L80 520"/></g></svg>
  <!-- 4 Confi agenda -->
- <div class="obj tel" id="t4" style="left:4560px;top:420px"><div class="p"><div class="hd hdc"><i>🤖</i>Confi · NEGOCIO</div>
-  <div class="b yo">Hola, ¿tienes lugar mañana? 🙏<small>11:00 p. m. ✓✓</small></div>
+ <div class="obj tel" id="t4" style="left:4560px;top:420px"><div class="p"><div class="hd hdc" id="h4"><i>🤖</i>Confi · NEGOCIO</div>
+  <div class="b yo" id="m4a">Hola, ¿tienes lugar mañana? 🙏<small>11:00 p. m. ✓✓</small></div>
   <div class="b" id="m4">¡Claro! 😊 Tengo estos horarios:<div class="chips"><span>10:00</span><span>12:30</span><span id="c5">5:00</span></div><small>11:00 p. m.</small></div>
   <div class="b" id="m4b">✅ Listo, te agendé mañana a las <b>5:00 p. m.</b><small>11:00 p. m.</small></div></div></div>
  <!-- 5 recordatorio -->
- <div class="obj tel" id="t5" style="left:5640px;top:420px"><div class="p"><div class="hd hdc"><i>✓</i>Confirmapp</div>
+ <div class="obj tel" id="t5" style="left:5640px;top:420px"><div class="p"><div class="hd hdc" id="h5"><i>✓</i>Confirmapp</div>
   <div class="b" id="m5">Hola 👋 te recordamos tu cita <b>mañana a las 5:00 p. m.</b> ¿Confirmas?<div class="btn acbg" id="bconf">Confirmar</div><small>9:00 a. m.</small></div>
   <div class="sello" id="sello">✅ Confirmó</div></div></div>
  <!-- 6 lugar ocupado -->
@@ -86,10 +85,13 @@ const AC=d.ac||'#0b7285', SUELO=d.suelo||'#2b8a3e', DIA=d.dia||'#a5d8ff', HI=d.h
 document.body.innerHTML=document.body.innerHTML.replaceAll('QUIENMAY',(d.quien||'cliente').replace(/^./,c=>c.toUpperCase())).replaceAll('NEGOCIO',d.negocio||'Tu negocio').replaceAll('EMOJI',d.emoji||'📅');
 const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
 confiCrear($('mundo'),d.traje||'');
-$('cielo').style.background=`linear-gradient(90deg,#0b1533 0,#13204a 3300px,#3b2a5c 4700px,#f08c4a 5500px,#ffd8a8 6100px,${DIA} 6700px,${DIA} 8640px)`;
+for(const k in (d.html||{})) if($(k)) $(k).innerHTML=d.html[k];  // textos propios (p. ej. bodas)
+const N1=`color-mix(in srgb,#0b1533 62%,${AC})`, N2=`color-mix(in srgb,#13204a 70%,${AC})`;
+$('cielo').style.background=`linear-gradient(90deg,${N1} 0,${N2} 3300px,#3b2a5c 4700px,#f08c4a 5500px,#ffd8a8 6100px,${DIA} 6700px,${DIA} 8640px)`;
 $('suelo').style.background=`linear-gradient(180deg,${SUELO},color-mix(in srgb,${SUELO} 60%,#000))`;
 document.querySelectorAll('.hdc,.acbg').forEach(e=>e.style.background=AC);
 $('letrero').style.background=AC;
+$('techo').setAttribute('fill',AC);document.body.style.background=N1;document.body.style.setProperty('--noche',`color-mix(in srgb,${N1} 75%,${N2})`);
 for(let i=0;i<70;i++){const s=document.createElement('div');s.className='est';s.style.left=(i*97%4600)+'px';s.style.top=(80+(i*263%1100))+'px';s.style.opacity=(.3+(i%5)/7)*(1-(i*97%4600)/5200);$('mundo').insertBefore(s,$('luna'));}
 for(let i=0;i<60;i++){const m=document.createElement('div');m.className='mata';m.style.left=(i*149%8640)+'px';m.style.background=`color-mix(in srgb,${SUELO} 70%,#fff)`;m.style.transform=`scale(${.6+(i%4)/4})`;$('mundo').insertBefore(m,$('suelo').nextSibling);}
 // lugar: ilustración propia si existe, si no un emoji grande en un marco

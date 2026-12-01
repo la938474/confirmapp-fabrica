@@ -149,6 +149,14 @@ barbería, uñas largas pintadas en uñas, perrito en veterinaria y estética ca
 Confi lo entiende → contesta al instante → recordatorio y confirma → cae en tu agenda → cierre. Ejemplo: `guiones/2026-11-30-confi.json`.
 Cada giro lleva su propio color (`tema` en el guion: "fondo,acento,brillo"); Confi se queda verde. No copiar mascotas ni anuncios de otras marcas.
 
+## Formato "¿Sabías que…?" con Confi (Luis lo aprobó el 30-nov; el que más retiene)
+`python3 fabrica.py sabias guiones/<x>.json` (ejemplo completo con 16 giros + bodas: `guiones/2026-11-30-sabias.json`).
+Un solo mundo ilustrado que la cámara recorre de noche a día, subtítulo palabra por palabra arriba (la palabra actual en recuadro),
+etiqueta grande abajo por frase y Confi (vestido del giro) caminando. Guion que engancha: pregunta "¿Sabías que…?" → problema de
+noche → "Antes…" (X roja) → "Ahora, Confi…" → "lo más curioso" (recordatorio y confirma) → el lugar lleno → 7 días gratis.
+Cada giro con sus colores (`ac`, `hi`, `suelo`, `dia`) y voces distintas (rotar: dora_brillante, alex_grave, dora_suave,
+alex_joven, dora_clara, santa_firme, santa_calido). Bodas usa `html` para cambiar textos (invitados, recordatorios 1 mes/1 semana/1 día).
+
 ## Videos con avatar IA (HeyGen a mano + todo lo demás automático)
 Luis prefiere la calidad de HeyGen (plan gratis, a mano). El flujo:
 1. Cada lunes GitHub (`avatar-ia.yml` → `avatar_ia.py --kit`) prepara en `kit-heygen/<num>-<personaje>/` la foto
