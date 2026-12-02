@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-02T20:15:02+00:00",
+ "leido": "2026-12-02T22:13:23+00:00",
  "resumen": {
-  "pendientes_por_publicar": 44,
+  "pendientes_por_publicar": 43,
   "comentarios_7_dias": 1,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-especialista-dental-app-en-vivo",
+    "giro": "especialista_dental",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para ortodoncistas y especialistas",
+    "fecha": "2026-12-02",
+    "vistas": 1,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-entrenador-app-en-vivo",
     "giro": "entrenador",
@@ -21,7 +32,7 @@
     "giro": "dental",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu consultorio dental",
     "fecha": "2026-12-02",
-    "vistas": 18,
+    "vistas": 19,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "¿Tienes un spa? 🧖‍♀️ Tus clientes confirman su masaje solos por WhatsApp ✅",
     "fecha": "2026-11-18",
     "vistas": 2,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "manual-e333782c",
-    "giro": "veterinaria",
-    "gancho": "¿Tienes veterinaria? 🐾 Recordatorios automáticos para cada consulta y vacuna ✅",
-    "fecha": "2026-11-18",
-    "vistas": 4,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
