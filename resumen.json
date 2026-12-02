@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-02T00:54:24+00:00",
+ "leido": "2026-12-02T03:34:36+00:00",
  "resumen": {
-  "pendientes_por_publicar": 46,
+  "pendientes_por_publicar": 45,
   "comentarios_7_dias": 1,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-dental-app-en-vivo",
+    "giro": "dental",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu consultorio dental",
+    "fecha": "2026-12-02",
+    "vistas": 2,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-consultor-app-en-vivo",
     "giro": "consultor",
@@ -32,7 +43,7 @@
     "giro": "barberia",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu barbería",
     "fecha": "2026-12-01",
-    "vistas": 6,
+    "vistas": 9,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -54,7 +65,7 @@
     "giro": "otro",
     "gancho": "¿Quieres Confirmapp como app en tu iPhone? Te enseño.",
     "fecha": "2026-11-30",
-    "vistas": 6,
+    "vistas": 7,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
@@ -65,7 +76,7 @@
     "giro": "tatuaje",
     "gancho": "Sábado, 11 am. Sesión larga apartada. Nadie llega.",
     "fecha": "2026-11-30",
-    "vistas": 53,
+    "vistas": 56,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -430,17 +441,6 @@
     "fecha": "2026-11-17",
     "vistas": 15,
     "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "manual-90e23486",
-    "giro": "nutricion",
-    "gancho": "¿Eres nutriólogo? 🥗 Tus pacientes confirman su consulta solos y no pierdes citas ✅",
-    "fecha": "2026-11-17",
-    "vistas": 11,
-    "likes": 0,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
