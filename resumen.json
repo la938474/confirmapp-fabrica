@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-03T20:15:00+00:00",
+ "leido": "2026-12-03T22:07:58+00:00",
  "resumen": {
-  "pendientes_por_publicar": 41,
+  "pendientes_por_publicar": 40,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-nutricion-app-en-vivo",
+    "giro": "nutricion",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para nutriólogos",
+    "fecha": "2026-12-03",
+    "vistas": 3,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-medico-app-en-vivo",
     "giro": "medico",
@@ -432,17 +443,6 @@
     "likes": 0,
     "compartidos": 0,
     "guardados": 1,
-    "comentarios": 0
-   },
-   {
-    "id": "manual-002a5bf2",
-    "giro": "entrenador",
-    "gancho": "¿Eres entrenador? 🏋️ Tus clientes confirman su sesión y ya no te dejan plantado ✅",
-    "fecha": "2026-11-19",
-    "vistas": 4,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
     "comentarios": 0
    }
   ]
