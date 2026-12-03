@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-03T00:14:02+00:00",
+ "leido": "2026-12-03T02:51:19+00:00",
  "resumen": {
-  "pendientes_por_publicar": 43,
+  "pendientes_por_publicar": 42,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-general-app-en-vivo",
+    "giro": "otro",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para cualquier negocio con citas",
+    "fecha": "2026-12-03",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-especialista-dental-app-en-vivo",
     "giro": "especialista_dental",
@@ -429,17 +440,6 @@
     "gancho": "¿Eres especialista dental? 🦷 Ortodoncia, endodoncia, implantes: tus pacientes confirman s",
     "fecha": "2026-11-19",
     "vistas": 13,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "manual-2bd82001",
-    "giro": "spa",
-    "gancho": "¿Tienes un spa? 🧖‍♀️ Tus clientes confirman su masaje solos por WhatsApp ✅",
-    "fecha": "2026-11-18",
-    "vistas": 2,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
