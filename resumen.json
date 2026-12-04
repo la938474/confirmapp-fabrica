@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-04T19:29:56+00:00",
+ "leido": "2026-12-04T21:06:31+00:00",
  "resumen": {
-  "pendientes_por_publicar": 38,
+  "pendientes_por_publicar": 37,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-spa-app-en-vivo",
+    "giro": "spa",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu spa",
+    "fecha": "2026-12-04",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-salon-app-en-vivo",
     "giro": "salon",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu salón de belleza",
     "fecha": "2026-12-04",
-    "vistas": 2,
+    "vistas": 7,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -21,7 +32,7 @@
     "giro": "psicologia",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para psicólogos",
     "fecha": "2026-12-04",
-    "vistas": 6,
+    "vistas": 10,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "¿Eres consultor, abogado o contador? 💼 Tus clientes confirman su reunión solos ✅",
     "fecha": "2026-11-21",
     "vistas": 3,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "manual-9ff48124",
-    "giro": "tutor",
-    "gancho": "¿Das clases o tutorías? 📚 Tus alumnos confirman su clase por WhatsApp solos ✅",
-    "fecha": "2026-11-21",
-    "vistas": 4,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
