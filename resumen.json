@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-05T19:12:36+00:00",
+ "leido": "2026-12-05T20:09:28+00:00",
  "resumen": {
-  "pendientes_por_publicar": 36,
+  "pendientes_por_publicar": 35,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-unas-app-en-vivo",
+    "giro": "unas",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu estudio de uñas",
+    "fecha": "2026-12-05",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-tatuaje-app-en-vivo",
     "giro": "tatuaje",
@@ -429,17 +440,6 @@
     "gancho": "Doctor, ¿sillón vacío por un plantón?",
     "fecha": "2026-11-22",
     "vistas": 20,
-    "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "manual-1ac72e49",
-    "giro": "otro",
-    "gancho": "¿Tu negocio trabaja con citas? ✨ Confirmaciones automáticas por WhatsApp ✅",
-    "fecha": "2026-11-22",
-    "vistas": 3,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
