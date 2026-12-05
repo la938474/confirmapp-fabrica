@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-05T01:45:31+00:00",
+ "leido": "2026-12-05T03:18:30+00:00",
  "resumen": {
-  "pendientes_por_publicar": 37,
+  "pendientes_por_publicar": 36,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-tatuaje-app-en-vivo",
+    "giro": "tatuaje",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu estudio de tatuaje",
+    "fecha": "2026-12-05",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-spa-app-en-vivo",
     "giro": "spa",
@@ -430,17 +441,6 @@
     "fecha": "2026-11-22",
     "vistas": 3,
     "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "manual-dc43ae4c",
-    "giro": "consultor",
-    "gancho": "¿Eres consultor, abogado o contador? 💼 Tus clientes confirman su reunión solos ✅",
-    "fecha": "2026-11-21",
-    "vistas": 3,
-    "likes": 0,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
