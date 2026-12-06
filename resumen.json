@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-06T01:30:42+00:00",
+ "leido": "2026-12-06T03:08:13+00:00",
  "resumen": {
-  "pendientes_por_publicar": 35,
+  "pendientes_por_publicar": 34,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-26-veterinaria-app-en-vivo",
+    "giro": "veterinaria",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu veterinaria",
+    "fecha": "2026-12-06",
+    "vistas": 1,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-unas-app-en-vivo",
     "giro": "unas",
@@ -21,7 +32,7 @@
     "giro": "tatuaje",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu estudio de tatuaje",
     "fecha": "2026-12-05",
-    "vistas": 10,
+    "vistas": 11,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "Tu WhatsApp agenda citas mientras consultas",
     "fecha": "2026-11-22",
     "vistas": 6,
-    "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-15-dental-problema",
-    "giro": "dental",
-    "gancho": "Doctor, ¿sillón vacío por un plantón?",
-    "fecha": "2026-11-22",
-    "vistas": 20,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
