@@ -1,10 +1,65 @@
 {
- "leido": "2026-12-07T19:43:03+00:00",
+ "leido": "2026-12-07T21:15:08+00:00",
  "resumen": {
-  "pendientes_por_publicar": 34,
+  "pendientes_por_publicar": 29,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-confi-dental",
+    "giro": "dental",
+    "gancho": "11:47 p. m. Te escribe un paciente… (Confi para dentistas)",
+    "fecha": "2026-12-07",
+    "vistas": 10,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
+   {
+    "id": "2026-11-30-confi-consultor",
+    "giro": "consultor",
+    "gancho": "11:47 p. m. Te escribe un cliente… (Confi para consultores, abogados y contadores)",
+    "fecha": "2026-12-07",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
+   {
+    "id": "2026-11-30-confi-canina",
+    "giro": "canina",
+    "gancho": "11:47 p. m. Te escribe una clienta… (Confi para estéticas caninas)",
+    "fecha": "2026-12-07",
+    "vistas": 9,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
+   {
+    "id": "2026-11-30-confi-barberia",
+    "giro": "barberia",
+    "gancho": "11:47 p. m. Te escribe un cliente… (Confi para barberías)",
+    "fecha": "2026-12-07",
+    "vistas": 18,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
+   {
+    "id": "2026-11-26-tutor-app-en-vivo",
+    "giro": "tutor",
+    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para maestros y tutores",
+    "fecha": "2026-12-07",
+    "vistas": 2,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-26-veterinaria-app-en-vivo",
     "giro": "veterinaria",
@@ -386,61 +441,6 @@
     "fecha": "2026-11-24",
     "vistas": 6,
     "likes": 2,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-17-avatar-dental-recepcionista",
-    "giro": "dental",
-    "gancho": "¿Todavía confirmas las citas de mañana una por una?",
-    "fecha": "2026-11-24",
-    "vistas": 9,
-    "likes": 3,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-17-avatar-barberia-barbero",
-    "giro": "barberia",
-    "gancho": "Imagina: estás en tu barbería haciendo un fade y no puedes contestar",
-    "fecha": "2026-11-23",
-    "vistas": 17,
-    "likes": 3,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-16-avatar-medico-confirchat",
-    "giro": "medico",
-    "gancho": "¿Quién contesta tu WhatsApp mientras consultas?",
-    "fecha": "2026-11-23",
-    "vistas": 11,
-    "likes": 3,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 2
-   },
-   {
-    "id": "2026-11-15-salon-pov",
-    "giro": "salon",
-    "gancho": "POV: tus clientas confirman solas",
-    "fecha": "2026-11-23",
-    "vistas": 32,
-    "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-15-medico-funcion",
-    "giro": "medico",
-    "gancho": "Tu WhatsApp agenda citas mientras consultas",
-    "fecha": "2026-11-22",
-    "vistas": 6,
-    "likes": 1,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
