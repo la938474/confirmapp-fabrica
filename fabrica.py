@@ -441,11 +441,7 @@ def hacer_sabias(ruta):
         sh('ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{T}/l.txt', f'{T}/voz.wav')
         D = round(t, 2)
         datos = {'beats': beats, 'negocio': g.get('negocio', G.get('negocio', 'Tu negocio')), 'emoji': g.get('emoji', G.get('emoji', '📅')),
-<<<<<<< Updated upstream
-                 'quien': g.get('quien', G.get('cliente', 'cliente')), 'lugar': g.get('lugar', ''), 'traje': g.get('traje', g['giro']), 'html': g.get('html', {}), **{k: g[k] for k in ('hook', 'hookHi') if k in g}, **g.get('extra', {}),
-=======
-                 'quien': g.get('quien', G.get('cliente', 'cliente')), 'lugar': g.get('lugar', ''), 'traje': g.get('traje', g['giro']), 'html': g.get('html', {}), **{k: g[k] for k in ('hook', 'hookHi', 'x') if k in g},
->>>>>>> Stashed changes
+                 'quien': g.get('quien', G.get('cliente', 'cliente')), 'lugar': g.get('lugar', ''), 'traje': g.get('traje', g['giro']), 'html': g.get('html', {}), **{k: g[k] for k in ('hook', 'hookHi', 'x') if k in g}, **g.get('extra', {}),
                  **{k: g[k] for k in ('ac', 'suelo', 'dia', 'hi') if k in g}}
         q = urllib.parse.urlencode({'d': json.dumps(datos, ensure_ascii=False)})
         sh('node', f'{A}/anim/grabar.js', f"{A}/anim/{g.get('pagina', 'sabias.html')}", q, str(D), f'{T}/v.mp4', env={**os.environ, 'ANCHO': '1080', 'ALTO': '1920'})
