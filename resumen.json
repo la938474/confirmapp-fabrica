@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-08T14:32:54+00:00",
+ "leido": "2026-12-08T16:24:17+00:00",
  "resumen": {
-  "pendientes_por_publicar": 44,
+  "pendientes_por_publicar": 43,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-confi-medico",
+    "giro": "medico",
+    "gancho": "11:47 p. m. Te escribe un paciente… (Confi para consultorios médicos)",
+    "fecha": "2026-12-08",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-confi-especialista-dental",
     "giro": "especialista_dental",
@@ -175,7 +186,7 @@
     "giro": "otro",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para cualquier negocio con citas",
     "fecha": "2026-12-03",
-    "vistas": 5,
+    "vistas": 6,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
@@ -430,17 +441,6 @@
     "fecha": "2026-11-25",
     "vistas": 6,
     "likes": 2,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-22-tiktok-autoagenda",
-    "giro": "dental",
-    "gancho": "¿Ya tienes la agenda inteligente de Confirmapp?",
-    "fecha": "2026-11-25",
-    "vistas": 4,
-    "likes": 1,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
