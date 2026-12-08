@@ -15,6 +15,9 @@ Cada video en `cola.json` trae `tipo` (`avatar` o `plantilla`; van intercalados)
 - Funciona con **Google Calendar u Outlook**. **7 días gratis, sin tarjeta**, en confirmapp.com.mx.
 - Planes desde **$149 al mes** (México). Funciona en varios países de Latinoamérica.
 - Si invitas a un colega con tu código, ganan 7 días más los dos.
+- **Perfil público** (Luis, 8-dic): registras tu negocio y activas tu perfil público; la gente que busca tu giro en internet
+  encuentra Confirmapp, ve perfiles, calificación y distancia, y agenda sola 24/7. Confirmapp se anuncia todos los días
+  (no prometer clientes). Videos: `pagina: directorio.html` (var A dueño / B cliente), perfiles inventados con "Perfiles de ejemplo".
 - Giros: ver `assets/giros.json`.
 
 ## Reglas (no romper)
