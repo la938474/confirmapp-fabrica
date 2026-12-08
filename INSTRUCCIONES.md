@@ -81,12 +81,22 @@ Antes de escribir, lee los últimos ~10 ganchos del historial y del resumen. **P
   falta otra (silla de barbería, sofá de terapia, camilla, tocador de salón), dibújala como SVG sencillo y plano con los colores
   del giro, revísala con Read y guárdala ahí para reusarla.
 
-**Hashtags: exactamente 5** (Instagram ya no permite más): 1 amplio de negocio (#emprendedores, #negociosmexico,
-#pymesmexico, #emprenderenmexico, #tipsdenegocio), 2 del giro y que la gente sí busque (ej. #dentista #odontologia,
-#barberia #barbershop, #psicologia #terapia, #salondebelleza #estilista, #medico #consultorio), 1 local o de tema
-(#mexico, #cdmx, #monterrey, #guadalajara, #agendadigital, #citasporwhatsapp) y siempre #confirmapp.
-Varía cuáles usas; no pongas siempre los mismos. La primera línea del caption también lleva palabras que se buscan
-(ej. "agenda de citas por WhatsApp para dentistas"), porque Instagram también busca por texto.
+**Hashtags: exactamente 5** (Instagram ya no permite más). Los hashtags ya no hacen viral un video por sí solos: Instagram y
+TikTok ahora buscan sobre todo por **palabras del texto** (caption, subtítulos y lo que dice la voz). Por eso:
+1. **Primera línea del caption = lo que la gente escribe en el buscador**, con el giro y la intención. Rotar entre:
+   "Registra tu negocio en internet y recibe citas 24/7", "Agenda de citas en línea para <giro>", "Cómo conseguir más
+   clientes para tu <giro>", "<Giro> cerca de mí: agenda por WhatsApp", "Página para que tus clientes agenden solos".
+2. Repetir esas palabras en la voz y en los subtítulos (el buscador también lee lo que se dice).
+3. Los 5 hashtags = 1 amplio + 2 del giro + 1 de intención + #confirmapp. Variar de un video a otro:
+   - Amplio: #emprendedores #emprendimiento #negociosmexico #pymesmexico #emprenderenmexico #tipsdenegocio #negociosenlinea
+   - Intención: #citasenlinea #agendaenlinea #citasporwhatsapp #agendadigital #masclientes #marketingdigital #registratunegocio
+   - Giro: dental #dentista #odontologia #consultoriodental · médico #medico #consultoriomedico #salud · ortodoncia #ortodoncia
+     #brackets · psicología #psicologia #terapia #saludmental · nutrición #nutricion #nutriologo #vidasana · salón #salondebelleza
+     #estilista #cabello · uñas #unas #nailart #unasacrilicas · spa #spa #masajes #relajacion · barbería #barberia #barbershop
+     #barbero · tatuaje #tatuajes #tattoo #tatuadores · estética canina #esteticacanina #grooming #perrosdemexico ·
+     veterinaria #veterinaria #mascotas #veterinario · tutores #clasesparticulares #tutorias #maestros · entrenador
+     #entrenadorpersonal #fitness #gym · consultor #contador #abogados #despacho · bodas #bodas #bodasmexico #novias
+   - (Una ciudad en lugar del amplio cuando el video hable de "cerca de ti": #cdmx #monterrey #guadalajara #puebla #queretaro.)
 
 ## Estilo PRO (Luis lo aprobó: todos los videos nuevos van así)
 `fabrica.py hacer` ya lo pone solo en los videos de plantilla: subtítulos grandes de 2–3 palabras con la palabra que se dice
