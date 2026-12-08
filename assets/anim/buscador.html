@@ -1,0 +1,295 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Videos del BUSCADOR de Confirmapp (Luis, 8 dic 2026): el negocio pone su perfil público y los clientes lo encuentran y agendan.
+   q: d = JSON {beats:[{t0,t1,esc,ws}], ac, hi, hook:[líneas], hookHi, emoji, traje, x:{...}}
+   x: giro (plural, ej. "Dentistas"), busca ("dentista cerca de mí"), negocio, esp, ciudad, quien ("pacientes"), vacio ("Sillón vacío"),
+      perfiles [[nombre, especialidad, km, estrellas, opiniones]], elegido (índice), cliente, servicio, hora, resenas [[nombre, texto]], citas [[hora, nombre]]
+   esc: 0 gancho · 1 agenda vacía · 2 registra tu perfil · 3 publicado y en publicidad · 4 busca en internet · 5 lista del buscador
+        6 perfil con opiniones · 7 elige horario y agenda · 8 tu agenda se llena · 9 cierre */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,"Segoe UI",system-ui,sans-serif;color:#1d1d1f}
+#bg{position:absolute;inset:0;overflow:hidden}
+.br{position:absolute;width:1300px;height:1300px;border-radius:50%;background:radial-gradient(#ffffff30,transparent 62%)}
+.esc{position:absolute;inset:0;opacity:0}
+.pill{position:absolute;left:50%;top:200px;transform:translateX(-50%);background:#ffffff26;border:3px solid #ffffff66;color:#fff;border-radius:999px;padding:16px 38px;font-size:40px;font-weight:800;white-space:nowrap}
+/* gancho */
+.emo{position:absolute;left:50%;top:330px;width:300px;height:300px;margin-left:-150px;border-radius:80px;background:#fff;display:grid;place-items:center;font-size:190px;box-shadow:0 30px 80px #0004}
+.hook{position:absolute;left:60px;right:60px;top:740px;text-align:center}
+.hook div{display:inline-block;background:#fff;color:#1d1d1f;font-size:80px;font-weight:900;line-height:1.08;padding:10px 26px;margin:8px 0;border-radius:18px;box-shadow:0 12px 34px #0003;letter-spacing:-1px}
+.hook div.hi{background:var(--hi)}
+/* tarjeta blanca y celular */
+.card{position:absolute;background:#fff;border-radius:48px;box-shadow:0 40px 100px #0005;overflow:hidden}
+.tel{position:absolute;left:170px;width:740px;top:300px;height:1220px;border-radius:84px;background:#111;padding:20px;box-shadow:0 40px 100px #0006}
+.pant{position:absolute;inset:20px;border-radius:66px;background:#f5f5f7;overflow:hidden}
+.bar{height:110px;background:#fffffff2;border-bottom:2px solid #e8e8ed;display:flex;align-items:center;gap:18px;padding:30px 40px 0;font-size:34px;font-weight:800}
+.logo{width:52px;height:52px;border-radius:14px;background:#34c759;display:grid;place-items:center}
+/* agenda */
+.sem{left:90px;right:90px;top:330px;height:1100px;padding:44px}
+.sem h3{font-size:52px;letter-spacing:-1px}.sem .s{font-size:30px;color:#6e6e73;margin-top:6px}
+.grid{position:absolute;left:44px;right:44px;top:200px;bottom:44px;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.dia{display:flex;flex-direction:column;gap:14px}.dia b{text-align:center;font-size:28px;color:#6e6e73}
+.slot{flex:1;border-radius:18px;border:4px dashed #d2d2d7}
+.slot.ll{border:0;background:var(--c2);color:var(--c3);font-size:22px;font-weight:800;padding:10px;display:flex;align-items:flex-end}
+.sad{position:absolute;left:50%;top:1460px;transform:translateX(-50%);background:#fff;border-radius:999px;padding:18px 40px;font-size:46px;font-weight:900;white-space:nowrap;box-shadow:0 14px 40px #0004}
+/* formulario */
+.f{margin:30px 40px 0}
+.f h4{font-size:46px;letter-spacing:-1px;margin-bottom:24px}
+.lab{font-size:24px;font-weight:700;color:#424245;margin:18px 0 8px}
+.inp{height:78px;border-radius:20px;background:#fff;font-size:32px;padding:20px 24px;white-space:nowrap;overflow:hidden}
+.car{display:inline-block;width:3px;height:34px;background:#007aff;vertical-align:-6px;margin-left:2px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{font-size:26px;font-weight:700;border-radius:999px;padding:12px 22px;background:#fff;border:2px solid #d2d2d7}
+.chip.on{background:#007aff;border-color:#007aff;color:#fff}
+.sw{margin-top:30px;background:#fff;border-radius:26px;padding:28px;display:flex;align-items:center;justify-content:space-between;font-size:32px;font-weight:800}
+.tog{width:110px;height:64px;border-radius:999px;background:#e5e5ea;position:relative}
+.tog i{position:absolute;top:5px;left:5px;width:54px;height:54px;border-radius:50%;background:#fff;box-shadow:0 3px 8px #0003}
+.toast{position:absolute;left:40px;right:40px;bottom:60px;background:#1d1d1f;color:#fff;border-radius:28px;padding:30px;font-size:32px;font-weight:800;text-align:center}
+.dedo{position:absolute;width:96px;height:96px;border-radius:50%;background:#ffffffb0;border:6px solid #007aff;box-shadow:0 10px 30px #0004;z-index:5;pointer-events:none}
+/* publicado */
+.prof{position:absolute;left:190px;right:190px;top:640px;padding:44px;text-align:center}
+.av{border-radius:50%;color:#fff;font-weight:900;display:grid;place-items:center;flex-shrink:0}
+.prof .av{width:170px;height:170px;font-size:66px;margin:0 auto 22px}
+.prof h3{font-size:50px;letter-spacing:-1px}.prof p{font-size:30px;color:#6e6e73;margin-top:8px}
+.st{color:#ff9500;font-size:36px;letter-spacing:3px;margin-top:14px}
+.btnA{margin-top:26px;background:#007aff;color:#fff;border-radius:22px;padding:22px;font-size:34px;font-weight:800}
+.onda{position:absolute;left:540px;top:930px;border-radius:50%;border:6px solid #ffffffaa}
+.ico{position:absolute;width:150px;height:150px;border-radius:44px;background:#fff;display:grid;place-items:center;font-size:84px;box-shadow:0 20px 50px #0004}
+/* navegador */
+.nav{left:70px;right:70px;top:330px;height:1150px}
+.navTop{height:90px;background:#f2f2f7;display:flex;align-items:center;gap:14px;padding:0 30px}
+.navTop i{width:22px;height:22px;border-radius:50%;display:block}
+.navUrl{flex:1;margin-left:20px;height:54px;border-radius:14px;background:#fff;font-size:24px;color:#6e6e73;padding:12px 20px}
+.busca{margin:60px 50px 0;height:110px;border-radius:999px;border:3px solid #d2d2d7;display:flex;align-items:center;gap:20px;padding:0 36px;font-size:42px;box-shadow:0 8px 24px #0001}
+.res{margin:36px 60px 0;opacity:0}
+.res small{font-size:24px;color:#248a3d}.res b{display:block;font-size:38px;color:#1a0dab;margin:6px 0}.res p{font-size:26px;color:#4d5156}
+.res.top{background:#eaf3ff;border-radius:26px;padding:24px 28px;margin:36px 40px 0}
+/* lista */
+.lh{margin:28px 36px 10px;font-size:46px;font-weight:900;letter-spacing:-1px}.lh small{display:block;font-size:26px;font-weight:600;color:#6e6e73;margin-top:4px}
+.it{margin:18px 30px 0;background:#fff;border-radius:30px;padding:26px;display:flex;gap:22px;align-items:center}
+.it .av{width:100px;height:100px;font-size:38px}
+.it b{display:block;font-size:32px}.it small{display:block;font-size:24px;color:#6e6e73;margin-top:2px}
+.it .m{font-size:24px;color:#6e6e73;margin-top:6px}.it .m em{color:#ff9500;font-style:normal;font-weight:800}
+.it .ag{margin-left:auto;background:#007aff;color:#fff;border-radius:999px;padding:14px 22px;font-size:24px;font-weight:800}
+/* perfil */
+.pc{margin:30px;background:#fff;border-radius:34px;padding:34px;display:flex;gap:26px;align-items:center}
+.pc .av{width:150px;height:150px;font-size:56px}
+.pc h3{font-size:44px;letter-spacing:-1px}.pc p{font-size:26px;color:#424245;margin-top:4px}
+.op{margin:0 30px 18px;background:#fff;border-radius:28px;padding:26px 30px;opacity:0}
+.op b{font-size:28px}.op span{color:#ff9500;font-size:26px;margin-left:10px}.op p{font-size:27px;color:#424245;margin-top:8px}
+.btnB{position:absolute;left:30px;right:30px;bottom:60px;background:#007aff;color:#fff;border-radius:30px;padding:34px;font-size:38px;font-weight:900;text-align:center}
+/* horarios */
+.hs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 30px 0}
+.h{background:#fff;border:3px solid #d2d2d7;border-radius:22px;padding:26px 0;text-align:center;font-size:32px;font-weight:800;color:#007aff}
+.h.on{background:#007aff;border-color:#007aff;color:#fff}
+.ok{position:absolute;inset:0;background:#34c759;display:grid;place-items:center;opacity:0}
+.ok div{text-align:center;color:#fff}.ok .c{width:220px;height:220px;border-radius:50%;background:#fff;color:#34c759;display:grid;place-items:center;font-size:140px;font-weight:900;margin:0 auto 30px}
+.ok b{font-size:62px;display:block}.ok small{font-size:34px;display:block;margin-top:10px;opacity:.95}
+.wa{position:absolute;left:120px;right:120px;top:1180px;background:#fff;border-radius:30px;padding:26px 30px;font-size:30px;box-shadow:0 20px 50px #0005;opacity:0}
+.wa b{display:block;color:#248a3d;font-size:26px;margin-bottom:6px}
+/* agenda llena */
+.not{position:absolute;left:120px;right:120px;height:120px;background:#fffffff5;border-radius:34px;box-shadow:0 20px 50px #0004;display:flex;align-items:center;gap:22px;padding:0 30px;opacity:0}
+.not i{width:76px;height:76px;border-radius:20px;background:#34c759;display:grid;place-items:center;font-style:normal;font-size:42px}
+.not b{display:block;font-size:30px}.not small{font-size:25px;color:#6e6e73}
+/* subtítulo */
+#cap{position:absolute;left:50px;right:50px;top:1640px;text-align:center;z-index:9}
+#cap span{display:inline-block;background:#1d1d1f;color:#fff;font-size:52px;font-weight:900;line-height:1.2;padding:16px 28px;border-radius:22px;box-shadow:0 10px 30px #0004}
+#cap b{color:var(--hi)}
+/* cierre */
+.fl{position:absolute;left:50%;top:420px;transform:translateX(-50%);display:flex;align-items:center;gap:28px;color:#fff;font-size:100px;font-weight:900;letter-spacing:-2px;white-space:nowrap}
+.fl i{width:160px;height:160px;border-radius:44px;background:#fff;display:grid;place-items:center}
+.f1{position:absolute;left:60px;right:60px;top:690px;text-align:center;color:#fff;font-size:70px;font-weight:900;line-height:1.1;letter-spacing:-1px}
+.f2{position:absolute;left:50%;top:1000px;transform:translateX(-50%);background:#fff;color:var(--ac);border-radius:999px;padding:32px 66px;font-size:62px;font-weight:900;white-space:nowrap;box-shadow:0 0 0 14px #ffffff33}
+.f3{position:absolute;left:60px;right:60px;top:1200px;text-align:center;color:#fff;font-size:54px;font-weight:800}
+.conf{position:absolute;width:22px;height:34px;border-radius:6px}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:8}
+</style></head><body><div id="bg"><div class="br" id="br1"></div><div class="br" id="br2"></div></div>
+
+<div class="esc" id="e0"><div class="emo" id="emo"></div><div class="hook" id="hook"></div></div>
+
+<div class="esc" id="e1"><div class="pill">📅 Tu semana</div>
+ <div class="card sem"><h3>Tu agenda</h3><div class="s" id="semS">Esta semana</div><div class="grid" id="grid1"></div></div>
+ <div class="sad" id="sad"></div></div>
+
+<div class="esc" id="e2"><div class="pill">🔎 Mi perfil en el buscador</div>
+ <div class="tel"><div class="pant"><div class="bar"><span class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Confirmapp</div>
+  <div class="f"><h4>Tus datos públicos</h4>
+   <div class="lab">Nombre del negocio</div><div class="inp" id="iNom"></div>
+   <div class="lab">Giro</div><div class="chips" id="iGiros"></div>
+   <div class="lab">Especialidad</div><div class="inp" id="iEsp"></div>
+   <div class="lab">Ciudad</div><div class="inp" id="iCiu"></div>
+   <div class="sw">Aparecer en el buscador<span class="tog" id="tog"><i></i></span></div></div>
+  <div class="toast" id="toast2">✅ ¡Ya apareces en el buscador!</div>
+ </div></div><div class="dedo" id="dedo2"></div></div>
+
+<div class="esc" id="e3"><div class="pill">📣 confirmapp.com.mx · todos los días</div>
+ <div id="ondas"></div>
+ <div class="ico" id="ic1">📱</div><div class="ico" id="ic2">💻</div><div class="ico" id="ic3">🔎</div><div class="ico" id="ic4">📣</div>
+ <div class="card prof" id="prof"><div class="av" id="pAv"></div><h3 id="pNom"></h3><p id="pEsp"></p><div class="st">★★★★★</div><div class="btnA">Agendar cita</div></div></div>
+
+<div class="esc" id="e4"><div class="pill">🌐 Buscando en internet</div>
+ <div class="card nav"><div class="navTop"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><div class="navUrl">Buscar en internet</div></div>
+  <div class="busca"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6e6e73" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span id="qBus"></span></div>
+  <div class="res top" id="r1"><small>confirmapp.com.mx › buscar</small><b id="r1t"></b><p>Mira quién está cerca de ti, sus opiniones y agenda en segundos.</p></div>
+  <div class="res" id="r2"><small>directorio-ejemplo.com</small><b>Lista de negocios</b><p>Teléfonos y direcciones…</p></div>
+  <div class="res" id="r3"><small>foro-ejemplo.com</small><b>¿Alguien conoce uno bueno?</b><p>Preguntas y respuestas…</p></div>
+ </div><div class="dedo" id="dedo4"></div></div>
+
+<div class="esc" id="e5"><div class="pill" id="pill5">📍 Cerca de ti</div>
+ <div class="tel"><div class="pant"><div class="bar"><span class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Confirmapp</div>
+  <div class="lh" id="lh"></div><div id="lista"></div></div></div><div class="dedo" id="dedo5"></div></div>
+
+<div class="esc" id="e6"><div class="pill">⭐ Opiniones reales de sus clientes</div>
+ <div class="tel"><div class="pant"><div class="bar"><span class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Confirmapp</div>
+  <div class="pc"><div class="av" id="p6Av"></div><div><h3 id="p6Nom"></h3><p id="p6Esp"></p><div class="st" style="font-size:30px">★★★★★</div></div></div>
+  <div id="ops"></div><div class="btnB" id="btn6">Ver horarios y agendar</div></div></div><div class="dedo" id="dedo6"></div></div>
+
+<div class="esc" id="e7"><div class="pill">🗓️ Agenda en segundos</div>
+ <div class="tel"><div class="pant"><div class="bar"><span class="logo"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span>Confirmapp</div>
+  <div class="lh">Elige tu horario<small id="s7"></small></div>
+  <div class="lab" style="margin:20px 34px 0;font-size:28px">Mañana</div><div class="hs" id="hs"></div>
+  <div class="btnB" id="btn7">Confirmar cita</div>
+  <div class="ok" id="ok7"><div><div class="c">✓</div><b>¡Cita agendada!</b><small id="ok7s"></small></div></div></div></div>
+ <div class="wa" id="wa7"><b>WhatsApp · Confirmapp</b><span id="wa7t"></span></div><div class="dedo" id="dedo7"></div></div>
+
+<div class="esc" id="e8">
+ <div class="card sem" style="top:690px;height:880px"><h3>Tu agenda</h3><div class="s">Llena, sin hacer llamadas</div><div class="grid" id="grid8"></div></div>
+ <div class="not" id="n1"></div><div class="not" id="n2"></div><div class="not" id="n3"></div></div>
+
+<div class="esc" id="e9"><div id="confe"></div>
+ <div class="fl"><i><svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#34c759" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></i>Confirmapp</div>
+ <div class="f1" id="f1">Pon tu negocio<br>donde te buscan</div>
+ <div class="f2">Pruébalo 7 días gratis</div>
+ <div class="f3">confirmapp.com.mx</div></div>
+
+<div id="cap"></div>
+<script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}'), X=d.x||{};
+const AC=d.ac||'#0ca678', HI=d.hi||'#fde047', C2=X.c2||'#d3f9d8', C3=X.c3||'#0b7285';
+const S=document.body.style; S.setProperty('--ac',AC);S.setProperty('--hi',HI);S.setProperty('--c2',C2);S.setProperty('--c3',C3);
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>1-Math.pow(1-x,3), back=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const esc=t=>String(t??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const COL=['#007aff','#af52de','#ff9500','#34c759','#5856d6','#ff2d55','#30b0c7'];
+const ini=n=>String(n).replace(/^(dr|dra|lic|mtro|mtra|psic)\.?\s+/i,'').split(/\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase();
+$('bg').style.background=`linear-gradient(165deg,color-mix(in srgb,${AC} 78%,#fff),${AC} 45%,color-mix(in srgb,${AC} 62%,#000))`;
+$('emo').textContent=d.emoji||'📅';
+$('hook').innerHTML=(d.hook||['¿Pocos clientes','este mes?']).map((l,i)=>`<div class="${i==(d.hookHi??1)?'hi':''}">${esc(l)}</div>`).join('<br>');
+const P=X.perfiles||[['Clínica Aurora','',1.2,'4.9',32],['Estudio Norte','',2.4,'4.8',21],['Consultorio Sol','',3.1,'4.7',15]];
+const EL=X.elegido??0, PE=P[EL];
+// agenda vacía (1) y llena (8)
+const dias=['Lun','Mar','Mié','Jue','Vie'];
+$('grid1').innerHTML=dias.map((n,i)=>`<div class="dia"><b>${n}</b>${[0,1,2,3,4].map(j=>`<div class="slot ${(i*5+j)%7==2?'ll':''}" id="s1_${i}_${j}">${(i*5+j)%7==2?'Cita':''}</div>`).join('')}</div>`).join('');
+const CIT=X.citas||[['9:00','Ana'],['10:00','Luis'],['11:30','Sara'],['5:00','Iván']];
+$('grid8').innerHTML=dias.map((n,i)=>`<div class="dia"><b>${n}</b>${[0,1,2,3].map(j=>`<div class="slot ll" id="s8_${i}_${j}">${esc(CIT[(i+j)%CIT.length][0])}</div>`).join('')}</div>`).join('');
+$('sad').textContent=X.vacio||'Muchos huecos 😟';
+$('semS').textContent=X.ciudad?`${X.negocio||'Tu negocio'} · ${X.ciudad}`:'Esta semana';
+// formulario (2)
+const GR=[X.giroCorto||'Tu giro'].concat(X.otros||['Otro']);
+$('iGiros').innerHTML=GR.map((g,i)=>`<span class="chip" id="gch${i}">${esc(g)}</span>`).join('');
+// perfil publicado (3) y perfil (6)
+const color=i=>COL[i%COL.length];
+[['pAv','pNom','pEsp'],['p6Av','p6Nom','p6Esp']].forEach(([a,n,e])=>{$(a).style.background=color(EL);$(a).textContent=ini(PE[0]);$(n).textContent=PE[0];$(e).textContent=[PE[1],X.ciudad].filter(Boolean).join(' · ');});
+$('pNom').textContent=X.negocio||PE[0];$('pAv').textContent=ini(X.negocio||PE[0]);
+$('pEsp').textContent=[X.esp,X.ciudad].filter(Boolean).join(' · ');
+// búsqueda (4)
+$('r1t').textContent=`${X.giro||'Negocios'} cerca de ti · Agenda tu cita`;
+// lista (5)
+$('lh').innerHTML=`${esc(X.giro||'Negocios')} cerca de ti<small>Los más cercanos y mejor calificados</small>`;
+$('lista').innerHTML=P.map((p,i)=>`<div class="it" id="it${i}"><div class="av" style="background:${color(i)}">${esc(ini(p[0]))}</div><div><b>${esc(p[0])}</b><small>${esc(p[1]||'')}</small><div class="m"><em>★ ${p[3]}</em> (${p[4]}) · a ${p[2]} km</div></div><span class="ag">Agendar</span></div>`).join('');
+// opiniones (6)
+const RS=X.resenas||[['Mariana G.','Muy puntual y amables.'],['Jorge R.','Agendé desde el celular en un minuto.']];
+$('ops').innerHTML=RS.map((r,i)=>`<div class="op" id="op${i}"><b>${esc(r[0])}</b><span>★★★★★</span><p>${esc(r[1])}</p></div>`).join('');
+// horarios (7)
+const HS=['9:00 am','10:00 am','11:30 am','12:30 pm','4:00 pm','5:30 pm'], HSEL=HS.indexOf(X.hora||'10:00 am')<0?1:HS.indexOf(X.hora||'10:00 am');
+$('hs').innerHTML=HS.map((h,i)=>`<div class="h" id="h${i}">${h}</div>`).join('');
+$('s7').textContent=PE[0];
+$('ok7s').textContent=`${X.servicio||'Tu cita'} · mañana ${HS[HSEL]}`;
+$('wa7t').textContent=`Hola ${X.cliente||'Ana'} 👋 tu cita con ${PE[0]} quedó mañana a las ${HS[HSEL]}. Un día antes te llega tu recordatorio.`;
+// avisos (8)
+const NT=(X.citas||CIT).slice(0,3);
+['n1','n2','n3'].forEach((id,i)=>{const c=NT[i%NT.length];$(id).innerHTML=`<i style="color:#fff;font-weight:900">✓</i><div><b>Nueva cita · ${esc(c[1])}</b><small>Mañana ${esc(c[0])} · agendó desde el buscador</small></div>`;});
+// confeti (9)
+$('confe').innerHTML=Array.from({length:40},(_,i)=>`<div class="conf" id="cf${i}" style="background:${['#fff',HI,'#34c759','#ff9500','#5ac8fa'][i%5]}"></div>`).join('');
+if(d.cierre) $('f1').innerHTML=d.cierre.map(esc).join('<br>');
+confiCrear(document.body,d.traje||'');
+// teclear texto
+const tecl=(el,txt,t,a,z)=>{const n=Math.round(txt.length*cl(t,a,z));el.innerHTML=esc(txt.slice(0,n))+(t>=a&&t<z+.4?'<span class="car"></span>':'');};
+const dedo=(id,x,y,v,press)=>{const e=$(id);e.style.opacity=v;e.style.left=(x-48)+'px';e.style.top=(y-48)+'px';e.style.transform=`scale(${1-.25*press})`;};
+
+const B=d.beats||[];
+window.pintar=function(t,D){
+  let k=0; B.forEach((b,i)=>{if(t>=b.t0)k=i;}); const b=B[k]||{esc:0,t0:0,t1:D,ws:[]}, E=b.esc;
+  const ini_=e=>{const x=B.find(y=>y.esc==e);return x?x.t0:-99}, fin_=e=>{const xs=B.filter(y=>y.esc==e);return xs.length?xs[xs.length-1].t1:-99};
+  const orden=[...new Set(B.map(y=>y.esc))];
+  for(let e=0;e<10;e++){const a=ini_(e), z=fin_(e), el=$('e'+e); if(a<-50){el.style.opacity=0;continue;}
+    const first=orden[0]==e, last=orden[orden.length-1]==e, v=(first?1:cl(t,a-.05,a+.25))*(last?1:1-cl(t,z-.15,z+.1));
+    const dir=orden.indexOf(e)%2?1:-1, p=ease(cl(t,a,a+.4));
+    el.style.opacity=v; el.style.transform=`translateX(${dir*(1-p)*120}px) scale(${.92+.08*p})`;}
+  $('br1').style.left=(-200+260*Math.sin(t*.37))+'px';$('br1').style.top=(-300+300*Math.cos(t*.29))+'px';
+  $('br2').style.left=(200+240*Math.cos(t*.31))+'px';$('br2').style.top=(900+260*Math.sin(t*.27))+'px';
+  // 0 gancho
+  {const a=ini_(0), z=fin_(0); const p=back(cl(t,a+.05,a+.5)); $('emo').style.transform=`scale(${p}) rotate(${Math.sin(t*3)*6}deg) translateY(${Math.sin(t*2.4)*14}px)`;
+   [...$('hook').children].filter(x=>x.tagName=='DIV').forEach((x,i)=>{const q=cl(t,a+.25+i*.25,a+.6+i*.25);x.style.opacity=q;x.style.transform=`scale(${.6+.4*back(q)})`;});}
+  // 1 agenda vacía
+  {const a=ini_(1), z=fin_(1), L=Math.max(.5,z-a);
+   document.querySelectorAll('#grid1 .slot:not(.ll)').forEach((s,i)=>{const q=cl(t,a+.1+i*.04,a+.4+i*.04);s.style.opacity=q;s.style.borderColor=`rgba(255,59,48,${.15+.35*(.5+.5*Math.sin(t*5+i))})`;});
+   const q=back(cl(t,a+L*.35,a+L*.35+.4));$('sad').style.transform=`translateX(-50%) scale(${q})`;}
+  // 2 registra perfil
+  {const a=ini_(2), z=fin_(2), L=Math.max(1,z-a);
+   tecl($('iNom'),X.negocio||'Mi negocio',t,a+L*.05,a+L*.3);
+   GR.forEach((g,i)=>{$('gch'+i).className='chip'+(i==0&&t>a+L*.36?' on':'');});
+   tecl($('iEsp'),X.esp||'—',t,a+L*.42,a+L*.58);tecl($('iCiu'),X.ciudad||'Mi ciudad',t,a+L*.6,a+L*.7);
+   const on=cl(t,a+L*.76,a+L*.8);$('tog').style.background=on>.5?'#34c759':'#e5e5ea';$('tog').firstChild.style.left=(5+46*ease(on))+'px';
+   const tq=cl(t,a+L*.82,a+L*.88);$('toast2').style.opacity=tq;$('toast2').style.transform=`translateY(${(1-ease(tq))*60}px)`;
+   // dedo: nombre → giro → toggle
+   const pts=[[330,560,a+L*.05],[290,800,a+L*.34],[500,920,a+L*.42],[790,1255,a+L*.74]];let x=pts[0][0],y=pts[0][1];
+   for(let i=1;i<pts.length;i++){const m=ease(cl(t,pts[i][2]-.35,pts[i][2]));x+=(pts[i][0]-x)*m;y+=(pts[i][1]-y)*m;}
+   const pr=Math.max(...pts.map(p=>Math.sin(Math.PI*cl(t,p[2],p[2]+.25))));dedo('dedo2',x,y,cl(t,a+.2,a+.4)*(1-cl(t,a+L*.86,a+L*.9)),pr);}
+  // 3 publicado
+  {const a=ini_(3), z=fin_(3), L=Math.max(1,z-a);
+   const p=back(cl(t,a+.1,a+.6));$('prof').style.transform=`scale(${p})`;
+   $('ondas').innerHTML=[0,1,2,3].map(i=>{const r=((t-a)*.55+i/4)%1;const s=200+1200*r;return `<div class="onda" style="width:${s}px;height:${s}px;margin:-${s/2}px 0 0 -${s/2}px;opacity:${(1-r)*cl(t,a+.4,a+.8)}"></div>`;}).join('');
+   [['ic1',190,470],['ic2',740,470],['ic3',190,1330],['ic4',740,1330]].forEach(([id,x,y],i)=>{const q=back(cl(t,a+L*.25+i*.15,a+L*.25+i*.15+.4));$(id).style.left=x+'px';$(id).style.top=(y+Math.sin(t*2+i)*16)+'px';$(id).style.transform=`scale(${q}) rotate(${(i%2?1:-1)*8*Math.sin(t*1.5+i)}deg)`;});}
+  // 4 búsqueda en internet
+  {const a=ini_(4), z=fin_(4), L=Math.max(1,z-a);
+   tecl($('qBus'),X.busca||'negocio cerca de mí',t,a+L*.05,a+L*.4);
+   ['r1','r2','r3'].forEach((id,i)=>{const q=cl(t,a+L*(.45+i*.06),a+L*(.45+i*.06)+.3);$(id).style.opacity=q;$(id).style.transform=`translateY(${(1-ease(q))*40}px)`;});
+   const ring=cl(t,a+L*.68,a+L*.75);$('r1').style.boxShadow=`0 0 0 ${10*ring}px ${HI}`;
+   const tap=a+L*.8; dedo('dedo4',620-180*ease(cl(t,tap-.6,tap)),1300-470*ease(cl(t,tap-.6,tap)),cl(t,tap-.8,tap-.5),Math.sin(Math.PI*cl(t,tap,tap+.25)));}
+  // 5 lista
+  {const a=ini_(5), z=fin_(5), L=Math.max(1,z-a);
+   P.forEach((_,i)=>{const q=cl(t,a+.15+i*.22,a+.5+i*.22);$('it'+i).style.opacity=q;$('it'+i).style.transform=`translateX(${(1-ease(q))*300}px)`;});
+   const sel=cl(t,a+L*.6,a+L*.7);P.forEach((_,i)=>{$('it'+i).style.boxShadow=i==EL?`0 0 0 ${8*sel}px ${AC}`:'none';$('it'+i).style.opacity=Math.min(+$('it'+i).style.opacity,i==EL?1:1-.45*sel);});
+   $('pill5').textContent=t<a+L*.55?'📍 Cerca de ti':'⭐ El que más te gusta';
+   const tap=a+L*.78, y=300+110+150+EL*172+80; dedo('dedo5',820,y+100*(1-ease(cl(t,tap-.6,tap))),cl(t,tap-.8,tap-.5),Math.sin(Math.PI*cl(t,tap,tap+.25)));}
+  // 6 perfil
+  {const a=ini_(6), z=fin_(6), L=Math.max(1,z-a);
+   RS.forEach((_,i)=>{const q=cl(t,a+L*(.15+i*.22),a+L*(.15+i*.22)+.35);$('op'+i).style.opacity=q;$('op'+i).style.transform=`translateY(${(1-ease(q))*50}px)`;});
+   const tap=a+L*.82;$('btn6').style.transform=`scale(${1-.06*Math.sin(Math.PI*cl(t,tap,tap+.25))})`;
+   dedo('dedo6',540,1430+80*(1-ease(cl(t,tap-.5,tap))),cl(t,tap-.7,tap-.4),Math.sin(Math.PI*cl(t,tap,tap+.25)));}
+  // 7 horarios y agenda
+  {const a=ini_(7), z=fin_(7), L=Math.max(1,z-a);
+   HS.forEach((_,i)=>{$('h'+i).className='h'+(i==HSEL&&t>a+L*.3?' on':'');$('h'+i).style.opacity=cl(t,a+.05+i*.06,a+.3+i*.06);});
+   const t1=a+L*.3, t2=a+L*.5, col=HSEL%3, row=Math.floor(HSEL/3);
+   const hx=190+40+col*228+110, hy=300+20+110+150+80+row*120+60;
+   let x=hx, y=hy+120; const m1=ease(cl(t,t1-.5,t1)); y=hy+120*(1-m1); const m2=ease(cl(t,t2-.5,t2)); x=hx+(540-hx)*m2; y=y+(1440-y)*m2;
+   dedo('dedo7',x,y,cl(t,a+.1,a+.3)*(1-cl(t,t2+.3,t2+.5)),Math.max(Math.sin(Math.PI*cl(t,t1,t1+.25)),Math.sin(Math.PI*cl(t,t2,t2+.25))));
+   const ok=cl(t,t2+.2,t2+.45);$('ok7').style.opacity=ok;$('ok7').firstElementChild.style.transform=`scale(${.6+.4*back(ok)})`;
+   const w=cl(t,a+L*.7,a+L*.7+.35);$('wa7').style.opacity=w;$('wa7').style.transform=`translateY(${(1-ease(w))*80}px)`;}
+  // 8 agenda llena
+  {const a=ini_(8), z=fin_(8), L=Math.max(1,z-a);
+   document.querySelectorAll('#grid8 .slot').forEach((s,i)=>{const o=a+.1+((i*7)%20)*L*.035, q=cl(t,o,o+.3);s.style.opacity=q;s.style.transform=`translateY(${(1-back(q))*-120}px)`;});
+   ['n1','n2','n3'].forEach((id,i)=>{const o=a+L*(.12+i*.2), q=cl(t,o,o+.35);$(id).style.opacity=q;$(id).style.top=(190+i*150)+(1-ease(q))*-80+'px';});}
+  // 9 cierre
+  {const a=ini_(9);
+   for(let i=0;i<40;i++){const e=$('cf'+i), tt=t-a-(i%10)*.08, x=(i*97)%1080, y=-60+tt*(500+(i%7)*90);e.style.left=(x+Math.sin(tt*3+i)*40)+'px';e.style.top=y+'px';e.style.transform=`rotate(${tt*300+i*40}deg)`;e.style.opacity=tt>0?1:0;}
+   const q=back(cl(t,a+.1,a+.5));document.querySelector('.f2').style.transform=`translateX(-50%) scale(${q*(1+.03*Math.sin(t*6))})`;}
+  // Confi acompaña en la esquina (salta cuando algo bueno pasa)
+  const pos={0:[880,1880,.9,'saluda'],1:[900,1880,.8,'apunta'],2:[950,1880,.7,'apunta'],3:[540,1880,1,'arriba'],4:[960,1880,.7,'apunta'],5:[960,1880,.7,'apunta'],6:[960,1880,.7,'apunta'],7:[960,1880,.75,'arriba'],8:[900,1880,.85,'arriba'],9:[540,1820,1.6,'saluda']}[E]||[900,1880,.8,'saluda'];
+  confi(t,pos[0],pos[1],pos[2],pos[3],E==7||E==8||E==3?1.2:.7,-1);
+  // subtítulo palabra por palabra (no en gancho ni cierre)
+  const ws=b.ws||[]; let w=-1; ws.forEach((x,i)=>{if(t>=x[1])w=i;});
+  $('cap').innerHTML=E==0||E==9||!ws.length?'':`<span>${ws.map((x,i)=>i==w?`<b>${esc(x[0])}</b>`:esc(x[0])).join(' ')}</span>`;
+  $('cap').style.opacity=cl(t-b.t0,0,.2);
+};
+pintar(0,20);
+</script></body></html>

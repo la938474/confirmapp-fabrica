@@ -157,6 +157,16 @@ noche → "Antes…" (X roja) → "Ahora, Confi…" → "lo más curioso" (recor
 Cada giro con sus colores (`ac`, `hi`, `suelo`, `dia`) y voces distintas (rotar: dora_brillante, alex_grave, dora_suave,
 alex_joven, dora_clara, santa_firme, santa_calido). Bodas usa `html` para cambiar textos (invitados, recordatorios 1 mes/1 semana/1 día).
 
+## Videos del BUSCADOR (Luis los pidió el 8 dic 2026)
+Promocionan que el negocio ponga su **perfil público** en confirmapp.com.mx/buscar.html y que los clientes lo encuentren y agenden.
+Se hacen con el mismo comando de "¿Sabías que…?" usando `"pagina": "buscador.html"`: `python3 fabrica.py sabias guiones/<x>.json`.
+Cada frase lleva su escena (la escena sigue a lo que dice la voz): 0 gancho · 1 agenda vacía · 2 registra tu perfil (celular) ·
+3 perfil publicado + publicidad · 4 alguien busca en internet (navegador genérico, **sin logo de Google**) · 5 lista del buscador
+(cercanía y estrellas) · 6 perfil con opiniones · 7 elige horario → cita agendada + WhatsApp · 8 tu agenda se llena con avisos · 9 cierre.
+Datos del giro en `x` (ver comentario arriba de `assets/anim/buscador.html`). Ejemplo y generador: `guiones/gen-buscador.py`
+(3 historias que se rotan: A el negocio publica su perfil, B el cliente busca y agenda, C las dos). **Perfiles siempre inventados**
+(nunca nombres de Luis, su clínica o su equipo). No decir cifras ni prometer resultados ("te pueden encontrar", no "vas a llenar").
+
 ## Videos con avatar IA (HeyGen a mano + todo lo demás automático)
 Luis prefiere la calidad de HeyGen (plan gratis, a mano). El flujo:
 1. Cada lunes GitHub (`avatar-ia.yml` → `avatar_ia.py --kit`) prepara en `kit-heygen/<num>-<personaje>/` la foto

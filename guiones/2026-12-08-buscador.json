@@ -1,0 +1,1913 @@
+[
+ {
+  "id": "2026-12-08-buscador-dental",
+  "giro": "dental",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "dora_brillante",
+  "velocidad": 1.1,
+  "gancho": "¿Este mes tienes pocos pacientes?",
+  "texto": "Pon tu consultorio en el buscador de Confirmapp y que te encuentren quienes buscan \"dentista cerca de mí\".\n🔎 Agenda de citas por WhatsApp para dentistas + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#emprendedores #dentista #odontologia #mexico #confirmapp",
+  "hook": [
+   "¿Este mes tienes",
+   "pocos pacientes?"
+  ],
+  "hookHi": 1,
+  "ac": "#0ca678",
+  "hi": "#fde047",
+  "emoji": "🦷",
+  "traje": "dental",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos pacientes?",
+    0,
+    ""
+   ],
+   [
+    "Huecos en tu agenda y el sillón dental vacío.",
+    1,
+    ""
+   ],
+   [
+    "Registra tu consultorio en Confirm ap y pon tu perfil público. Toma un minuto.",
+    2,
+    ""
+   ],
+   [
+    "Así, quien busque dentista cerca de mí en internet te puede encontrar. Y Confirm ap hace publicidad todos los días.",
+    3,
+    ""
+   ],
+   [
+    "Te eligen por cercanía o por sus estrellas, y agendan solos. La cita te cae en tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Potencializa tu consultorio. Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Dentistas",
+   "giroCorto": "Consultorio dental",
+   "otros": [
+    "Especialista dental"
+   ],
+   "busca": "dentista cerca de mí",
+   "negocio": "Clínica Dental Aurora",
+   "esp": "Odontología general",
+   "ciudad": "Monterrey",
+   "vacio": "Sillón dental vacío 😟",
+   "perfiles": [
+    [
+     "Clínica Dental Aurora",
+     "Odontología general",
+     0.8,
+     "4.9",
+     41
+    ],
+    [
+     "Clínica Sonríe",
+     "Ortodoncia",
+     1.6,
+     "4.8",
+     27
+    ],
+    [
+     "Dr. Iván Garza",
+     "Endodoncia",
+     2.9,
+     "4.7",
+     12
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Mariana",
+   "servicio": "Limpieza dental",
+   "hora": "10:00 am",
+   "resenas": [
+    [
+     "Andrea M.",
+     "Súper puntual y me explicó todo."
+    ],
+    [
+     "Carlos T.",
+     "Agendé en un minuto desde el celular."
+    ]
+   ],
+   "citas": [
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ]
+   ],
+   "c2": "#c3fae8",
+   "c3": "#087f5b"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-especialista-dental",
+  "giro": "especialista_dental",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "alex_grave",
+  "velocidad": 1.1,
+  "gancho": "Buscan \"endodoncista\" ¿te encuentran?",
+  "texto": "Así te encuentran: buscan \"endodoncista cerca de mí\", ven tus estrellas y agendan solos.\n🔎 Agenda de citas por WhatsApp para especialistas dentales + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#negociosmexico #endodoncia #ortodoncia #agendadigital #confirmapp",
+  "hook": [
+   "Buscan \"endodoncista\"",
+   "¿te encuentran?"
+  ],
+  "hookHi": 1,
+  "ac": "#0ca678",
+  "hi": "#fef08a",
+  "emoji": "😁",
+  "traje": "especialista_dental",
+  "frases": [
+   [
+    "Alguien busca endodoncista cerca. ¿Te encuentra a ti, o a otro?",
+    0,
+    ""
+   ],
+   [
+    "Escribe en internet: endodoncista cerca de mí. Y le sale Confirm ap.",
+    4,
+    ""
+   ],
+   [
+    "Ve los especialistas dentales más cercanos y los mejor calificados.",
+    5,
+    ""
+   ],
+   [
+    "Elige el que más le gusta y revisa sus opiniones.",
+    6,
+    ""
+   ],
+   [
+    "Escoge su horario y listo: cita agendada, con confirmación por guatsap.",
+    7,
+    ""
+   ],
+   [
+    "Y a ti te cae solita en tu agenda, las veinticuatro horas.",
+    8,
+    ""
+   ],
+   [
+    "No te quedes sin pacientes. Registra tu consultorio en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Especialistas dentales",
+   "giroCorto": "Especialista dental",
+   "otros": [
+    "Consultorio dental"
+   ],
+   "busca": "endodoncista cerca de mí",
+   "negocio": "Endo Centro Bahía",
+   "esp": "Endodoncia",
+   "ciudad": "Guadalajara",
+   "vacio": "Tratamientos sin agendar 😟",
+   "perfiles": [
+    [
+     "Dr. Tomás Villa",
+     "Endodoncia",
+     1.1,
+     "4.9",
+     23
+    ],
+    [
+     "Dra. Renata Luna",
+     "Ortodoncia",
+     2.2,
+     "4.8",
+     35
+    ],
+    [
+     "Dr. Héctor Paz",
+     "Periodoncia",
+     3.4,
+     "4.7",
+     9
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Carlos",
+   "servicio": "Valoración de endodoncia",
+   "hora": "11:30 am",
+   "resenas": [
+    [
+     "Lucía P.",
+     "Me quitó el dolor desde la primera cita."
+    ],
+    [
+     "Óscar F.",
+     "Vi su perfil y agendé al momento."
+    ]
+   ],
+   "citas": [
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ]
+   ],
+   "c2": "#c3fae8",
+   "c3": "#087f5b"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-medico",
+  "giro": "medico",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "dora_suave",
+  "velocidad": 1.1,
+  "gancho": "Tu consultorio, en el buscador",
+  "texto": "Tu consultorio en el buscador de Confirmapp: perfil público, opiniones y citas que caen solas.\n🔎 Agenda de citas por WhatsApp para médicos + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#pymesmexico #medico #consultorio #citasporwhatsapp #confirmapp",
+  "hook": [
+   "Tu consultorio,",
+   "en el buscador"
+  ],
+  "hookHi": 1,
+  "ac": "#1971c2",
+  "hi": "#a5f3fc",
+  "emoji": "🩺",
+  "traje": "medico",
+  "frases": [
+   [
+    "Nadie te dice dónde buscan médico tus próximos pacientes.",
+    0,
+    ""
+   ],
+   [
+    "Pones tu perfil público: tu nombre, tu giro, tu especialidad y tu ciudad.",
+    2,
+    ""
+   ],
+   [
+    "Mientras, alguien escribe en internet: médico cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Le sale tu consultorio, cerquita, con tus estrellas.",
+    5,
+    ""
+   ],
+   [
+    "Elige su horario y agenda en segundos.",
+    7,
+    ""
+   ],
+   [
+    "Y tú solo ves cómo se llena tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Médicos",
+   "giroCorto": "Consultorio médico",
+   "otros": [
+    "Medicina general"
+   ],
+   "busca": "médico cerca de mí",
+   "negocio": "Consultorio Médico Alameda",
+   "esp": "Medicina general",
+   "ciudad": "Puebla",
+   "vacio": "Consultorio medio vacío 😟",
+   "perfiles": [
+    [
+     "Dr. Andrés Solís",
+     "Medicina general",
+     0.6,
+     "4.9",
+     52
+    ],
+    [
+     "Consultorio Médico Alameda",
+     "Medicina general",
+     1.9,
+     "4.8",
+     30
+    ],
+    [
+     "Dr. Pablo Ibarra",
+     "Medicina interna",
+     2.7,
+     "4.6",
+     14
+    ]
+   ],
+   "elegido": 1,
+   "cliente": "Sofía",
+   "servicio": "Consulta general",
+   "hora": "4:00 pm",
+   "resenas": [
+    [
+     "Rosa V.",
+     "Muy atenta con mi hija."
+    ],
+    [
+     "Martín L.",
+     "Encontré cita para el mismo día."
+    ]
+   ],
+   "citas": [
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ]
+   ],
+   "c2": "#d0ebff",
+   "c3": "#1864ab"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-psicologia",
+  "giro": "psicologia",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "alex_joven",
+  "velocidad": 1.1,
+  "gancho": "¿Huecos en tus sesiones?",
+  "texto": "Pon tu consultorio en el buscador de Confirmapp y que te encuentren quienes buscan \"psicólogo cerca de mí\".\n🔎 Agenda de citas por WhatsApp para psicólogos + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#emprenderenmexico #psicologia #terapia #monterrey #confirmapp",
+  "hook": [
+   "¿Huecos en tus",
+   "sesiones?"
+  ],
+  "hookHi": 1,
+  "ac": "#7048e8",
+  "hi": "#fbcfe8",
+  "emoji": "🧠",
+  "traje": "psicologia",
+  "frases": [
+   [
+    "¿Tienes sesiones libres esta semana y nadie las aparta?",
+    0,
+    ""
+   ],
+   [
+    "Sesiones libres en tu semana.",
+    1,
+    ""
+   ],
+   [
+    "Registra tu consultorio en Confirm ap y pon tu perfil público. Toma un minuto.",
+    2,
+    ""
+   ],
+   [
+    "Así, quien busque psicólogo cerca de mí en internet te puede encontrar. Y Confirm ap hace publicidad todos los días.",
+    3,
+    ""
+   ],
+   [
+    "Te eligen por cercanía o por sus estrellas, y agendan solos. La cita te cae en tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Potencializa tu consultorio. Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Psicólogos",
+   "giroCorto": "Psicólogo",
+   "otros": [
+    "Terapia"
+   ],
+   "busca": "psicólogo cerca de mí",
+   "negocio": "Espacio Calma",
+   "esp": "Terapia individual",
+   "ciudad": "Querétaro",
+   "vacio": "Sesiones libres 😟",
+   "perfiles": [
+    [
+     "Espacio Calma",
+     "Terapia individual",
+     1.3,
+     "5.0",
+     19
+    ],
+    [
+     "Psic. Diego Ortiz",
+     "Terapia de pareja",
+     2.0,
+     "4.9",
+     26
+    ],
+    [
+     "Psic. Ana Beltrán",
+     "Ansiedad",
+     3.2,
+     "4.8",
+     11
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Jorge",
+   "servicio": "Primera sesión",
+   "hora": "12:30 pm",
+   "resenas": [
+    [
+     "Fernanda R.",
+     "Me sentí escuchada desde el inicio."
+    ],
+    [
+     "Jorge A.",
+     "Fácil agendar sin tener que llamar."
+    ]
+   ],
+   "citas": [
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ]
+   ],
+   "c2": "#e5dbff",
+   "c3": "#5f3dc4"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-nutricion",
+  "giro": "nutricion",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "dora_clara",
+  "velocidad": 1.1,
+  "gancho": "Así te encuentran tus pacientes",
+  "texto": "Así te encuentran: buscan \"nutriólogo cerca de mí\", ven tus estrellas y agendan solos.\n🔎 Agenda de citas por WhatsApp para nutriólogos + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#tipsdenegocio #nutricion #nutriologo #guadalajara #confirmapp",
+  "hook": [
+   "Así te encuentran",
+   "tus pacientes"
+  ],
+  "hookHi": 1,
+  "ac": "#5c940d",
+  "hi": "#fde68a",
+  "emoji": "🥗",
+  "traje": "nutricion",
+  "frases": [
+   [
+    "Así es como te encuentran tus próximos pacientes.",
+    0,
+    ""
+   ],
+   [
+    "Escribe en internet: nutriólogo cerca de mí. Y le sale Confirm ap.",
+    4,
+    ""
+   ],
+   [
+    "Ve los nutriólogos más cercanos y los mejor calificados.",
+    5,
+    ""
+   ],
+   [
+    "Elige el que más le gusta y revisa sus opiniones.",
+    6,
+    ""
+   ],
+   [
+    "Escoge su horario y listo: cita agendada, con confirmación por guatsap.",
+    7,
+    ""
+   ],
+   [
+    "Y a ti te cae solita en tu agenda, las veinticuatro horas.",
+    8,
+    ""
+   ],
+   [
+    "No te quedes sin pacientes. Registra tu consultorio en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Nutriólogos",
+   "giroCorto": "Nutriólogo",
+   "otros": [
+    "Nutrición deportiva"
+   ],
+   "busca": "nutriólogo cerca de mí",
+   "negocio": "Nutrición Vital",
+   "esp": "Nutrición deportiva",
+   "ciudad": "León",
+   "vacio": "Consultas libres 😟",
+   "perfiles": [
+    [
+     "Lic. Sofía Ramos",
+     "Nutrición deportiva",
+     0.9,
+     "4.9",
+     33
+    ],
+    [
+     "Nutri Balance",
+     "Control de peso",
+     1.7,
+     "4.8",
+     21
+    ],
+    [
+     "Lic. Raúl Núñez",
+     "Nutrición clínica",
+     2.6,
+     "4.7",
+     10
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Andrea",
+   "servicio": "Plan de alimentación",
+   "hora": "9:00 am",
+   "resenas": [
+    [
+     "Daniela S.",
+     "Mi plan es súper fácil de seguir."
+    ],
+    [
+     "Hugo M.",
+     "Agendé mi seguimiento en segundos."
+    ]
+   ],
+   "citas": [
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ]
+   ],
+   "c2": "#e9fac8",
+   "c3": "#5c940d"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-salon",
+  "giro": "salon",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "santa_firme",
+  "velocidad": 1.1,
+  "gancho": "Que te encuentren antes que a otra",
+  "texto": "Tu salón en el buscador de Confirmapp: perfil público, opiniones y citas que caen solas.\n🔎 Agenda de citas por WhatsApp para salones de belleza + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#emprendedores #salondebelleza #estilista #cdmx #confirmapp",
+  "hook": [
+   "Que te encuentren",
+   "antes que a otra"
+  ],
+  "hookHi": 1,
+  "ac": "#c2255c",
+  "hi": "#bbf7d0",
+  "emoji": "💇‍♀️",
+  "traje": "salon",
+  "frases": [
+   [
+    "Tu próxima clienta ya te está buscando. ¿Te encuentra?",
+    0,
+    ""
+   ],
+   [
+    "Pones tu perfil público: tu nombre, tu giro, tu especialidad y tu ciudad.",
+    2,
+    ""
+   ],
+   [
+    "Mientras, alguien escribe en internet: salón de belleza cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Le sale tu salón, cerquita, con tus estrellas.",
+    5,
+    ""
+   ],
+   [
+    "Elige su horario y agenda en segundos.",
+    7,
+    ""
+   ],
+   [
+    "Y tú solo ves cómo se llena tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Salones de belleza",
+   "giroCorto": "Salón de belleza",
+   "otros": [
+    "Estética"
+   ],
+   "busca": "salón de belleza cerca de mí",
+   "negocio": "Estética Brillo",
+   "esp": "Corte y color",
+   "ciudad": "Mérida",
+   "vacio": "Sillas vacías 😟",
+   "perfiles": [
+    [
+     "Estética Brillo",
+     "Corte y color",
+     0.7,
+     "4.9",
+     64
+    ],
+    [
+     "Salón Bella Luz",
+     "Alaciado",
+     1.5,
+     "4.8",
+     38
+    ],
+    [
+     "Studio Rizos",
+     "Peinados",
+     2.3,
+     "4.7",
+     17
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Diego",
+   "servicio": "Corte y tinte",
+   "hora": "5:30 pm",
+   "resenas": [
+    [
+     "Karla G.",
+     "Me encantó mi color."
+    ],
+    [
+     "Paola D.",
+     "Aparté mi cita sin mandar mensaje."
+    ]
+   ],
+   "citas": [
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ]
+   ],
+   "c2": "#ffdeeb",
+   "c3": "#a61e4d"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-unas",
+  "giro": "unas",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "santa_calido",
+  "velocidad": 1.1,
+  "gancho": "¿Tu mesa de manicura vacía?",
+  "texto": "Pon tu estudio en el buscador de Confirmapp y que te encuentren quienes buscan \"uñas cerca de mí\".\n🔎 Agenda de citas por WhatsApp para estudios de uñas + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#negociosmexico #unas #nailart #mexico #confirmapp",
+  "hook": [
+   "¿Tu mesa",
+   "de manicura vacía?"
+  ],
+  "hookHi": 1,
+  "ac": "#e64980",
+  "hi": "#fed7aa",
+  "emoji": "💅",
+  "traje": "unas",
+  "frases": [
+   [
+    "¿Tu mesa de manicura se queda vacía a media tarde?",
+    0,
+    ""
+   ],
+   [
+    "Tu mesa de manicura vacía a media tarde.",
+    1,
+    ""
+   ],
+   [
+    "Registra tu estudio en Confirm ap y pon tu perfil público. Toma un minuto.",
+    2,
+    ""
+   ],
+   [
+    "Así, quien busque uñas cerca de mí en internet te puede encontrar. Y Confirm ap hace publicidad todos los días.",
+    3,
+    ""
+   ],
+   [
+    "Te eligen por cercanía o por sus estrellas, y agendan solos. La cita te cae en tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Potencializa tu estudio. Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Estudios de uñas",
+   "giroCorto": "Estudio de uñas",
+   "otros": [
+    "Manicura"
+   ],
+   "busca": "uñas cerca de mí",
+   "negocio": "Nails Coral",
+   "esp": "Uñas en gel",
+   "ciudad": "Torreón",
+   "vacio": "Mesa vacía 😟",
+   "perfiles": [
+    [
+     "Nails Coral",
+     "Uñas en gel",
+     0.5,
+     "4.9",
+     47
+    ],
+    [
+     "Studio Glam",
+     "Acrílico",
+     1.4,
+     "4.8",
+     29
+    ],
+    [
+     "Mía Nails",
+     "Pedicura",
+     2.1,
+     "4.7",
+     13
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Fernanda",
+   "servicio": "Uñas en gel",
+   "hora": "10:00 am",
+   "resenas": [
+    [
+     "Valeria P.",
+     "Diseños hermosos y puntuales."
+    ],
+    [
+     "Sara N.",
+     "Elegí horario y listo."
+    ]
+   ],
+   "citas": [
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ]
+   ],
+   "c2": "#ffe3ec",
+   "c3": "#c2255c"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-spa",
+  "giro": "spa",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "dora_brillante",
+  "velocidad": 1.1,
+  "gancho": "Buscan \"spa cerca\" y te eligen",
+  "texto": "Así te encuentran: buscan \"spa cerca de mí\", ven tus estrellas y agendan solos.\n🔎 Agenda de citas por WhatsApp para spas + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#pymesmexico #spa #masajes #agendadigital #confirmapp",
+  "hook": [
+   "Buscan \"spa cerca\"",
+   "y te eligen"
+  ],
+  "hookHi": 1,
+  "ac": "#0c8599",
+  "hi": "#fde047",
+  "emoji": "🧖‍♀️",
+  "traje": "spa",
+  "frases": [
+   [
+    "Alguien quiere relajarse hoy y busca un spa cerca.",
+    0,
+    ""
+   ],
+   [
+    "Escribe en internet: spa cerca de mí. Y le sale Confirm ap.",
+    4,
+    ""
+   ],
+   [
+    "Ve los spas más cercanos y los mejor calificados.",
+    5,
+    ""
+   ],
+   [
+    "Elige el que más le gusta y revisa sus opiniones.",
+    6,
+    ""
+   ],
+   [
+    "Escoge su horario y listo: cita agendada, con confirmación por guatsap.",
+    7,
+    ""
+   ],
+   [
+    "Y a ti te cae solita en tu agenda, las veinticuatro horas.",
+    8,
+    ""
+   ],
+   [
+    "No te quedes sin clientes. Registra tu spa en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Spas",
+   "giroCorto": "Spa",
+   "otros": [
+    "Masajes"
+   ],
+   "busca": "spa cerca de mí",
+   "negocio": "Spa Bruma",
+   "esp": "Masaje relajante",
+   "ciudad": "Chihuahua",
+   "vacio": "Cabinas vacías 😟",
+   "perfiles": [
+    [
+     "Spa Bruma",
+     "Masaje relajante",
+     1.0,
+     "4.9",
+     36
+    ],
+    [
+     "Oasis Spa",
+     "Faciales",
+     1.8,
+     "4.8",
+     22
+    ],
+    [
+     "Zen Cabina",
+     "Piedras calientes",
+     3.0,
+     "4.7",
+     8
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Ricardo",
+   "servicio": "Masaje relajante",
+   "hora": "11:30 am",
+   "resenas": [
+    [
+     "Mónica L.",
+     "Salí nueva, súper relajada."
+    ],
+    [
+     "Ricardo E.",
+     "Reservé desde el celular sin llamar."
+    ]
+   ],
+   "citas": [
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ]
+   ],
+   "c2": "#c5f6fa",
+   "c3": "#0b7285"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-tatuaje",
+  "giro": "tatuaje",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "alex_grave",
+  "velocidad": 1.1,
+  "gancho": "Tu estudio, a un toque",
+  "texto": "Tu estudio en el buscador de Confirmapp: perfil público, opiniones y citas que caen solas.\n🔎 Agenda de citas por WhatsApp para estudios de tatuaje + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#emprenderenmexico #tattoo #tatuajes #citasporwhatsapp #confirmapp",
+  "hook": [
+   "Tu estudio,",
+   "a un toque"
+  ],
+  "hookHi": 1,
+  "ac": "#495057",
+  "hi": "#fef08a",
+  "emoji": "✒️",
+  "traje": "tatuaje",
+  "frases": [
+   [
+    "Pon tu estudio donde la gente busca su próximo tatuaje.",
+    0,
+    ""
+   ],
+   [
+    "Pones tu perfil público: tu nombre, tu giro, tu especialidad y tu ciudad.",
+    2,
+    ""
+   ],
+   [
+    "Mientras, alguien escribe en internet: estudio de tatuajes cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Le sale tu estudio, cerquita, con tus estrellas.",
+    5,
+    ""
+   ],
+   [
+    "Elige su horario y agenda en segundos.",
+    7,
+    ""
+   ],
+   [
+    "Y tú solo ves cómo se llena tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Estudios de tatuaje",
+   "giroCorto": "Estudio de tatuaje",
+   "otros": [
+    "Piercing"
+   ],
+   "busca": "estudio de tatuajes cerca de mí",
+   "negocio": "Tinta Norte",
+   "esp": "Línea fina",
+   "ciudad": "Toluca",
+   "vacio": "Silla libre 😟",
+   "perfiles": [
+    [
+     "Tinta Norte",
+     "Línea fina",
+     1.2,
+     "4.9",
+     44
+    ],
+    [
+     "Black Lotus",
+     "Realismo",
+     2.0,
+     "4.8",
+     31
+    ],
+    [
+     "Studio Raíz",
+     "Tradicional",
+     2.8,
+     "4.7",
+     12
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Valeria",
+   "servicio": "Sesión de tatuaje",
+   "hora": "4:00 pm",
+   "resenas": [
+    [
+     "Iván R.",
+     "Quedó tal cual lo imaginé."
+    ],
+    [
+     "Ale C.",
+     "Aparté mi sesión en un minuto."
+    ]
+   ],
+   "citas": [
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ]
+   ],
+   "c2": "#e9ecef",
+   "c3": "#212529"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-canina",
+  "giro": "canina",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "dora_suave",
+  "velocidad": 1.1,
+  "gancho": "¿Pocos perritos esta semana?",
+  "texto": "Pon tu estética en el buscador de Confirmapp y que te encuentren quienes buscan \"estética canina cerca de mí\".\n🔎 Agenda de citas por WhatsApp para estéticas caninas + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#tipsdenegocio #esteticacanina #groomer #monterrey #confirmapp",
+  "hook": [
+   "¿Pocos perritos",
+   "esta semana?"
+  ],
+  "hookHi": 1,
+  "ac": "#e8590c",
+  "hi": "#a5f3fc",
+  "emoji": "🐶",
+  "traje": "canina",
+  "frases": [
+   [
+    "¿Pocos perritos esta semana en tu estética?",
+    0,
+    ""
+   ],
+   [
+    "La mesa de baño sin perritos a media semana.",
+    1,
+    ""
+   ],
+   [
+    "Registra tu estética en Confirm ap y pon tu perfil público. Toma un minuto.",
+    2,
+    ""
+   ],
+   [
+    "Así, quien busque estética canina cerca de mí en internet te puede encontrar. Y Confirm ap hace publicidad todos los días.",
+    3,
+    ""
+   ],
+   [
+    "Te eligen por cercanía o por sus estrellas, y agendan solos. La cita te cae en tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Potencializa tu estética. Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Estéticas caninas",
+   "giroCorto": "Estética canina",
+   "otros": [
+    "Baño y corte"
+   ],
+   "busca": "estética canina cerca de mí",
+   "negocio": "Patitas Felices",
+   "esp": "Baño y corte",
+   "ciudad": "Aguascalientes",
+   "vacio": "Mesa de baño libre 😟",
+   "perfiles": [
+    [
+     "Patitas Felices",
+     "Baño y corte",
+     0.9,
+     "4.9",
+     58
+    ],
+    [
+     "Guau Spa",
+     "Corte de raza",
+     1.6,
+     "4.8",
+     24
+    ],
+    [
+     "Peludos",
+     "Deslanado",
+     2.5,
+     "4.7",
+     15
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Hugo",
+   "servicio": "Baño y corte",
+   "hora": "12:30 pm",
+   "resenas": [
+    [
+     "Gaby T.",
+     "Mi perrito salió feliz y guapo."
+    ],
+    [
+     "Luis R.",
+     "Agendé su baño sin llamar."
+    ]
+   ],
+   "citas": [
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ]
+   ],
+   "c2": "#ffe8cc",
+   "c3": "#d9480f"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-tutor",
+  "giro": "tutor",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "alex_joven",
+  "velocidad": 1.1,
+  "gancho": "Papás buscando tutor hoy",
+  "texto": "Así te encuentran: buscan \"clases de regularización cerca de mí\", ven tus estrellas y agendan solos.\n🔎 Agenda de citas por WhatsApp para tutores + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#emprendedores #tutorias #clasesparticulares #guadalajara #confirmapp",
+  "hook": [
+   "Papás buscando",
+   "tutor hoy"
+  ],
+  "hookHi": 1,
+  "ac": "#f08c00",
+  "hi": "#fbcfe8",
+  "emoji": "📚",
+  "traje": "tutor",
+  "frases": [
+   [
+    "Una mamá busca hoy un tutor para su hijo. ¿Te encuentra?",
+    0,
+    ""
+   ],
+   [
+    "Escribe en internet: clases de regularización cerca de mí. Y le sale Confirm ap.",
+    4,
+    ""
+   ],
+   [
+    "Ve los tutores más cercanos y los mejor calificados.",
+    5,
+    ""
+   ],
+   [
+    "Elige el que más le gusta y revisa sus opiniones.",
+    6,
+    ""
+   ],
+   [
+    "Escoge su horario y listo: cita agendada, con confirmación por guatsap.",
+    7,
+    ""
+   ],
+   [
+    "Y a ti te cae solita en tu agenda, las veinticuatro horas.",
+    8,
+    ""
+   ],
+   [
+    "No te quedes sin alumnos. Registra tu espacio en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Tutores",
+   "giroCorto": "Tutor",
+   "otros": [
+    "Clases"
+   ],
+   "busca": "clases de regularización cerca de mí",
+   "negocio": "Aprende Fácil",
+   "esp": "Matemáticas",
+   "ciudad": "Hermosillo",
+   "vacio": "Horas sin alumnos 😟",
+   "perfiles": [
+    [
+     "Mtra. Clara Ruiz",
+     "Matemáticas",
+     1.0,
+     "5.0",
+     18
+    ],
+    [
+     "Aprende Fácil",
+     "Inglés",
+     1.9,
+     "4.9",
+     25
+    ],
+    [
+     "Mtro. Leo Vega",
+     "Física",
+     2.7,
+     "4.8",
+     9
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Paola",
+   "servicio": "Clase de matemáticas",
+   "hora": "9:00 am",
+   "resenas": [
+    [
+     "Mamá de Diego",
+     "Mi hijo por fin entendió fracciones."
+    ],
+    [
+     "Paty S.",
+     "Agendé la clase en segundos."
+    ]
+   ],
+   "citas": [
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ]
+   ],
+   "c2": "#fff3bf",
+   "c3": "#e67700"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-entrenador",
+  "giro": "entrenador",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "dora_clara",
+  "velocidad": 1.1,
+  "gancho": "Te buscan para entrenar hoy",
+  "texto": "Tu espacio en el buscador de Confirmapp: perfil público, opiniones y citas que caen solas.\n🔎 Agenda de citas por WhatsApp para entrenadores + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#negociosmexico #entrenadorpersonal #fitness #cdmx #confirmapp",
+  "hook": [
+   "Te buscan para",
+   "entrenar hoy"
+  ],
+  "hookHi": 1,
+  "ac": "#e03131",
+  "hi": "#fde68a",
+  "emoji": "🏋️",
+  "traje": "entrenador",
+  "frases": [
+   [
+    "Pon tus horarios donde la gente busca entrenador.",
+    0,
+    ""
+   ],
+   [
+    "Pones tu perfil público: tu nombre, tu giro, tu especialidad y tu ciudad.",
+    2,
+    ""
+   ],
+   [
+    "Mientras, alguien escribe en internet: entrenador personal cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Le sale tu espacio, cerquita, con tus estrellas.",
+    5,
+    ""
+   ],
+   [
+    "Elige su horario y agenda en segundos.",
+    7,
+    ""
+   ],
+   [
+    "Y tú solo ves cómo se llena tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Entrenadores",
+   "giroCorto": "Entrenador",
+   "otros": [
+    "Personal trainer"
+   ],
+   "busca": "entrenador personal cerca de mí",
+   "negocio": "Fuerza Pro",
+   "esp": "Entrenamiento funcional",
+   "ciudad": "Morelia",
+   "vacio": "Horarios libres 😟",
+   "perfiles": [
+    [
+     "Coach Dani Mora",
+     "Funcional",
+     0.8,
+     "4.9",
+     37
+    ],
+    [
+     "Fuerza Pro",
+     "Entrenamiento funcional",
+     1.5,
+     "4.8",
+     26
+    ],
+    [
+     "Coach Eli Reyes",
+     "Box",
+     2.4,
+     "4.7",
+     11
+    ]
+   ],
+   "elegido": 1,
+   "cliente": "Iván",
+   "servicio": "Sesión de entrenamiento",
+   "hora": "5:30 pm",
+   "resenas": [
+    [
+     "Brenda O.",
+     "Me motiva en cada sesión."
+    ],
+    [
+     "Raúl P.",
+     "Aparté mi horario sin escribirle."
+    ]
+   ],
+   "citas": [
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ]
+   ],
+   "c2": "#ffe3e3",
+   "c3": "#c92a2a"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-consultor",
+  "giro": "consultor",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "santa_firme",
+  "velocidad": 1.1,
+  "gancho": "¿Pocos clientes en el despacho?",
+  "texto": "Pon tu despacho en el buscador de Confirmapp y que te encuentren quienes buscan \"contador cerca de mí\".\n🔎 Agenda de citas por WhatsApp para consultores + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#pymesmexico #contador #abogado #mexico #confirmapp",
+  "hook": [
+   "¿Pocos clientes",
+   "en el despacho?"
+  ],
+  "hookHi": 1,
+  "ac": "#364fc7",
+  "hi": "#bbf7d0",
+  "emoji": "💼",
+  "traje": "consultor",
+  "frases": [
+   [
+    "¿Has notado que este mes llegan pocos clientes a tu despacho?",
+    0,
+    ""
+   ],
+   [
+    "Citas libres en tu despacho.",
+    1,
+    ""
+   ],
+   [
+    "Registra tu despacho en Confirm ap y pon tu perfil público. Toma un minuto.",
+    2,
+    ""
+   ],
+   [
+    "Así, quien busque contador cerca de mí en internet te puede encontrar. Y Confirm ap hace publicidad todos los días.",
+    3,
+    ""
+   ],
+   [
+    "Te eligen por cercanía o por sus estrellas, y agendan solos. La cita te cae en tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Potencializa tu despacho. Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Consultores",
+   "giroCorto": "Consultor",
+   "otros": [
+    "Contador",
+    "Abogado"
+   ],
+   "busca": "contador cerca de mí",
+   "negocio": "Despacho Ríos",
+   "esp": "Contabilidad",
+   "ciudad": "San Luis Potosí",
+   "vacio": "Agenda con huecos 😟",
+   "perfiles": [
+    [
+     "Despacho Ríos",
+     "Contabilidad",
+     1.1,
+     "4.9",
+     28
+    ],
+    [
+     "Lic. Mara Soto",
+     "Derecho familiar",
+     2.0,
+     "4.8",
+     16
+    ],
+    [
+     "Asesores Lince",
+     "Fiscal",
+     3.1,
+     "4.7",
+     7
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Lucía",
+   "servicio": "Asesoría fiscal",
+   "hora": "10:00 am",
+   "resenas": [
+    [
+     "Ernesto V.",
+     "Me resolvió todo en una cita."
+    ],
+    [
+     "Lorena G.",
+     "Agendé sin llamadas."
+    ]
+   ],
+   "citas": [
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ]
+   ],
+   "c2": "#dbe4ff",
+   "c3": "#364fc7"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-barberia",
+  "giro": "barberia",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "santa_calido",
+  "velocidad": 1.1,
+  "gancho": "\"Barbería cerca de mí\" ¿sales tú?",
+  "texto": "Así te encuentran: buscan \"barbería cerca de mí\", ven tus estrellas y agendan solos.\n🔎 Agenda de citas por WhatsApp para barberías + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#emprenderenmexico #barberia #barbershop #agendadigital #confirmapp",
+  "hook": [
+   "\"Barbería cerca de mí\"",
+   "¿sales tú?"
+  ],
+  "hookHi": 1,
+  "ac": "#1864ab",
+  "hi": "#fed7aa",
+  "emoji": "💈",
+  "traje": "barberia",
+  "frases": [
+   [
+    "Alguien escribe: barbería cerca de mí. ¿Sales tú?",
+    0,
+    ""
+   ],
+   [
+    "Escribe en internet: barbería cerca de mí. Y le sale Confirm ap.",
+    4,
+    ""
+   ],
+   [
+    "Ve los barberías más cercanos y los mejor calificados.",
+    5,
+    ""
+   ],
+   [
+    "Elige el que más le gusta y revisa sus opiniones.",
+    6,
+    ""
+   ],
+   [
+    "Escoge su horario y listo: cita agendada, con confirmación por guatsap.",
+    7,
+    ""
+   ],
+   [
+    "Y a ti te cae solita en tu agenda, las veinticuatro horas.",
+    8,
+    ""
+   ],
+   [
+    "No te quedes sin clientes. Registra tu barbería en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Barberías",
+   "giroCorto": "Barbería",
+   "otros": [
+    "Barbero"
+   ],
+   "busca": "barbería cerca de mí",
+   "negocio": "Barbería El Filo",
+   "esp": "Corte y barba",
+   "ciudad": "Culiacán",
+   "vacio": "Silla de barbero vacía 😟",
+   "perfiles": [
+    [
+     "Barbería El Filo",
+     "Corte y barba",
+     0.4,
+     "4.9",
+     71
+    ],
+    [
+     "Don Navaja",
+     "Fade",
+     1.2,
+     "4.8",
+     39
+    ],
+    [
+     "Barber Club",
+     "Barba",
+     2.2,
+     "4.7",
+     18
+    ]
+   ],
+   "elegido": 0,
+   "cliente": "Mónica",
+   "servicio": "Corte y barba",
+   "hora": "11:30 am",
+   "resenas": [
+    [
+     "Mauricio R.",
+     "El mejor fade de la zona."
+    ],
+    [
+     "Toño G.",
+     "Aparté mi corte sin esperar."
+    ]
+   ],
+   "citas": [
+    [
+     "4:00",
+     "Jorge"
+    ],
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ]
+   ],
+   "c2": "#ffe3e3",
+   "c3": "#c92a2a"
+  }
+ },
+ {
+  "id": "2026-12-08-buscador-veterinaria",
+  "giro": "veterinaria",
+  "formato": "buscador",
+  "pagina": "buscador.html",
+  "voz": "dora_brillante",
+  "velocidad": 1.1,
+  "gancho": "Los dueños te están buscando",
+  "texto": "Tu veterinaria en el buscador de Confirmapp: perfil público, opiniones y citas que caen solas.\n🔎 Agenda de citas por WhatsApp para veterinarias + perfil en el buscador.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n#tipsdenegocio #veterinaria #mascotas #citasporwhatsapp #confirmapp",
+  "hook": [
+   "Los dueños",
+   "te están buscando"
+  ],
+  "hookHi": 1,
+  "ac": "#2f9e44",
+  "hi": "#fde047",
+  "emoji": "🐾",
+  "traje": "veterinaria",
+  "frases": [
+   [
+    "Los dueños de mascotas buscan veterinario cerca. Que te encuentren a ti.",
+    0,
+    ""
+   ],
+   [
+    "Pones tu perfil público: tu nombre, tu giro, tu especialidad y tu ciudad.",
+    2,
+    ""
+   ],
+   [
+    "Mientras, alguien escribe en internet: veterinario cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Le sale tu veterinaria, cerquita, con tus estrellas.",
+    5,
+    ""
+   ],
+   [
+    "Elige su horario y agenda en segundos.",
+    7,
+    ""
+   ],
+   [
+    "Y tú solo ves cómo se llena tu agenda.",
+    8,
+    ""
+   ],
+   [
+    "Pruébalo siete días gratis en confirm ap punto com punto eme equis.",
+    9,
+    ""
+   ]
+  ],
+  "x": {
+   "giro": "Veterinarias",
+   "giroCorto": "Veterinario",
+   "otros": [
+    "Clínica veterinaria"
+   ],
+   "busca": "veterinario cerca de mí",
+   "negocio": "Vet Huellitas",
+   "esp": "Medicina general",
+   "ciudad": "Veracruz",
+   "vacio": "Consultas libres 😟",
+   "perfiles": [
+    [
+     "Vet Huellitas",
+     "Medicina general",
+     0.7,
+     "4.9",
+     49
+    ],
+    [
+     "Vet Huellitas",
+     "Medicina general",
+     1.6,
+     "4.8",
+     23
+    ],
+    [
+     "Clínica Patas",
+     "Cirugía",
+     2.9,
+     "4.7",
+     14
+    ]
+   ],
+   "elegido": 1,
+   "cliente": "Óscar",
+   "servicio": "Vacuna anual",
+   "hora": "4:00 pm",
+   "resenas": [
+    [
+     "Adriana C.",
+     "Trataron a mi gata con mucho cariño."
+    ],
+    [
+     "Sergio B.",
+     "Agendé su vacuna en un minuto."
+    ]
+   ],
+   "citas": [
+    [
+     "5:30",
+     "Paola"
+    ],
+    [
+     "9:00",
+     "Andrea"
+    ],
+    [
+     "10:00",
+     "Carlos"
+    ],
+    [
+     "12:30",
+     "Sofía"
+    ],
+    [
+     "4:00",
+     "Jorge"
+    ]
+   ],
+   "c2": "#d3f9d8",
+   "c3": "#2b8a3e"
+  }
+ }
+]
