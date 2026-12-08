@@ -1,0 +1,1413 @@
+[
+ {
+  "id": "dir-dental",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "dental",
+  "voz": "santa_firme",
+  "ac": "#0b7285",
+  "hi": "#fde047",
+  "extra": {
+   "var": "A",
+   "giro": "consultorio dental",
+   "plural": "dentistas",
+   "busqueda": "dentista",
+   "busquedas": [
+    "dentista cerca de mí",
+    "limpieza dental",
+    "dentista abierto hoy",
+    "blanqueamiento"
+   ],
+   "perfiles": [
+    [
+     "Dental Bosque Azul",
+     "🦷",
+     4.9,
+     1.2
+    ],
+    [
+     "Clínica Sonríe Más",
+     "😁",
+     4.7,
+     2.6
+    ],
+    [
+     "Odonto Centro Mía",
+     "🪥",
+     4.8,
+     3.4
+    ]
+   ],
+   "mio": "Dental Bosque Azul",
+   "servicio": "Limpieza dental",
+   "cliente": "Andrea Luna",
+   "emoji": "🦷",
+   "traje": "dental"
+  },
+  "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+  "texto": "¿Has notado que este mes tienes pocos pacientes? 🦷\nCon Confirmapp registras tu consultorio y activas tu perfil público: la gente que busca un dentista cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu consultorio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#emprendedores #dentista #odontologia #monterrey #confirmapp",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos pacientes?",
+    0,
+    ""
+   ],
+   [
+    "Hay gente cerca de ti buscando un dentista… pero no te encuentra.",
+    1,
+    ""
+   ],
+   [
+    "En Confirm ap registras tu consultorio, y activas tu perfil público.",
+    2,
+    ""
+   ],
+   [
+    "Así cualquier persona que busque un dentista en internet, puede encontrarte.",
+    3,
+    ""
+   ],
+   [
+    "Ve tu calificación, qué tan cerca estás, y tus horarios libres…",
+    4,
+    ""
+   ],
+   [
+    "y agenda sola, a cualquier hora.",
+    5,
+    ""
+   ],
+   [
+    "Y Confirm ap se anuncia todos los días, para que más gente llegue a negocios como el tuyo.",
+    6,
+    ""
+   ],
+   [
+    "Potencializa tu consultorio. Ingrésalo en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-barberia",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "barberia",
+  "voz": "alex_joven",
+  "ac": "#1b1b1e",
+  "hi": "#ff6b6b",
+  "extra": {
+   "var": "B",
+   "giro": "barbería",
+   "plural": "barberías",
+   "busqueda": "barbería",
+   "perfiles": [
+    [
+     "Barber Club Norte",
+     "💈",
+     4.9,
+     0.8
+    ],
+    [
+     "La Navaja Fina",
+     "✂️",
+     4.6,
+     1.9
+    ],
+    [
+     "Estudio Fade 21",
+     "🪒",
+     4.8,
+     2.7
+    ]
+   ],
+   "mio": "Barber Club Norte",
+   "servicio": "Corte y barba",
+   "cliente": "Diego Salas",
+   "emoji": "💈",
+   "traje": "barberia"
+  },
+  "gancho": "Mientras tú esperas clientes, alguien busca una barbería cerca de su casa.",
+  "texto": "Mientras tú esperas clientes, alguien está buscando una barbería cerca de su casa 💈\nCon Confirmapp tu barbería aparece con su perfil público: te encuentran, ven tu calificación y tus horarios, y agendan solos 24/7.\nPotencializa tu barbería 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#negociosmexico #barberia #barbershop #monterrey #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas clientes, alguien está buscando una barbería cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve las barberías cerca de él, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige la que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda su corte en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y a la barbería le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu barbería en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-otro",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "otro",
+  "voz": "dora_clara",
+  "ac": "#0b5a43",
+  "hi": "#3ee6b0",
+  "extra": {
+   "var": "B",
+   "giro": "negocio con citas",
+   "plural": "negocios",
+   "busqueda": "negocio con citas",
+   "busquedas": [
+    "cita cerca de mí",
+    "agenda en línea"
+   ],
+   "perfiles": [
+    [
+     "Estudio Lumen",
+     "✨",
+     4.9,
+     0.9
+    ],
+    [
+     "Casa Ámbar",
+     "🌿",
+     4.7,
+     1.8
+    ],
+    [
+     "Punto Cero",
+     "⭐",
+     4.8,
+     2.5
+    ]
+   ],
+   "mio": "Estudio Lumen",
+   "servicio": "Cita",
+   "cliente": "Sofía Peña",
+   "emoji": "📅",
+   "traje": ""
+  },
+  "gancho": "Mientras tú esperas clientes, alguien está buscando un lugar para su cita cerca de su casa.",
+  "texto": "Mientras tú esperas clientes, alguien está buscando un lugar para su cita cerca de su casa. 📅\nCon Confirmapp registras tu negocio y activas tu perfil público: la gente que busca un lugar para su cita cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#emprendedores #pymesmexico #agendadigital #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas clientes, alguien está buscando un lugar para su cita cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve los negocios cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu negocio en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-medico",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "medico",
+  "voz": "alex_grave",
+  "ac": "#1864ab",
+  "hi": "#74c0fc",
+  "extra": {
+   "var": "B",
+   "giro": "médico general",
+   "plural": "médicos",
+   "busqueda": "médico general",
+   "busquedas": [
+    "médico general cerca de mí"
+   ],
+   "perfiles": [
+    [
+     "Consultorio Dr. Velasco",
+     "🩺",
+     4.9,
+     1.1
+    ],
+    [
+     "Clínica Vida Plena",
+     "🏥",
+     4.7,
+     2.3
+    ],
+    [
+     "Medicina Familiar Roble",
+     "💊",
+     4.8,
+     3.0
+    ]
+   ],
+   "mio": "Consultorio Dr. Velasco",
+   "servicio": "Consulta general",
+   "cliente": "Javier Ortiz",
+   "emoji": "🩺",
+   "traje": "medico"
+  },
+  "gancho": "Mientras tú esperas pacientes, alguien está buscando un médico cerca de su casa.",
+  "texto": "Mientras tú esperas pacientes, alguien está buscando un médico cerca de su casa. 🩺\nCon Confirmapp registras tu consultorio y activas tu perfil público: la gente que busca un médico cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#negociosmexico #medico #consultorio #cdmx #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas pacientes, alguien está buscando un médico cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve los médicos cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu consultorio en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-especialista-dental",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "especialista_dental",
+  "voz": "dora_brillante",
+  "ac": "#364fc7",
+  "hi": "#91a7ff",
+  "extra": {
+   "var": "A",
+   "giro": "ortodoncista",
+   "plural": "ortodoncistas",
+   "busqueda": "ortodoncista",
+   "busquedas": [
+    "ortodoncista cerca de mí",
+    "brackets",
+    "alineadores",
+    "valoración de ortodoncia"
+   ],
+   "perfiles": [
+    [
+     "Orto Brillo",
+     "😁",
+     4.9,
+     1.4
+    ],
+    [
+     "Clínica Arco Dental",
+     "🦷",
+     4.8,
+     2.2
+    ],
+    [
+     "Smile Lab Norte",
+     "✨",
+     4.7,
+     3.3
+    ]
+   ],
+   "mio": "Orto Brillo",
+   "servicio": "Valoración de ortodoncia",
+   "cliente": "Camila Reyes",
+   "emoji": "😁",
+   "traje": "especialista_dental"
+  },
+  "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+  "texto": "¿Has notado que este mes tienes pocos pacientes? 😁\nCon Confirmapp registras tu clínica y activas tu perfil público: la gente que busca un ortodoncista cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#pymesmexico #ortodoncia #odontologia #guadalajara #confirmapp",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos pacientes?",
+    0,
+    ""
+   ],
+   [
+    "Hay gente cerca de ti buscando un ortodoncista… pero no te encuentra.",
+    1,
+    ""
+   ],
+   [
+    "En Confirm ap registras tu clínica, y activas tu perfil público.",
+    2,
+    ""
+   ],
+   [
+    "Así cualquier persona que busque un ortodoncista en internet, puede encontrarte.",
+    3,
+    ""
+   ],
+   [
+    "Ve tu calificación, qué tan cerca estás, y tus horarios libres…",
+    4,
+    ""
+   ],
+   [
+    "y agenda sola, a cualquier hora.",
+    5,
+    ""
+   ],
+   [
+    "Y Confirm ap se anuncia todos los días, para que más gente llegue a negocios como el tuyo.",
+    6,
+    ""
+   ],
+   [
+    "Potencializa tu clínica. Ingrésalo en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-psicologia",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "psicologia",
+  "voz": "santa_calido",
+  "ac": "#6741d9",
+  "hi": "#b197fc",
+  "extra": {
+   "var": "B",
+   "giro": "psicólogo",
+   "plural": "psicólogos",
+   "busqueda": "psicólogo",
+   "busquedas": [
+    "psicólogo cerca de mí"
+   ],
+   "perfiles": [
+    [
+     "Psic. Laura Medina",
+     "🧠",
+     4.9,
+     1.0
+    ],
+    [
+     "Espacio Calma",
+     "🌱",
+     4.8,
+     2.1
+    ],
+    [
+     "Centro Mente Abierta",
+     "💬",
+     4.7,
+     2.9
+    ]
+   ],
+   "mio": "Psic. Laura Medina",
+   "servicio": "Terapia individual",
+   "cliente": "Mónica Lara",
+   "emoji": "🧠",
+   "traje": "psicologia"
+  },
+  "gancho": "Mientras tú esperas pacientes, alguien está buscando un psicólogo cerca de su casa.",
+  "texto": "Mientras tú esperas pacientes, alguien está buscando un psicólogo cerca de su casa. 🧠\nCon Confirmapp registras tu consultorio y activas tu perfil público: la gente que busca un psicólogo cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#emprenderenmexico #psicologia #terapia #mexico #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas pacientes, alguien está buscando un psicólogo cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve los psicólogos cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu consultorio en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-nutricion",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "nutricion",
+  "voz": "dora_suave",
+  "ac": "#5c940d",
+  "hi": "#c0eb75",
+  "extra": {
+   "var": "A",
+   "giro": "nutriólogo",
+   "plural": "nutriólogos",
+   "busqueda": "nutriólogo",
+   "busquedas": [
+    "nutriólogo cerca de mí",
+    "plan de alimentación",
+    "bajar de peso sano",
+    "nutrióloga deportiva"
+   ],
+   "perfiles": [
+    [
+     "Nutri Balance Verde",
+     "🥗",
+     4.9,
+     1.3
+    ],
+    [
+     "Come Bien Studio",
+     "🍎",
+     4.7,
+     2.0
+    ],
+    [
+     "Nutrición Raíz",
+     "🥑",
+     4.8,
+     2.8
+    ]
+   ],
+   "mio": "Nutri Balance Verde",
+   "servicio": "Plan de alimentación",
+   "cliente": "Ricardo Paz",
+   "emoji": "🥗",
+   "traje": "nutricion"
+  },
+  "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+  "texto": "¿Has notado que este mes tienes pocos pacientes? 🥗\nCon Confirmapp registras tu consultorio y activas tu perfil público: la gente que busca un nutriólogo cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #nutricion #nutriologo #monterrey #confirmapp",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos pacientes?",
+    0,
+    ""
+   ],
+   [
+    "Hay gente cerca de ti buscando un nutriólogo… pero no te encuentra.",
+    1,
+    ""
+   ],
+   [
+    "En Confirm ap registras tu consultorio, y activas tu perfil público.",
+    2,
+    ""
+   ],
+   [
+    "Así cualquier persona que busque un nutriólogo en internet, puede encontrarte.",
+    3,
+    ""
+   ],
+   [
+    "Ve tu calificación, qué tan cerca estás, y tus horarios libres…",
+    4,
+    ""
+   ],
+   [
+    "y agenda sola, a cualquier hora.",
+    5,
+    ""
+   ],
+   [
+    "Y Confirm ap se anuncia todos los días, para que más gente llegue a negocios como el tuyo.",
+    6,
+    ""
+   ],
+   [
+    "Potencializa tu consultorio. Ingrésalo en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-salon",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "salon",
+  "voz": "alex_joven",
+  "ac": "#c2255c",
+  "hi": "#faa2c1",
+  "extra": {
+   "var": "B",
+   "giro": "salón de belleza",
+   "plural": "salones de belleza",
+   "busqueda": "salón de belleza",
+   "busquedas": [
+    "salón de belleza cerca de mí"
+   ],
+   "perfiles": [
+    [
+     "Salón Magnolia",
+     "💇",
+     4.9,
+     0.7
+    ],
+    [
+     "Estilo Coral",
+     "✂️",
+     4.7,
+     1.6
+    ],
+    [
+     "Bella Luna Studio",
+     "🌙",
+     4.8,
+     2.4
+    ]
+   ],
+   "mio": "Salón Magnolia",
+   "servicio": "Corte y tinte",
+   "cliente": "Fernanda Ríos",
+   "emoji": "💇",
+   "traje": "salon"
+  },
+  "gancho": "Mientras tú esperas clientas, alguien está buscando un salón cerca de su casa.",
+  "texto": "Mientras tú esperas clientas, alguien está buscando un salón cerca de su casa. 💇\nCon Confirmapp registras tu salón y activas tu perfil público: la gente que busca un salón cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#emprendedores #salondebelleza #estilista #guadalajara #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas clientas, alguien está buscando un salón cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve los salones de belleza cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu salón en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-unas",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "unas",
+  "voz": "santa_firme",
+  "ac": "#9c36b5",
+  "hi": "#e599f7",
+  "extra": {
+   "var": "A",
+   "giro": "uñas acrílicas",
+   "plural": "estudios de uñas",
+   "busqueda": "uñas acrílicas",
+   "busquedas": [
+    "uñas cerca de mí",
+    "uñas acrílicas",
+    "gelish",
+    "nail art"
+   ],
+   "perfiles": [
+    [
+     "Nails Cereza",
+     "💅",
+     4.9,
+     0.9
+    ],
+    [
+     "Studio Glitter",
+     "✨",
+     4.8,
+     1.7
+    ],
+    [
+     "Uñas Lavanda",
+     "💜",
+     4.7,
+     2.6
+    ]
+   ],
+   "mio": "Nails Cereza",
+   "servicio": "Uñas acrílicas",
+   "cliente": "Valeria Cruz",
+   "emoji": "💅",
+   "traje": "unas"
+  },
+  "gancho": "¿Has notado que este mes tienes pocos clientas?",
+  "texto": "¿Has notado que este mes tienes pocos clientas? 💅\nCon Confirmapp registras tu estudio y activas tu perfil público: la gente que busca un estudio de uñas cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#negociosmexico #unas #nailart #cdmx #confirmapp",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos clientas?",
+    0,
+    ""
+   ],
+   [
+    "Hay gente cerca de ti buscando un estudio de uñas… pero no te encuentra.",
+    1,
+    ""
+   ],
+   [
+    "En Confirm ap registras tu estudio, y activas tu perfil público.",
+    2,
+    ""
+   ],
+   [
+    "Así cualquier persona que busque un estudio de uñas en internet, puede encontrarte.",
+    3,
+    ""
+   ],
+   [
+    "Ve tu calificación, qué tan cerca estás, y tus horarios libres…",
+    4,
+    ""
+   ],
+   [
+    "y agenda sola, a cualquier hora.",
+    5,
+    ""
+   ],
+   [
+    "Y Confirm ap se anuncia todos los días, para que más gente llegue a negocios como el tuyo.",
+    6,
+    ""
+   ],
+   [
+    "Potencializa tu estudio. Ingrésalo en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-spa",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "spa",
+  "voz": "dora_clara",
+  "ac": "#8a5a2b",
+  "hi": "#f0c08a",
+  "extra": {
+   "var": "B",
+   "giro": "spa",
+   "plural": "spas",
+   "busqueda": "spa",
+   "busquedas": [
+    "spa cerca de mí"
+   ],
+   "perfiles": [
+    [
+     "Spa Agua Tibia",
+     "💆",
+     4.9,
+     1.5
+    ],
+    [
+     "Oasis Relax",
+     "🌿",
+     4.7,
+     2.2
+    ],
+    [
+     "Templo Zen",
+     "🕯️",
+     4.8,
+     3.1
+    ]
+   ],
+   "mio": "Spa Agua Tibia",
+   "servicio": "Masaje relajante",
+   "cliente": "Daniela Mora",
+   "emoji": "💆",
+   "traje": "spa"
+  },
+  "gancho": "Mientras tú esperas clientas, alguien está buscando un spa cerca de su casa.",
+  "texto": "Mientras tú esperas clientas, alguien está buscando un spa cerca de su casa. 💆\nCon Confirmapp registras tu spa y activas tu perfil público: la gente que busca un spa cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#pymesmexico #spa #masajes #mexico #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas clientas, alguien está buscando un spa cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve los spas cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu spa en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-tatuaje",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "tatuaje",
+  "voz": "alex_grave",
+  "ac": "#c92a2a",
+  "hi": "#ffa8a8",
+  "extra": {
+   "var": "A",
+   "giro": "estudio de tatuajes",
+   "plural": "estudios de tatuaje",
+   "busqueda": "estudio de tatuajes",
+   "busquedas": [
+    "tatuador cerca de mí",
+    "tatuaje fine line",
+    "cover up",
+    "tatuaje pequeño"
+   ],
+   "perfiles": [
+    [
+     "Tinta Norte",
+     "✒️",
+     4.9,
+     1.2
+    ],
+    [
+     "Black Rose Tattoo",
+     "🌹",
+     4.8,
+     2.0
+    ],
+    [
+     "Línea Fina Studio",
+     "🖋️",
+     4.7,
+     2.9
+    ]
+   ],
+   "mio": "Tinta Norte",
+   "servicio": "Sesión de tatuaje",
+   "cliente": "Bruno Vega",
+   "emoji": "✒️",
+   "traje": "tatuaje"
+  },
+  "gancho": "¿Has notado que este mes tienes pocos clientes?",
+  "texto": "¿Has notado que este mes tienes pocos clientes? ✒️\nCon Confirmapp registras tu estudio y activas tu perfil público: la gente que busca un tatuador cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#emprenderenmexico #tatuajes #tattoo #cdmx #confirmapp",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos clientes?",
+    0,
+    ""
+   ],
+   [
+    "Hay gente cerca de ti buscando un tatuador… pero no te encuentra.",
+    1,
+    ""
+   ],
+   [
+    "En Confirm ap registras tu estudio, y activas tu perfil público.",
+    2,
+    ""
+   ],
+   [
+    "Así cualquier persona que busque un tatuador en internet, puede encontrarte.",
+    3,
+    ""
+   ],
+   [
+    "Ve tu calificación, qué tan cerca estás, y tus horarios libres…",
+    4,
+    ""
+   ],
+   [
+    "y agenda sola, a cualquier hora.",
+    5,
+    ""
+   ],
+   [
+    "Y Confirm ap se anuncia todos los días, para que más gente llegue a negocios como el tuyo.",
+    6,
+    ""
+   ],
+   [
+    "Potencializa tu estudio. Ingrésalo en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-canina",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "canina",
+  "voz": "dora_brillante",
+  "ac": "#d9480f",
+  "hi": "#ffd43b",
+  "extra": {
+   "var": "B",
+   "giro": "estética canina",
+   "plural": "estéticas caninas",
+   "busqueda": "estética canina",
+   "busquedas": [
+    "estética canina cerca de mí"
+   ],
+   "perfiles": [
+    [
+     "Patitas Felices",
+     "🐶",
+     4.9,
+     0.8
+    ],
+    [
+     "Guau Spa",
+     "🛁",
+     4.8,
+     1.5
+    ],
+    [
+     "Peluditos Bonitos",
+     "🐩",
+     4.7,
+     2.3
+    ]
+   ],
+   "mio": "Patitas Felices",
+   "servicio": "Baño y corte",
+   "cliente": "Paola Ruiz",
+   "emoji": "🐶",
+   "traje": "canina"
+  },
+  "gancho": "Mientras tú esperas clientes, alguien está buscando una estética canina cerca de su casa.",
+  "texto": "Mientras tú esperas clientes, alguien está buscando una estética canina cerca de su casa. 🐶\nCon Confirmapp registras tu estética y activas tu perfil público: la gente que busca una estética canina cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #esteticacanina #grooming #guadalajara #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas clientes, alguien está buscando una estética canina cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve las estéticas caninas cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu estética en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-veterinaria",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "veterinaria",
+  "voz": "santa_calido",
+  "ac": "#e8590c",
+  "hi": "#ffc078",
+  "extra": {
+   "var": "A",
+   "giro": "veterinario",
+   "plural": "veterinarias",
+   "busqueda": "veterinario",
+   "busquedas": [
+    "veterinario cerca de mí",
+    "vacuna para perro",
+    "veterinaria abierta hoy",
+    "desparasitar gato"
+   ],
+   "perfiles": [
+    [
+     "Vet Huella Sana",
+     "🐾",
+     4.9,
+     1.0
+    ],
+    [
+     "Clínica Mascota Feliz",
+     "🐕",
+     4.8,
+     1.9
+    ],
+    [
+     "Veterinaria Colibrí",
+     "🐈",
+     4.7,
+     2.7
+    ]
+   ],
+   "mio": "Vet Huella Sana",
+   "servicio": "Vacuna",
+   "cliente": "Héctor Luna",
+   "emoji": "🐾",
+   "traje": "veterinaria"
+  },
+  "gancho": "¿Has notado que este mes tienes pocos clientes?",
+  "texto": "¿Has notado que este mes tienes pocos clientes? 🐾\nCon Confirmapp registras tu veterinaria y activas tu perfil público: la gente que busca un veterinario cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#emprendedores #veterinaria #mascotas #mexico #confirmapp",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos clientes?",
+    0,
+    ""
+   ],
+   [
+    "Hay gente cerca de ti buscando un veterinario… pero no te encuentra.",
+    1,
+    ""
+   ],
+   [
+    "En Confirm ap registras tu veterinaria, y activas tu perfil público.",
+    2,
+    ""
+   ],
+   [
+    "Así cualquier persona que busque un veterinario en internet, puede encontrarte.",
+    3,
+    ""
+   ],
+   [
+    "Ve tu calificación, qué tan cerca estás, y tus horarios libres…",
+    4,
+    ""
+   ],
+   [
+    "y agenda sola, a cualquier hora.",
+    5,
+    ""
+   ],
+   [
+    "Y Confirm ap se anuncia todos los días, para que más gente llegue a negocios como el tuyo.",
+    6,
+    ""
+   ],
+   [
+    "Potencializa tu veterinaria. Ingrésalo en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-tutor",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "tutor",
+  "voz": "dora_suave",
+  "ac": "#2b3a9e",
+  "hi": "#ffd43b",
+  "extra": {
+   "var": "B",
+   "giro": "clases de matemáticas",
+   "plural": "maestros y tutores",
+   "busqueda": "clases de matemáticas",
+   "busquedas": [
+    "clases de matemáticas cerca de mí"
+   ],
+   "perfiles": [
+    [
+     "Prof. Andrés Cano",
+     "📚",
+     4.9,
+     1.1
+    ],
+    [
+     "Tutorías Brújula",
+     "🧭",
+     4.8,
+     2.0
+    ],
+    [
+     "Aprende Fácil",
+     "✏️",
+     4.7,
+     2.6
+    ]
+   ],
+   "mio": "Prof. Andrés Cano",
+   "servicio": "Clase de matemáticas",
+   "cliente": "Emilio Soto",
+   "emoji": "📚",
+   "traje": "tutor"
+  },
+  "gancho": "Mientras tú esperas alumnos, alguien está buscando un maestro cerca de su casa.",
+  "texto": "Mientras tú esperas alumnos, alguien está buscando un maestro cerca de su casa. 📚\nCon Confirmapp registras tus clases y activas tu perfil público: la gente que busca un maestro cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#negociosmexico #clasesparticulares #tutorias #monterrey #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas alumnos, alguien está buscando un maestro cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve los maestros y tutores cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tus clases en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-entrenador",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "entrenador",
+  "voz": "alex_joven",
+  "ac": "#2b8a3e",
+  "hi": "#a9e34b",
+  "extra": {
+   "var": "A",
+   "giro": "entrenador personal",
+   "plural": "entrenadores",
+   "busqueda": "entrenador personal",
+   "busquedas": [
+    "entrenador personal",
+    "rutina para bajar de peso",
+    "entrenamiento funcional",
+    "coach fitness"
+   ],
+   "perfiles": [
+    [
+     "Coach Iván Fit",
+     "🏋️",
+     4.9,
+     0.9
+    ],
+    [
+     "Fuerza Total",
+     "💪",
+     4.8,
+     1.8
+    ],
+    [
+     "Move Studio",
+     "🤸",
+     4.7,
+     2.5
+    ]
+   ],
+   "mio": "Coach Iván Fit",
+   "servicio": "Entrenamiento personal",
+   "cliente": "Laura Gil",
+   "emoji": "🏋️",
+   "traje": "entrenador"
+  },
+  "gancho": "¿Has notado que este mes tienes pocos clientes?",
+  "texto": "¿Has notado que este mes tienes pocos clientes? 🏋️\nCon Confirmapp registras tus entrenamientos y activas tu perfil público: la gente que busca un entrenador cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#pymesmexico #entrenadorpersonal #fitness #cdmx #confirmapp",
+  "frases": [
+   [
+    "¿Has notado que este mes tienes pocos clientes?",
+    0,
+    ""
+   ],
+   [
+    "Hay gente cerca de ti buscando un entrenador… pero no te encuentra.",
+    1,
+    ""
+   ],
+   [
+    "En Confirm ap registras tus entrenamientos, y activas tu perfil público.",
+    2,
+    ""
+   ],
+   [
+    "Así cualquier persona que busque un entrenador en internet, puede encontrarte.",
+    3,
+    ""
+   ],
+   [
+    "Ve tu calificación, qué tan cerca estás, y tus horarios libres…",
+    4,
+    ""
+   ],
+   [
+    "y agenda sola, a cualquier hora.",
+    5,
+    ""
+   ],
+   [
+    "Y Confirm ap se anuncia todos los días, para que más gente llegue a negocios como el tuyo.",
+    6,
+    ""
+   ],
+   [
+    "Potencializa tus entrenamientos. Ingrésalo en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "dir-consultor",
+  "pagina": "directorio.html",
+  "formato": "directorio",
+  "giro": "consultor",
+  "voz": "santa_firme",
+  "ac": "#0b3d91",
+  "hi": "#74c0fc",
+  "extra": {
+   "var": "B",
+   "giro": "contador",
+   "plural": "contadores y abogados",
+   "busqueda": "contador",
+   "busquedas": [
+    "contador cerca de mí"
+   ],
+   "perfiles": [
+    [
+     "Despacho Olmos",
+     "💼",
+     4.9,
+     1.3
+    ],
+    [
+     "Fiscal Claro",
+     "📊",
+     4.8,
+     2.2
+    ],
+    [
+     "Asesoría Prisma",
+     "⚖️",
+     4.7,
+     3.0
+    ]
+   ],
+   "mio": "Despacho Olmos",
+   "servicio": "Asesoría fiscal",
+   "cliente": "Arturo Ponce",
+   "emoji": "💼",
+   "traje": "consultor"
+  },
+  "gancho": "Mientras tú esperas clientes, alguien está buscando un contador cerca de su casa.",
+  "texto": "Mientras tú esperas clientes, alguien está buscando un contador cerca de su casa. 💼\nCon Confirmapp registras tu despacho y activas tu perfil público: la gente que busca un contador cerca te encuentra, ve tu calificación y tus horarios, y agenda sola 24/7.\nPotencializa tu negocio 🚀\n💬 Comenta PRUEBA y te mando el link por mensaje 📩\nIngresa tu negocio 👉 confirmapp.com.mx · 7 días gratis\n\n#emprenderenmexico #contador #abogados #mexico #confirmapp",
+  "frases": [
+   [
+    "Mientras tú esperas clientes, alguien está buscando un contador cerca de su casa.",
+    0,
+    ""
+   ],
+   [
+    "Lo busca en internet… y le aparece Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí ve los contadores y abogados cerca, con su calificación…",
+    2,
+    ""
+   ],
+   [
+    "elige el que le queda más cerca…",
+    3,
+    ""
+   ],
+   [
+    "revisa sus servicios y horarios…",
+    4,
+    ""
+   ],
+   [
+    "y agenda en un minuto.",
+    5,
+    ""
+   ],
+   [
+    "Y al negocio le llega su nueva cita, con recordatorio automático.",
+    6,
+    ""
+   ],
+   [
+    "¿Quieres que te encuentren a ti? Ingresa tu despacho en confirm ap punto com punto eme equis.",
+    7,
+    ""
+   ]
+  ]
+ }
+]

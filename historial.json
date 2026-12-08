@@ -678,5 +678,133 @@
   "gancho": "Tu veterinaria ya cerró. Los dueños quieren agendar la vacuna.",
   "formato": "anuncio",
   "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-08-dir-barberia",
+  "fecha": "2026-12-08",
+  "giro": "barberia",
+  "gancho": "Mientras tú esperas clientes, alguien busca una barbería cerca de su casa.",
+  "formato": "directorio",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-08-dir-canina",
+  "fecha": "2026-12-08",
+  "giro": "canina",
+  "gancho": "Mientras tú esperas clientes, alguien está buscando una estética canina cerca de su casa.",
+  "formato": "directorio",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-08-dir-consultor",
+  "fecha": "2026-12-08",
+  "giro": "consultor",
+  "gancho": "Mientras tú esperas clientes, alguien está buscando un contador cerca de su casa.",
+  "formato": "directorio",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-08-dir-dental",
+  "fecha": "2026-12-08",
+  "giro": "dental",
+  "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+  "formato": "directorio",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-08-dir-entrenador",
+  "fecha": "2026-12-08",
+  "giro": "entrenador",
+  "gancho": "¿Has notado que este mes tienes pocos clientes?",
+  "formato": "directorio",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-08-dir-especialista-dental",
+  "fecha": "2026-12-08",
+  "giro": "especialista_dental",
+  "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+  "formato": "directorio",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-08-dir-medico",
+  "fecha": "2026-12-08",
+  "giro": "medico",
+  "gancho": "Mientras tú esperas pacientes, alguien está buscando un médico cerca de su casa.",
+  "formato": "directorio",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-08-dir-nutricion",
+  "fecha": "2026-12-08",
+  "giro": "nutricion",
+  "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+  "formato": "directorio",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-08-dir-otro",
+  "fecha": "2026-12-08",
+  "giro": "otro",
+  "gancho": "Mientras tú esperas clientes, alguien está buscando un lugar para su cita cerca de su casa.",
+  "formato": "directorio",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-08-dir-psicologia",
+  "fecha": "2026-12-08",
+  "giro": "psicologia",
+  "gancho": "Mientras tú esperas pacientes, alguien está buscando un psicólogo cerca de su casa.",
+  "formato": "directorio",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-08-dir-salon",
+  "fecha": "2026-12-08",
+  "giro": "salon",
+  "gancho": "Mientras tú esperas clientas, alguien está buscando un salón cerca de su casa.",
+  "formato": "directorio",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-08-dir-spa",
+  "fecha": "2026-12-08",
+  "giro": "spa",
+  "gancho": "Mientras tú esperas clientas, alguien está buscando un spa cerca de su casa.",
+  "formato": "directorio",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-08-dir-tatuaje",
+  "fecha": "2026-12-08",
+  "giro": "tatuaje",
+  "gancho": "¿Has notado que este mes tienes pocos clientes?",
+  "formato": "directorio",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-08-dir-tutor",
+  "fecha": "2026-12-08",
+  "giro": "tutor",
+  "gancho": "Mientras tú esperas alumnos, alguien está buscando un maestro cerca de su casa.",
+  "formato": "directorio",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-08-dir-unas",
+  "fecha": "2026-12-08",
+  "giro": "unas",
+  "gancho": "¿Has notado que este mes tienes pocos clientas?",
+  "formato": "directorio",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-08-dir-veterinaria",
+  "fecha": "2026-12-08",
+  "giro": "veterinaria",
+  "gancho": "¿Has notado que este mes tienes pocos clientes?",
+  "formato": "directorio",
+  "voz": "santa_calido"
  }
 ]
