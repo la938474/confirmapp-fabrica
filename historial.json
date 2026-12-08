@@ -542,5 +542,141 @@
   "gancho": "¿Sabías que tu veterinaria puede agendar vacunas aunque ya hayas cerrado?",
   "formato": "sabias",
   "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-07-anuncio-barberia",
+  "fecha": "2026-12-07",
+  "giro": "barberia",
+  "gancho": "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar.",
+  "formato": "anuncio",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-07-anuncio-bodas",
+  "fecha": "2026-12-07",
+  "giro": "bodas",
+  "gancho": "Tu boda es en un mes. Y muchos invitados no han contestado.",
+  "formato": "anuncio",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-07-anuncio-canina",
+  "fecha": "2026-12-07",
+  "giro": "canina",
+  "gancho": "Estás bañando a un perrito. Los dueños siguen escribiendo para agendar.",
+  "formato": "anuncio",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-07-anuncio-consultor",
+  "fecha": "2026-12-07",
+  "giro": "consultor",
+  "gancho": "Estás en junta. Tus clientes quieren agendar una asesoría.",
+  "formato": "anuncio",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-07-anuncio-dental",
+  "fecha": "2026-12-07",
+  "giro": "dental",
+  "gancho": "Tu consultorio cierra a las 7. Tus pacientes siguen escribiendo a las 11.",
+  "formato": "anuncio",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-07-anuncio-entrenador",
+  "fecha": "2026-12-07",
+  "giro": "entrenador",
+  "gancho": "Estás entrenando a alguien. Tus clientes quieren apartar su sesión.",
+  "formato": "anuncio",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-07-anuncio-especialista-dental",
+  "fecha": "2026-12-07",
+  "giro": "especialista_dental",
+  "gancho": "Terminas tu último ajuste. Tus pacientes siguen pidiendo cita en la noche.",
+  "formato": "anuncio",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-07-anuncio-medico",
+  "fecha": "2026-12-07",
+  "giro": "medico",
+  "gancho": "Tu consultorio cierra a las 8. Tus pacientes siguen escribiendo a las 11.",
+  "formato": "anuncio",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-07-anuncio-nutricion",
+  "fecha": "2026-12-07",
+  "giro": "nutricion",
+  "gancho": "Cierras tu consultorio. Tus pacientes quieren agendar su seguimiento.",
+  "formato": "anuncio",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-07-anuncio-otro",
+  "fecha": "2026-12-07",
+  "giro": "otro",
+  "gancho": "Cierras a las 7. Tus clientes siguen escribiendo a las 11.",
+  "formato": "anuncio",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-07-anuncio-psicologia",
+  "fecha": "2026-12-07",
+  "giro": "psicologia",
+  "gancho": "Estás en sesión. Tus pacientes te escriben para agendar.",
+  "formato": "anuncio",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-07-anuncio-salon",
+  "fecha": "2026-12-07",
+  "giro": "salon",
+  "gancho": "Estás con las manos en un tinte. Tus clientas siguen escribiendo para agendar.",
+  "formato": "anuncio",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-07-anuncio-spa",
+  "fecha": "2026-12-07",
+  "giro": "spa",
+  "gancho": "Estás dando un masaje. Tu WhatsApp no deja de sonar.",
+  "formato": "anuncio",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-07-anuncio-tatuaje",
+  "fecha": "2026-12-07",
+  "giro": "tatuaje",
+  "gancho": "Estás tatuando. Tus clientes quieren apartar sesión.",
+  "formato": "anuncio",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-07-anuncio-tutor",
+  "fecha": "2026-12-07",
+  "giro": "tutor",
+  "gancho": "Estás dando clase. Tus alumnos quieren apartar la siguiente.",
+  "formato": "anuncio",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-07-anuncio-unas",
+  "fecha": "2026-12-07",
+  "giro": "unas",
+  "gancho": "Tienes las manos ocupadas. Tus clientas quieren su cita ya.",
+  "formato": "anuncio",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-07-anuncio-veterinaria",
+  "fecha": "2026-12-07",
+  "giro": "veterinaria",
+  "gancho": "Tu veterinaria ya cerró. Los dueños quieren agendar la vacuna.",
+  "formato": "anuncio",
+  "voz": "dora_brillante"
  }
 ]

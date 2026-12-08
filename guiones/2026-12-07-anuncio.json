@@ -1,0 +1,1057 @@
+[
+ {
+  "id": "anuncio-otro",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "otro",
+  "voz": "dora_suave",
+  "quien": "cliente",
+  "lugar": "el negocio",
+  "negocio": "Tu negocio",
+  "traje": "",
+  "ac": "#0b5a43",
+  "hi": "#3ee6b0",
+  "hook": [
+   "Cierras a las 7.",
+   "Tus clientes siguen",
+   "escribiendo a las 11."
+  ],
+  "hookHi": 2,
+  "gancho": "Cierras a las 7. Tus clientes siguen escribiendo a las 11.",
+  "texto": "Cierras a las 7. Tus clientes siguen escribiendo a las 11. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para cualquier negocio con citas.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#emprendedores #pymesmexico #agendadigital #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Cierras a las siete. Tus clientes siguen escribiendo a las once.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el negocio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu cliente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-medico",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "medico",
+  "voz": "santa_calido",
+  "quien": "paciente",
+  "lugar": "el consultorio",
+  "ac": "#1864ab",
+  "hi": "#74c0fc",
+  "hook": [
+   "Tu consultorio cierra a las 8.",
+   "Tus pacientes siguen",
+   "escribiendo a las 11."
+  ],
+  "hookHi": 2,
+  "gancho": "Tu consultorio cierra a las 8. Tus pacientes siguen escribiendo a las 11.",
+  "texto": "Tu consultorio cierra a las 8. Tus pacientes siguen escribiendo a las 11. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para consultorios médicos.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#negociosmexico #medico #consultorio #cdmx #confirmapp",
+  "frases": [
+   [
+    "Tu consultorio cierra a las ocho. Tus pacientes siguen escribiendo a las once.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el consultorio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu paciente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-dental",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "dental",
+  "voz": "dora_clara",
+  "quien": "paciente",
+  "lugar": "el consultorio",
+  "negocio": "Clínica Dental Sonrisa",
+  "ac": "#0b7285",
+  "hi": "#66d9e8",
+  "hook": [
+   "Tu consultorio cierra a las 7.",
+   "Tus pacientes siguen",
+   "escribiendo a las 11."
+  ],
+  "hookHi": 2,
+  "gancho": "Tu consultorio cierra a las 7. Tus pacientes siguen escribiendo a las 11.",
+  "texto": "Tu consultorio cierra a las 7. Tus pacientes siguen escribiendo a las 11. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para dentistas.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#pymesmexico #dentista #odontologia #monterrey #confirmapp",
+  "frases": [
+   [
+    "Tu consultorio cierra a las siete. Tus pacientes siguen escribiendo a las once.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el consultorio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu paciente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-especialista-dental",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "especialista_dental",
+  "voz": "alex_grave",
+  "quien": "paciente",
+  "lugar": "la clínica",
+  "ac": "#364fc7",
+  "hi": "#91a7ff",
+  "hook": [
+   "Terminas tu último ajuste.",
+   "Tus pacientes siguen",
+   "pidiendo cita en la noche."
+  ],
+  "hookHi": 2,
+  "gancho": "Terminas tu último ajuste. Tus pacientes siguen pidiendo cita en la noche.",
+  "texto": "Terminas tu último ajuste. Tus pacientes siguen pidiendo cita en la noche. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para ortodoncistas y especialistas dentales.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#emprenderenmexico #ortodoncia #odontologia #guadalajara #confirmapp",
+  "frases": [
+   [
+    "Terminas tu último ajuste. Tus pacientes siguen pidiendo cita en la noche.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en la clínica.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu paciente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-psicologia",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "psicologia",
+  "voz": "santa_firme",
+  "quien": "paciente",
+  "lugar": "el consultorio",
+  "ac": "#6741d9",
+  "hi": "#b197fc",
+  "hook": [
+   "Estás en sesión.",
+   "Tus pacientes",
+   "te escriben para agendar."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás en sesión. Tus pacientes te escriben para agendar.",
+  "texto": "Estás en sesión. Tus pacientes te escriben para agendar. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para psicólogos.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#tipsdenegocio #psicologia #terapia #mexico #confirmapp",
+  "frases": [
+   [
+    "Estás en sesión. Tus pacientes te escriben para agendar.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el consultorio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu paciente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-nutricion",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "nutricion",
+  "voz": "dora_brillante",
+  "quien": "paciente",
+  "lugar": "el consultorio",
+  "ac": "#5c940d",
+  "hi": "#c0eb75",
+  "hook": [
+   "Cierras tu consultorio.",
+   "Tus pacientes quieren",
+   "agendar su seguimiento."
+  ],
+  "hookHi": 2,
+  "gancho": "Cierras tu consultorio. Tus pacientes quieren agendar su seguimiento.",
+  "texto": "Cierras tu consultorio. Tus pacientes quieren agendar su seguimiento. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para nutriólogos.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#emprendedores #nutricion #nutriologo #monterrey #confirmapp",
+  "frases": [
+   [
+    "Cierras tu consultorio. Tus pacientes quieren agendar su seguimiento.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el consultorio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu paciente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-salon",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "salon",
+  "voz": "alex_joven",
+  "quien": "clienta",
+  "lugar": "el salón",
+  "ac": "#c2255c",
+  "hi": "#faa2c1",
+  "hook": [
+   "Estás con las manos en un tinte.",
+   "Tus clientas siguen",
+   "escribiendo para agendar."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás con las manos en un tinte. Tus clientas siguen escribiendo para agendar.",
+  "texto": "Estás con las manos en un tinte. Tus clientas siguen escribiendo para agendar. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para salones de belleza.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#negociosmexico #salondebelleza #estilista #guadalajara #confirmapp",
+  "frases": [
+   [
+    "Estás con las manos en un tinte. Tus clientas siguen escribiendo para agendar.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el salón.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu clienta confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-unas",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "unas",
+  "voz": "dora_suave",
+  "quien": "clienta",
+  "lugar": "el estudio",
+  "ac": "#9c36b5",
+  "hi": "#e599f7",
+  "hook": [
+   "Tienes las manos ocupadas.",
+   "Tus clientas",
+   "quieren su cita ya."
+  ],
+  "hookHi": 2,
+  "gancho": "Tienes las manos ocupadas. Tus clientas quieren su cita ya.",
+  "texto": "Tienes las manos ocupadas. Tus clientas quieren su cita ya. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para estudios de uñas.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#pymesmexico #unas #nailart #cdmx #confirmapp",
+  "frases": [
+   [
+    "Tienes las manos ocupadas. Tus clientas quieren su cita ya.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el estudio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu clienta confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-spa",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "spa",
+  "voz": "santa_calido",
+  "quien": "clienta",
+  "lugar": "el spa",
+  "ac": "#8a5a2b",
+  "hi": "#f0c08a",
+  "hook": [
+   "Estás dando un masaje.",
+   "Tu WhatsApp",
+   "no deja de sonar."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás dando un masaje. Tu WhatsApp no deja de sonar.",
+  "texto": "Estás dando un masaje. Tu WhatsApp no deja de sonar. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para spas.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#emprenderenmexico #spa #masajes #mexico #confirmapp",
+  "frases": [
+   [
+    "Estás dando un masaje. Tu WhatsApp no deja de sonar.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el spa.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu clienta confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-barberia",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "barberia",
+  "voz": "dora_clara",
+  "quien": "cliente",
+  "lugar": "la barbería",
+  "ac": "#1b1b1e",
+  "hi": "#fde047",
+  "hook": [
+   "Estás haciendo un fade.",
+   "Tus clientes siguen",
+   "escribiendo para agendar."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar.",
+  "texto": "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para barberías.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#tipsdenegocio #barberia #barbershop #monterrey #confirmapp",
+  "frases": [
+   [
+    "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en la barbería.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu cliente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-tatuaje",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "tatuaje",
+  "voz": "alex_grave",
+  "quien": "cliente",
+  "lugar": "el estudio",
+  "ac": "#c92a2a",
+  "hi": "#ffa8a8",
+  "hook": [
+   "Estás tatuando.",
+   "Tus clientes",
+   "quieren apartar sesión."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás tatuando. Tus clientes quieren apartar sesión.",
+  "texto": "Estás tatuando. Tus clientes quieren apartar sesión. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para estudios de tatuaje.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#emprendedores #tatuajes #tattoo #cdmx #confirmapp",
+  "frases": [
+   [
+    "Estás tatuando. Tus clientes quieren apartar sesión.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el estudio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu cliente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-canina",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "canina",
+  "voz": "santa_firme",
+  "quien": "clienta",
+  "lugar": "la estética",
+  "ac": "#d9480f",
+  "hi": "#ffd43b",
+  "hook": [
+   "Estás bañando a un perrito.",
+   "Los dueños siguen",
+   "escribiendo para agendar."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás bañando a un perrito. Los dueños siguen escribiendo para agendar.",
+  "texto": "Estás bañando a un perrito. Los dueños siguen escribiendo para agendar. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para estéticas caninas.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#negociosmexico #esteticacanina #grooming #guadalajara #confirmapp",
+  "frases": [
+   [
+    "Estás bañando a un perrito. Los dueños siguen escribiendo para agendar.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en la estética.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu clienta confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-veterinaria",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "veterinaria",
+  "voz": "dora_brillante",
+  "quien": "clienta",
+  "lugar": "la veterinaria",
+  "ac": "#e8590c",
+  "hi": "#ffc078",
+  "hook": [
+   "Tu veterinaria ya cerró.",
+   "Los dueños quieren",
+   "agendar la vacuna."
+  ],
+  "hookHi": 2,
+  "gancho": "Tu veterinaria ya cerró. Los dueños quieren agendar la vacuna.",
+  "texto": "Tu veterinaria ya cerró. Los dueños quieren agendar la vacuna. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para veterinarias.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#pymesmexico #veterinaria #mascotas #mexico #confirmapp",
+  "frases": [
+   [
+    "Tu veterinaria ya cerró. Los dueños quieren agendar la vacuna.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en la veterinaria.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu clienta confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-tutor",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "tutor",
+  "voz": "alex_joven",
+  "quien": "alumno",
+  "lugar": "la escuela",
+  "ac": "#2b3a9e",
+  "hi": "#ffd43b",
+  "hook": [
+   "Estás dando clase.",
+   "Tus alumnos quieren",
+   "apartar la siguiente."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás dando clase. Tus alumnos quieren apartar la siguiente.",
+  "texto": "Estás dando clase. Tus alumnos quieren apartar la siguiente. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para maestros y tutores.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#emprenderenmexico #clasesparticulares #tutorias #monterrey #confirmapp",
+  "frases": [
+   [
+    "Estás dando clase. Tus alumnos quieren apartar la siguiente.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en la escuela.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu alumno confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-entrenador",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "entrenador",
+  "voz": "dora_suave",
+  "quien": "cliente",
+  "lugar": "el gimnasio",
+  "ac": "#2b8a3e",
+  "hi": "#a9e34b",
+  "hook": [
+   "Estás entrenando a alguien.",
+   "Tus clientes quieren",
+   "apartar su sesión."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás entrenando a alguien. Tus clientes quieren apartar su sesión.",
+  "texto": "Estás entrenando a alguien. Tus clientes quieren apartar su sesión. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para entrenadores.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#tipsdenegocio #entrenadorpersonal #fitness #cdmx #confirmapp",
+  "frases": [
+   [
+    "Estás entrenando a alguien. Tus clientes quieren apartar su sesión.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el gimnasio.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu cliente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-consultor",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "consultor",
+  "voz": "santa_calido",
+  "quien": "cliente",
+  "lugar": "el despacho",
+  "ac": "#0b3d91",
+  "hi": "#74c0fc",
+  "hook": [
+   "Estás en junta.",
+   "Tus clientes quieren",
+   "agendar una asesoría."
+  ],
+  "hookHi": 2,
+  "gancho": "Estás en junta. Tus clientes quieren agendar una asesoría.",
+  "texto": "Estás en junta. Tus clientes quieren agendar una asesoría. 📲\nConfi, el asistente con IA de Confirmapp, les contesta por WhatsApp, les agenda en tu Google Calendar u Outlook y un día antes les recuerda para que confirmen con un toque. Para consultores, abogados y contadores.\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx · desde $149 al mes\n\n#emprendedores #contador #abogados #mexico #confirmapp",
+  "frases": [
+   [
+    "Estás en junta. Tus clientes quieren agendar una asesoría.",
+    0,
+    ""
+   ],
+   [
+    "Confi les contesta por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "les da tus horarios libres, y les agenda la cita…",
+    1,
+    ""
+   ],
+   [
+    "aunque ya no haya nadie en el despacho.",
+    1,
+    ""
+   ],
+   [
+    "La cita aparece en tu calendario de Gúgol o Áutluk…",
+    2,
+    ""
+   ],
+   [
+    "y Confi respeta lo que tú ya agendaste.",
+    2,
+    ""
+   ],
+   [
+    "Un día antes, le recuerda por guatsap, y tu cliente confirma con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, desde ciento cuarenta y nueve pesos al mes.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "anuncio-bodas",
+  "pagina": "anuncio.html",
+  "formato": "anuncio",
+  "giro": "bodas",
+  "voz": "dora_suave",
+  "quien": "invitado",
+  "lugar": "la boda",
+  "negocio": "Boda de Natalia y Luis",
+  "traje": "",
+  "ac": "#9c6b1c",
+  "hi": "#fde047",
+  "hook": [
+   "Tu boda es en un mes.",
+   "Y muchos invitados",
+   "no han contestado."
+  ],
+  "hookHi": 2,
+  "html": {
+   "p1": "💍 Boda de Natalia y Luis",
+   "m1": "💍 Natalia y Luis te invitan a su boda. Sáb 14 · 6:00 p. m. ¿Nos acompañas?<small>10:00 a. m.</small>",
+   "m2": "¡Sí voy! 🎉 Somos 2<small>10:03 a. m.</small>",
+   "m3": "✅ ¡Gracias, Tía Lupe! Quedan confirmados 2 lugares.<small>10:03 a. m.</small>",
+   "m4": "Te recordamos 1 mes, 1 semana y 1 día antes 💍<small>10:03 a. m.</small>",
+   "ch": "Lista de invitados",
+   "ev1": "✅ Tía Lupe · van 2<small>Confirmó por WhatsApp</small>",
+   "ev2": "⏳ Primo Jorge<small>Sin respuesta · Confi le recuerda</small>",
+   "rt": "⏰ Falta 1 semana para la boda de Natalia y Luis 💍 ¿Sigues contando con nosotros?",
+   "bc": "✅ Sí, ahí estaré",
+   "ok": "✅ Va"
+  },
+  "gancho": "Tu boda es en un mes. Y muchos invitados no han contestado.",
+  "texto": "Tu boda es en un mes. Y muchos invitados no han contestado 💍\nCon Confirmapp, Confi manda la invitación por WhatsApp, cada invitado confirma con un toque y les recuerda solo: 1 mes, 1 semana y 1 día antes. Tú ves quién va y quién no en un solo lugar.\nMándaselo a los que se casan pronto 👰🤵\n💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩\nPruébalo 7 días gratis 👉 confirmapp.com.mx\n\n#emprendedores #bodas #novias2027 #bodasmexico #confirmapp",
+  "frases": [
+   [
+    "Tu boda es en un mes. Y muchos invitados no han contestado.",
+    0,
+    ""
+   ],
+   [
+    "Confi les manda la invitación por guatsap…",
+    1,
+    ""
+   ],
+   [
+    "y cada quien confirma si va, con un toque…",
+    1,
+    ""
+   ],
+   [
+    "sin que tú persigas a nadie.",
+    1,
+    ""
+   ],
+   [
+    "Tú ves quién va y quién no, en una sola lista…",
+    2,
+    ""
+   ],
+   [
+    "y Confi les recuerda a los que no han contestado.",
+    2,
+    ""
+   ],
+   [
+    "Una semana antes, otro recordatorio, y confirman con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis, en confirm ap punto com punto eme equis.",
+    4,
+    ""
+   ]
+  ]
+ }
+]
