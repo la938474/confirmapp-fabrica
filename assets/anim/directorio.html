@@ -1,0 +1,211 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Perfil público / directorio de Confirmapp. Dos guiones:
+   A (dueño): mes vacío → gente cerca → activa su perfil público → lo buscan → ven calificación y distancia → agendan → Confirmapp se anuncia → cierre
+   B (cliente): esperas clientes / alguien busca → buscador → lista de perfiles → mapa → perfil → agenda → le llega al negocio → cierre
+   q: d = JSON {var:'A'|'B', beats:[{t0,t1,esc,ws}], ac, hi, emoji, giro, busqueda, perfiles:[[nombre,emoji,cal,km]…], mio, servicio, cliente, traje} */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#0f172a}
+#bg{position:absolute;inset:0}
+.burb{position:absolute;border-radius:50%;background:#ffffff14}
+.esc{position:absolute;left:0;top:0;width:1080px;height:1480px;opacity:0}
+.tag{position:absolute;left:50%;top:230px;transform:translateX(-50%);background:#ffffff26;border:3px solid #ffffff66;color:#fff;border-radius:999px;padding:16px 36px;font-size:40px;font-weight:800;white-space:nowrap}
+.card{position:absolute;left:110px;right:110px;background:#fff;border-radius:44px;box-shadow:0 40px 90px #0006;overflow:hidden}
+.big{font-size:120px;line-height:1}
+/* mes */
+.mes{top:360px;padding:40px}
+.mes h3{font-size:50px}.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:26px}
+.dias div{aspect-ratio:1;border-radius:16px;background:#f1f5f9;display:flex;align-items:flex-end;justify-content:center;padding-bottom:8px;font-size:22px;color:#94a3b8}
+.dias div.c{background:color-mix(in srgb,var(--ac) 22%,#fff)}
+.alerta{position:absolute;left:50%;top:1140px;transform:translateX(-50%);background:#e03131;color:#fff;font-size:56px;font-weight:900;border-radius:28px;padding:22px 44px;white-space:nowrap;box-shadow:0 20px 40px #0005}
+/* mapa */
+.mapa{top:340px;height:1000px;background:#e9f5ec}
+.calle{position:absolute;background:#fff}
+.pin{position:absolute;width:110px;height:110px;margin:-110px 0 0 -55px;border-radius:50% 50% 50% 0;transform-origin:55px 110px;display:grid;place-items:center;font-size:54px;box-shadow:0 10px 20px #0003}
+.pin span{transform:rotate(45deg)}
+.yo{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#1d4ed8;border:8px solid #fff;box-shadow:0 0 0 14px #1d4ed844}
+.onda{position:absolute;border-radius:50%;border:5px solid var(--ac);opacity:.6}
+.persona{position:absolute;font-size:56px}
+.mini{position:absolute;background:#fff;border-radius:20px;padding:10px 18px;font-size:26px;font-weight:800;box-shadow:0 8px 20px #0003;white-space:nowrap}
+/* teléfono */
+.tel{position:absolute;left:220px;top:330px;width:640px;height:1110px;border-radius:70px;background:#111;padding:18px;box-shadow:0 40px 90px #0007}
+.tel .p{width:100%;height:100%;border-radius:54px;background:#f8fafc;overflow:hidden;position:relative}
+.portada{height:230px;display:grid;place-items:center;font-size:120px}
+.nom{padding:22px 30px 0;font-size:40px;font-weight:900}.sub{padding:6px 30px 0;font-size:28px;color:#64748b}
+.fila{margin:22px 26px 0;background:#fff;border-radius:22px;padding:20px 24px;font-size:30px;font-weight:700;display:flex;align-items:center;gap:16px;box-shadow:0 4px 12px #0001}
+.sw{margin-left:auto;width:110px;height:60px;border-radius:30px;background:#cbd5e1;position:relative}.sw i{position:absolute;top:6px;left:6px;width:48px;height:48px;border-radius:50%;background:#fff;box-shadow:0 2px 6px #0003}
+.chips{display:flex;gap:12px;flex-wrap:wrap;padding:18px 26px 0}.chips span{border:3px solid #cbd5e1;border-radius:16px;padding:10px 18px;font-size:28px;font-weight:800;background:#fff}
+.chips span.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.estrellas{color:#f59f00}
+.okb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#2f9e44;color:#fff;font-size:54px;font-weight:900;border-radius:28px;padding:22px 40px;white-space:nowrap;box-shadow:0 20px 40px #0005;opacity:0;z-index:3}
+.toast{position:absolute;left:150px;right:150px;top:250px;background:#0f172a;color:#fff;border-radius:30px;padding:24px 30px;display:flex;gap:20px;align-items:center;box-shadow:0 20px 40px #0006;opacity:0;z-index:4}
+.toast i{width:76px;height:76px;border-radius:20px;background:var(--ac);display:grid;place-items:center;font-style:normal;font-size:40px}.toast b{font-size:32px;display:block}.toast small{font-size:26px;color:#cbd5e1}
+/* buscador */
+.busca{position:absolute;left:90px;right:90px;top:420px}
+.barra{background:#fff;border-radius:999px;padding:30px 40px;font-size:42px;font-weight:600;display:flex;gap:20px;align-items:center;box-shadow:0 20px 50px #0005}
+.cursor{display:inline-block;width:4px;height:46px;background:#0f172a;vertical-align:middle}
+.res{background:#fff;border-radius:30px;margin-top:26px;padding:28px 34px;box-shadow:0 14px 30px #0003;opacity:0}
+.res .u{font-size:25px;color:#15803d}.res .t{font-size:38px;font-weight:800;color:#1d4ed8;margin-top:4px}.res .d{font-size:27px;color:#475569;margin-top:6px}
+.gris{height:22px;border-radius:11px;background:#e2e8f0;margin-top:14px}
+/* lista */
+.perf{margin:20px 22px 0;background:#fff;border-radius:26px;padding:20px;display:flex;gap:20px;align-items:center;box-shadow:0 6px 16px #0002;opacity:0}
+.perf .av{width:110px;height:110px;border-radius:24px;display:grid;place-items:center;font-size:60px;flex:none}
+.perf b{font-size:32px;display:block}.perf small{font-size:26px;color:#64748b}
+/* anuncios */
+.feed{position:absolute;left:110px;right:110px;top:360px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.feed div{aspect-ratio:9/16;border-radius:22px;background:#ffffff22;display:grid;place-items:center;font-size:70px;color:#fff;font-weight:900;position:relative;overflow:hidden}
+.feed div.on{background:#fff}.feed div small{position:absolute;left:8px;right:8px;bottom:10px;font-size:20px;color:#0f172a;text-align:center}
+.semana{position:absolute;left:110px;right:110px;top:1260px;display:flex;gap:10px}.semana span{flex:1;text-align:center;border-radius:16px;background:#ffffff22;color:#fff;font-size:28px;font-weight:800;padding:14px 0}
+.semana span.on{background:#fff;color:var(--ac)}
+/* espera */
+.split{position:absolute;left:110px;right:110px;height:500px;border-radius:44px;display:grid;place-items:center;text-align:center;color:#fff;font-size:44px;font-weight:800}
+/* cierre */
+.logo{position:absolute;left:50%;top:380px;transform:translateX(-50%);display:flex;align-items:center;gap:26px;color:#fff;font-size:96px;font-weight:900}
+.logo i{width:150px;height:150px;border-radius:40px;background:#fff;display:grid;place-items:center}
+.lema{position:absolute;left:60px;right:60px;top:620px;text-align:center;color:#fff;font-size:78px;font-weight:900;line-height:1.08}
+.lema span{color:var(--hi)}
+.pill{position:absolute;left:50%;top:900px;transform:translateX(-50%);background:#fff;color:var(--ac);border-radius:999px;padding:28px 56px;font-size:52px;font-weight:900;white-space:nowrap;box-shadow:0 0 0 12px #ffffff33}
+.fin{position:absolute;left:60px;right:60px;top:1070px;text-align:center;color:#ffffffe0;font-size:42px;font-weight:700}
+#cap{position:absolute;left:60px;right:60px;top:1500px;text-align:center;z-index:9}
+#cap span{display:inline-block;background:#0f172a;color:#fff;font-size:50px;font-weight:900;line-height:1.2;padding:14px 26px;border-radius:18px;box-shadow:0 10px 30px #0004}
+#cap b{color:var(--hi)}
+#ej{position:absolute;right:24px;top:24px;font-size:22px;color:#ffffffaa;z-index:9}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:8}
+#perro{z-index:7}
+</style></head><body><div id="bg"></div>
+<div id="ej">Perfiles de ejemplo</div>
+
+<!-- A: mes vacío -->
+<div class="esc" id="mes"><div class="tag">📅 Tu agenda este mes</div>
+ <div class="card mes"><h3>Diciembre</h3><div class="dias" id="dias"></div></div><div class="alerta" id="alerta">Pocas citas 😟</div></div>
+<!-- mapa -->
+<div class="esc" id="mapa"><div class="tag" id="mapatag">📍 Gente buscando cerca de ti</div>
+ <div class="card mapa" id="mapac"></div></div>
+<!-- A: editor de perfil -->
+<div class="esc" id="editor"><div class="tel"><div class="p"><div class="portada acbg">EMOJI</div><div class="nom">MIO</div><div class="sub">GIROMAY · Perfil en Confirmapp</div>
+ <div class="fila">📸 Fotos y servicios ✓</div><div class="fila">🕘 Horarios ✓</div><div class="fila">📍 Ubicación ✓</div>
+ <div class="fila" id="fpub">🌎 Perfil público<div class="sw" id="sw"><i id="swi"></i></div></div>
+ <div class="okb" id="pubok">✅ ¡Ya estás publicado!</div></div></div></div>
+<!-- A: te buscan -->
+<div class="esc" id="busqueda"><div class="tag">🔎 Te buscan en internet</div><div id="nubes"></div>
+ <div class="card" style="top:620px;left:250px;right:250px;padding:30px;text-align:center" id="micard"><div style="font-size:110px">EMOJI</div><div style="font-size:38px;font-weight:900;margin-top:10px">MIO</div><div class="estrellas" style="font-size:32px;margin-top:6px">★★★★★</div></div></div>
+<!-- perfil público -->
+<div class="esc" id="perfil"><div class="tel"><div class="p"><div class="portada acbg">EMOJI</div><div class="nom" id="pnom">MIO</div>
+ <div class="sub"><span class="estrellas">★ <span id="pcal">4.9</span></span> · a <span id="pkm">1.2</span> km · GIROMAY</div>
+ <div class="fila" style="font-size:28px">💬 Agenda en línea · confirma por WhatsApp</div>
+ <div style="padding:26px 30px 0;font-size:30px;font-weight:900">SERVICIO · horarios de mañana</div>
+ <div class="chips"><span>10:00</span><span>12:30</span><span id="slot">5:00 p. m.</span><span>6:30</span></div></div></div></div>
+<!-- agenda -->
+<div class="esc" id="agenda"><div class="tel"><div class="p"><div class="portada acbg">EMOJI</div><div class="nom" id="anom">MIO</div>
+ <div style="padding:26px 30px 0;font-size:30px;font-weight:900">SERVICIO · mañana</div><div class="chips"><span>10:00</span><span>12:30</span><span class="on">5:00 p. m.</span><span>6:30</span></div>
+ <div class="fila" style="margin-top:40px;justify-content:center;background:var(--ac);color:#fff;font-size:36px" id="bagendar">Agendar</div>
+ <div class="okb" id="agok">✅ Cita agendada</div></div></div>
+ <div class="toast" id="toast1"><i>📲</i><div><b id="t1b">Nueva cita · CLIENTE</b><small>Mañana 5:00 p. m. · desde tu perfil público</small></div></div></div>
+<!-- A: Confirmapp se anuncia -->
+<div class="esc" id="anuncios"><div class="tag">📣 Confirmapp se anuncia todos los días</div><div class="feed" id="feed"></div>
+ <div class="semana" id="semana"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div></div>
+<!-- B: esperas / alguien busca -->
+<div class="esc" id="espera"><div class="split" style="top:250px;background:#0f172a99"><div><div class="big">EMOJI</div>Tú: esperando clientes… 😴</div></div>
+ <div class="split" style="top:800px;background:#ffffff26" id="sp2"><div><div class="big">🏠📱</div>Alguien: “BUSQUEDA cerca de mí”</div></div></div>
+<!-- B: buscador -->
+<div class="esc" id="buscador"><div class="busca"><div class="barra">🔎 <span id="txt"></span><span class="cursor" id="cur"></span></div>
+ <div class="res" id="r1"><div class="u">confirmapp.com.mx › GIROURL</div><div class="t">GIROMAYPL cerca de ti · Agenda en línea</div><div class="d">Compara perfiles, calificaciones y horarios. Agenda en un minuto.</div></div>
+ <div class="res" id="r2"><div class="gris" style="width:60%"></div><div class="gris"></div><div class="gris" style="width:80%"></div></div>
+ <div class="res" id="r3"><div class="gris" style="width:50%"></div><div class="gris"></div></div></div></div>
+<!-- B: lista -->
+<div class="esc" id="lista"><div class="tel"><div class="p"><div style="padding:60px 26px 0;font-size:40px;font-weight:900">GIROMAYPL cerca de ti</div>
+ <div class="chips"><span class="on" id="ch1">📍 Más cerca</span><span id="ch2">★ Mejor calificados</span></div><div id="perfs"></div></div></div></div>
+<!-- B: le llega al negocio -->
+<div class="esc" id="dueno"><div class="tag">📲 Y al negocio le llega su cita</div>
+ <div class="card" style="top:360px;padding:40px"><div style="font-size:44px;font-weight:900">Mañana · MIO</div>
+  <div class="fila" style="margin:26px 0 0;background:#f1f5f9">10:00 · Mariela Soto</div><div class="fila" style="margin:18px 0 0;background:#f1f5f9">12:30 · Iván Rocha</div>
+  <div class="fila" id="nueva" style="margin:18px 0 0;background:var(--ac);color:#fff">5:00 p. m. · CLIENTE ✅<small style="margin-left:auto;font-size:24px;font-weight:600">desde tu perfil</small></div>
+  <div class="fila" style="margin:18px 0 0;background:#f1f5f9;color:#94a3b8">6:30 · libre</div></div>
+ <div class="toast" id="toast2" style="top:1080px"><i>⏰</i><div><b>Recordatorio automático</b><small>Un día antes confirma con un toque</small></div></div></div>
+<!-- cierre -->
+<div class="esc" id="cta"><div class="logo"><i><svg width="110" height="110" viewBox="0 0 100 100"><path d="M18 20h64a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12H40L22 90l4-14h-8A12 12 0 0 1 6 64V32a12 12 0 0 1 12-12z" fill="#12b886"/><path d="M30 48l12 12 26-26" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Confirmapp</div>
+ <div class="lema" id="lema">Potencializa tu negocio.<br><span>Que te encuentren 24/7.</span></div>
+ <div class="pill">Ingresa tu negocio</div><div class="fin">confirmapp.com.mx · 7 días gratis</div></div>
+
+<div id="cap"></div>
+<script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}');
+const AC=d.ac||'#1d4ed8', HI=d.hi||'#fde047', P=d.perfiles||[['Estudio Aurora','✨',4.9,1.2],['Casa Nube','🌿',4.7,2.4],['Punto Norte','⭐',4.8,3.1]];
+document.body.style.setProperty('--ac',AC);document.body.style.setProperty('--hi',HI);
+const cap1=s=>s.replace(/^./,c=>c.toUpperCase());
+const RR={GIROMAYPL:cap1(d.plural||'Negocios'),GIROMAY:cap1(d.giro||'Negocio'),GIROURL:(d.plural||'negocios').toLowerCase().normalize('NFD').replace(/[^a-z ]/g,'').trim().replace(/ +/g,'-'),
+ BUSQUEDA:d.busqueda||'cita',EMOJI:d.emoji||'📅',MIO:d.mio||P[0][0],SERVICIO:d.servicio||'Cita',CLIENTE:d.cliente||'Andrea Luna'};
+for(const k in RR) document.body.innerHTML=document.body.innerHTML.replaceAll(k,RR[k]);
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>1-Math.pow(1-x,3);
+$('bg').style.background=`linear-gradient(165deg,color-mix(in srgb,${AC} 75%,#fff),${AC} 45%,color-mix(in srgb,${AC} 65%,#000))`;
+document.querySelectorAll('.acbg').forEach(e=>e.style.background=`color-mix(in srgb,${AC} 25%,#fff)`);
+for(let i=0;i<6;i++){const b=document.createElement('div');b.className='burb';b.id='bu'+i;const s=180+i*70;b.style.width=b.style.height=s+'px';$('bg').appendChild(b);}
+// mes
+const llenos=[3,9,17,24];for(let i=1;i<=35;i++){const x=document.createElement('div');x.textContent=i<=31?i:'';if(llenos.includes(i))x.className='c';$('dias').appendChild(x);}
+// mapa
+const M=$('mapac');M.innerHTML='<div class="calle" style="left:0;right:0;top:300px;height:60px"></div><div class="calle" style="left:0;right:0;top:700px;height:50px"></div><div class="calle" style="top:0;bottom:0;left:260px;width:60px"></div><div class="calle" style="top:0;bottom:0;left:600px;width:50px"></div>'+
+ [0,1,2].map(i=>`<div class="onda" id="on${i}"></div>`).join('')+
+ P.map((p,i)=>`<div class="pin" id="pin${i}" style="left:${[430,200,690][i]}px;top:${[500,250,820][i]}px;background:${i==0?AC:'#fff'};transform:rotate(-45deg)"><span>${p[1]}</span></div><div class="mini" id="mini${i}" style="left:${[430,200,690][i]-60}px;top:${[520,270,840][i]}px">${i==0?'★ '+p[2]+' · '+p[3]+' km':p[3]+' km'}</div>`).join('')+
+ '<div class="yo" id="yo" style="left:500px;top:640px"></div>'+[0,1,2,3,4].map(i=>`<div class="persona" id="pe${i}" style="left:${[60,700,120,560,760][i]}px;top:${[80,120,820,900,420][i]}px">👤</div>`).join('');
+// lista
+$('perfs').innerHTML=P.map((p,i)=>`<div class="perf" id="pf${i}"><div class="av" style="background:${['#fde2e4','#e0f2fe','#ecfccb'][i]}">${p[1]}</div><div><b>${p[0]}</b><small><span class="estrellas">★ ${p[2]}</span> · a ${p[3]} km</small></div></div>`).join('');
+// nubes de búsqueda
+$('nubes').innerHTML=(d.busquedas||[d.busqueda||'cita cerca de mí']).map((b,i)=>`<div class="mini" id="nb${i}" style="left:${[90,560,140,600,330][i%5]}px;top:${[400,450,1200,1150,1320][i%5]}px;font-size:34px">🔎 ${b}</div>`).join('');
+// feed de anuncios
+$('feed').innerHTML=Array.from({length:6},(_,i)=>`<div id="fd${i}">${['📣',d.emoji||'📅','📲','⭐','📍','✅'][i]}<small>Anuncio · Confirmapp</small></div>`).join('');
+confiCrear(document.body,d.traje||'');
+const ORD=d.var=='B'?['espera','buscador','lista','mapa','perfil','agenda','dueno','cta']:['mes','mapa','editor','busqueda','perfil','agenda','anuncios','cta'];
+if(d.var=='B'){$('mapatag').textContent='📍 Elige el que te queda más cerca';$('lema').innerHTML='¿Quieres que te encuentren<br><span>a ti?</span>';}
+const TIPOS=['zoom','der','arriba','gira','izq','abajo','zoom','arriba'];
+const B=d.beats||[];
+function entra(id,p,tipo){const e=$(id),k=ease(p);e.style.opacity=Math.min(1,p*1.6);
+ e.style.transform=tipo=='zoom'?`scale(${.7+.3*k})`:tipo=='der'?`translateX(${(1-k)*700}px)`:tipo=='izq'?`translateX(${(k-1)*700}px)`:tipo=='arriba'?`translateY(${(1-k)*500}px)`:tipo=='abajo'?`translateY(${(k-1)*500}px)`:`rotate(${(1-k)*-12}deg) scale(${.8+.2*k})`;}
+window.pintar=function(t,D){
+  let k=0;B.forEach((b,i)=>{if(t>=b.t0)k=i;});const b=B[k]||{esc:0,t0:0,t1:D,ws:[]};
+  const ini=e=>{const x=B.find(y=>y.esc==e);return x?x.t0:99}, fin=e=>{const xs=B.filter(y=>y.esc==e);return xs.length?xs[xs.length-1].t1:99};
+  ORD.forEach((id,e)=>{const a=ini(e),z=fin(e); if(t<a-.05||t>z+.05){$(id).style.opacity=0;return;}
+    const p=e==0?1:cl(t,a,a+.45); entra(id,p,TIPOS[e]); if(t>z-.15) $(id).style.opacity=cl(z+.05-t,0,.2);});
+  for(let i=0;i<6;i++){const u=$('bu'+i);u.style.left=(100+i*160+60*Math.sin(t*.5+i))+'px';u.style.top=(200+i*270+80*Math.cos(t*.4+i*2))+'px';}
+  const L=e=>fin(e)-ini(e), u=e=>t-ini(e);
+  // mes vacío
+  document.querySelectorAll('#dias div').forEach((x,i)=>{x.style.opacity=.55+.45*Math.abs(Math.sin(t*1.5+i*.4));});
+  const al=cl(u(0),.6,1); $('alerta').style.transform=`translateX(-50%) scale(${.5+.5*ease(al)+.06*Math.sin(t*6)})`; $('alerta').style.opacity=al;
+  // mapa (índice según variante)
+  const em=ORD.indexOf('mapa'), um=u(em);
+  [0,1,2].forEach(i=>{const o=$('on'+i),r=((um*.9+i/3)%1);o.style.left=(500-r*420)+'px';o.style.top=(640-r*420)+'px';o.style.width=o.style.height=(r*840)+'px';o.style.opacity=.6*(1-r);});
+  P.forEach((p,i)=>{const s=cl(um,.2+i*.25,.5+i*.25), bo=i==0&&um>1.2?Math.abs(Math.sin(t*5))*20:0;$('pin'+i).style.transform=`translateY(${-bo}px) rotate(-45deg) scale(${ease(s)})`;$('mini'+i).style.opacity=cl(um,.6+i*.25,.9+i*.25);});
+  for(let i=0;i<5;i++){$('pe'+i).style.opacity=cl(um,.1+i*.15,.4+i*.15);$('pe'+i).style.transform=`translateY(${-10*Math.abs(Math.sin(t*4+i))}px)`;}
+  // editor: activa perfil público
+  const ue=u(2), te=L(2)*.45, on=ue>te; $('sw').style.background=on?'#2f9e44':'#cbd5e1'; $('swi').style.left=(on?56:6)+'px';
+  $('fpub').style.boxShadow=on?`0 0 0 6px ${HI}`:''; const po=cl(ue,te+.3,te+.6); $('pubok').style.opacity=po; $('pubok').style.transform=`translate(-50%,-50%) scale(${.6+.4*ease(po)})`;
+  // búsqueda: nubes
+  const ub=u(3); document.querySelectorAll('[id^=nb]').forEach((n,i)=>{const s=cl(ub,.2+i*.3,.5+i*.3);n.style.opacity=s;n.style.transform=`scale(${.6+.4*ease(s)}) translateY(${-8*Math.sin(t*3+i)}px)`;});
+  $('micard').style.transform=`scale(${1+.04*Math.sin(t*4)})`;
+  // perfil: estrellas/distancia ya visibles; el horario se ilumina
+  const up=u(4); $('slot').className=up>L(4)*.6?'on':'';
+  // agenda
+  const ua=u(5), ta=L(5)*.35; $('bagendar').style.transform=`scale(${1-.08*Math.sin(Math.PI*cl(ua,ta,ta+.3))})`;
+  const ok=cl(ua,ta+.3,ta+.6); $('agok').style.opacity=ok; $('agok').style.transform=`translate(-50%,-50%) scale(${.6+.4*ease(ok)})`;
+  const ts=cl(ua,ta+.9,ta+1.2); $('toast1').style.opacity=d.var=='B'?0:ts; $('toast1').style.transform=`translateY(${(1-ease(ts))*-60}px)`;
+  // anuncios
+  const un=u(6); for(let i=0;i<6;i++){$('fd'+i).className=un>.2+i*.25?'on':'';$('fd'+i).style.transform=`scale(${1+.08*Math.sin(Math.PI*cl(un,.2+i*.25,.5+i*.25))})`;}
+  document.querySelectorAll('#semana span').forEach((s,i)=>s.className=un>.3+i*.22?'on':'');
+  // espera / buscador / lista / dueño
+  const u0=u(0); if(d.var=='B'){$('sp2').style.transform=`scale(${1+.03*Math.sin(t*3)})`;}
+  const uq=u(1), full=(d.busqueda||'cita')+' cerca de mí', nch=Math.floor(cl(uq,.2,1.4)*full.length); $('txt').textContent=full.slice(0,nch); $('cur').style.opacity=(t*2%1)<.5?1:0;
+  ['r1','r2','r3'].forEach((r,i)=>{const s=cl(uq,1.5+i*.2,1.8+i*.2);$(r).style.opacity=s;$(r).style.transform=`translateY(${(1-ease(s))*40}px)`;});
+  $('r1').style.boxShadow=uq>2.3?`0 0 0 8px ${HI}`:'';
+  const ul=u(2); P.forEach((p,i)=>{const s=cl(ul,.3+i*.3,.6+i*.3);$('pf'+i).style.opacity=s;$('pf'+i).style.transform=`translateX(${(1-ease(s))*300}px)`;});
+  if(d.var=='B'){$('pf0').style.boxShadow=ul>1.6?`0 0 0 6px ${AC}`:'';}
+  const ud=u(6), nn=ease(cl(ud,.3,.8)); $('nueva').style.transform=`translateX(${(1-nn)*800}px)`; const t2=cl(ud,L(6)*.55,L(6)*.55+.3); $('toast2').style.opacity=t2;
+  // Confi
+  const E=b.esc, ids=ORD[E];
+  const pose={mes:[880,1880,.9,''],mapa:[900,1890,.85,'apunta'],editor:[930,1890,.85,'apunta'],busqueda:[540,1880,1,'arriba'],perfil:[930,1890,.85,'apunta'],agenda:[930,1890,.85,'arriba'],
+    anuncios:[540,1890,1.1,'saluda'],espera:[900,1890,.9,''],buscador:[900,1890,.9,'apunta'],lista:[930,1890,.85,'apunta'],dueno:[900,1890,.9,'arriba'],cta:[540,1800,1.8,'saluda']}[ids];
+  confi(t,pose[0],pose[1],pose[2],pose[3],ids=='mes'||ids=='espera'?.3:1,-1);
+  // frase
+  const ws=b.ws||[];let w=-1;ws.forEach((x,i)=>{if(t>=x[1])w=i;});
+  $('cap').innerHTML=ids=='cta'||!ws.length?'':`<span>${ws.map((x,i)=>i==w?`<b>${x[0]}</b>`:x[0]).join(' ')}</span>`;
+};
+pintar(0,30);
+</script></body></html>
