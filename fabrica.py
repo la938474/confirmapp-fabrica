@@ -422,7 +422,8 @@ def hacer_sabias(ruta):
     """Formato "¿Sabías que…?" con Confi (assets/anim/sabias.html): `python3 fabrica.py sabias guiones/<x>.json`.
     Cada guion: id, giro, voz, gancho, texto, frases [[texto, escena 0-7, ETIQUETA], …] y opcionales negocio, emoji, quien,
     lugar (svg de assets/ilus o emoji), traje, ac, suelo, dia, hi (colores). Escenas: 0 casa de noche, 1 negocio cerrado,
-    2 llega el mensaje, 3 antes (sin respuesta), 4 Confi agenda, 5 recordatorio/confirma, 6 el lugar lleno, 7 cierre."""
+    2 llega el mensaje, 3 antes (sin respuesta), 4 Confi agenda, 5 recordatorio/confirma, 6 el lugar lleno, 7 cierre.
+    Con "pagina": "anuncio.html" hace el anuncio limpio (escenas 0 gancho, 1 chat, 2 calendario, 3 recordatorio, 4 cierre; "hook" = líneas)."""
     sys.path[:0] = [R, f'{R}/tts']
     import kok
     hoy = datetime.date.today().isoformat(); os.makedirs(f'{R}/salida', exist_ok=True)
@@ -440,10 +441,10 @@ def hacer_sabias(ruta):
         sh('ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', f'{T}/l.txt', f'{T}/voz.wav')
         D = round(t, 2)
         datos = {'beats': beats, 'negocio': g.get('negocio', G.get('negocio', 'Tu negocio')), 'emoji': g.get('emoji', G.get('emoji', '📅')),
-                 'quien': g.get('quien', G.get('cliente', 'cliente')), 'lugar': g.get('lugar', ''), 'traje': g.get('traje', g['giro']), 'html': g.get('html', {}),
+                 'quien': g.get('quien', G.get('cliente', 'cliente')), 'lugar': g.get('lugar', ''), 'traje': g.get('traje', g['giro']), 'html': g.get('html', {}), **{k: g[k] for k in ('hook', 'hookHi') if k in g},
                  **{k: g[k] for k in ('ac', 'suelo', 'dia', 'hi') if k in g}}
         q = urllib.parse.urlencode({'d': json.dumps(datos, ensure_ascii=False)})
-        sh('node', f'{A}/anim/grabar.js', f'{A}/anim/sabias.html', q, str(D), f'{T}/v.mp4', env={**os.environ, 'ANCHO': '1080', 'ALTO': '1920'})
+        sh('node', f'{A}/anim/grabar.js', f"{A}/anim/{g.get('pagina', 'sabias.html')}", q, str(D), f'{T}/v.mp4', env={**os.environ, 'ANCHO': '1080', 'ALTO': '1920'})
         cambios = [(b['t0'], 0, 0) for i, b in enumerate(beats) if i == 0 or b['esc'] != beats[i - 1]['esc']]
         efectos(cambios, D, f'{T}/sfx.wav')
         out = f'{R}/salida/{vid}.mp4'
@@ -453,7 +454,7 @@ def hacer_sabias(ruta):
            '-map', '0:v', '-map', '[a]', '-t', str(D), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p',
            '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out)
         sh('ffmpeg', '-y', '-v', 'error', '-i', out, '-frames:v', '1', '-q:v', '3', out[:-4] + '.jpg')  # portada: la pregunta completa
-        json.dump({'giro': g['giro'], 'gancho': g['gancho'], 'texto': g['texto'], 'formato': 'sabias', 'voz': g.get('voz', '')},
+        json.dump({'giro': g['giro'], 'gancho': g['gancho'], 'texto': g['texto'], 'formato': g.get('formato', 'sabias'), 'voz': g.get('voz', '')},
                   open(f'{R}/salida/{vid}.json', 'w'), ensure_ascii=False)
         print('✓', vid, round(dur(out), 1), 's', flush=True)
 

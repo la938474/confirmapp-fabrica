@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Anuncio limpio: fondo de color sólido + tarjetas de la app (chat, calendario, recordatorio) + frase resaltada abajo.
+   q: d = JSON {beats:[{t0,t1,esc,ws}], ac, hi, hook:[líneas], negocio, quien, lugar, traje, html:{id:html}}
+   esc: 0 gancho · 1 chat · 2 calendario · 3 recordatorio · 4 cierre */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#0f172a}
+#bg{position:absolute;inset:0}
+.brillo{position:absolute;width:1400px;height:1400px;border-radius:50%;background:radial-gradient(#ffffff26,transparent 65%)}
+.esc{position:absolute;inset:0;opacity:0}
+/* gancho */
+.hook{position:absolute;left:70px;right:70px;top:600px;text-align:center}
+.hook div{display:inline-block;background:#fff;color:#0f172a;font-size:64px;font-weight:900;line-height:1.1;padding:8px 22px;margin:6px 0;border-radius:12px;box-shadow:0 10px 30px #0003}
+.hook div.hi{background:var(--hi);}
+/* tarjetas */
+.pillt{position:absolute;left:50%;top:250px;transform:translateX(-50%);background:#ffffff26;border:3px solid #ffffff66;color:#fff;border-radius:999px;padding:16px 36px;font-size:38px;font-weight:800;white-space:nowrap}
+.card{position:absolute;left:110px;right:110px;top:360px;height:1120px;border-radius:44px;background:#efeae2;overflow:hidden;box-shadow:0 40px 90px #0006}
+.wh{background:#075e54;color:#fff;padding:30px 34px;display:flex;gap:22px;align-items:center}
+.wh i{width:84px;height:84px;border-radius:50%;background:#fff;display:grid;place-items:center;font-style:normal;font-size:46px}
+.wh b{font-size:36px;display:block}.wh small{font-size:26px;opacity:.85}
+.m{margin:24px 28px 0;max-width:640px;padding:20px 26px 12px;border-radius:26px;font-size:33px;line-height:1.35;background:#fff;box-shadow:0 2px 3px #0002;opacity:0}
+.m.yo{background:#fff}.m.ia{margin-left:auto;background:#d9fdd3}
+.m small{display:block;text-align:right;font-size:21px;color:#667781;margin-top:4px}
+.cal{position:absolute;left:110px;right:110px;top:360px;height:1120px;border-radius:44px;background:#fff;box-shadow:0 40px 90px #0006;padding:46px 44px}
+.cal h3{font-size:46px}.cal .s{font-size:28px;color:#64748b;margin-top:6px}
+.fila{position:absolute;left:44px;right:44px;height:2px;background:#eef2f7}.fila span{position:absolute;top:-16px;font-size:26px;color:#94a3b8}
+.ev{position:absolute;left:150px;right:44px;border-radius:20px;padding:18px 24px;font-size:32px;font-weight:800}
+.ev small{display:block;font-size:25px;font-weight:600;opacity:.85;margin-top:4px}
+.rec{position:absolute;left:110px;right:110px;top:460px;border-radius:44px;background:#fff;box-shadow:0 40px 90px #0006;padding:44px}
+.rec .t{font-size:40px;line-height:1.35}.rec .bt{margin-top:26px;border-top:3px solid #eef2f7;padding-top:24px;text-align:center;font-size:42px;font-weight:900}
+.ok{position:absolute;left:50%;top:1150px;transform:translateX(-50%);background:#2f9e44;color:#fff;font-size:64px;font-weight:900;border-radius:30px;padding:24px 50px;white-space:nowrap;box-shadow:0 20px 40px #0005;opacity:0}
+/* frase abajo */
+#cap{position:absolute;left:60px;right:60px;top:1500px;text-align:center;z-index:9}
+#cap span{display:inline-block;background:#0f172a;color:#fff;font-size:50px;font-weight:900;line-height:1.2;padding:14px 26px;border-radius:18px;box-shadow:0 10px 30px #0004}
+#cap b{color:var(--hi)}
+/* cierre */
+.logo{position:absolute;left:50%;top:430px;transform:translateX(-50%);display:flex;align-items:center;gap:26px;color:#fff;font-size:96px;font-weight:900}
+.logo i{width:150px;height:150px;border-radius:40px;background:#fff;display:grid;place-items:center}
+.pruebe{position:absolute;left:50%;top:680px;transform:translateX(-50%);background:#fff;color:var(--ac);border-radius:999px;padding:30px 64px;font-size:62px;font-weight:900;white-space:nowrap;box-shadow:0 0 0 12px #ffffff33}
+.fin1{position:absolute;left:60px;right:60px;top:860px;text-align:center;color:#fff;font-size:50px;font-weight:800}
+.fin2{position:absolute;left:60px;right:60px;top:950px;text-align:center;color:#ffffffd9;font-size:40px;font-weight:600}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:8}
+</style></head><body><div id="bg"><div class="brillo" id="br"></div></div>
+
+<div class="esc" id="e0"><div class="hook" id="hook"></div></div>
+
+<div class="esc" id="e1"><div class="pillt" id="p1">🌙 11:40 p. m. · LUGAR ya cerró</div>
+ <div class="card"><div class="wh"><i>🤖</i><div><b>Confi</b><small>Asistente de NEGOCIO</small></div></div>
+  <div class="m yo" id="m1">Hola, perdón la hora 🙏 ¿mañana tienes algo temprano?<small>11:40 p. m.</small></div>
+  <div class="m ia" id="m2">¡No te preocupes! 😊 Mañana tengo:<br>• 9:00 a. m.<br>• 9:40 a. m.<br>• 10:20 a. m.<br>¿Alguno te funciona?<small>11:40 p. m.</small></div>
+  <div class="m yo" id="m3">La primera 🙌<small>11:41 p. m.</small></div>
+  <div class="m ia" id="m4">✅ Listo, te agendé mañana a las <b>9:00 a. m.</b> en NEGOCIO. Un día antes te llega tu recordatorio.<small>11:41 p. m.</small></div>
+ </div></div>
+
+<div class="esc" id="e2"><div class="pillt">📅 Tu mismo calendario</div>
+ <div class="cal"><h3 id="ch">Martes 8 de diciembre</h3><div class="s">Google Calendar · Outlook</div>
+  <div class="fila" style="top:260px"><span>9:00</span></div><div class="fila" style="top:460px"><span>10:00</span></div>
+  <div class="fila" style="top:660px"><span>11:00</span></div><div class="fila" style="top:860px"><span>12:00</span></div>
+  <div class="ev" id="ev1" style="top:275px;background:#dbeafe;color:#1e3a8a">9:00 · QUIENMAY nuevo<small>Lo agendó Confi por WhatsApp</small></div>
+  <div class="ev" id="ev2" style="top:675px;background:#fef3c7;color:#92400e">11:00 · QUIENMAY<small>Lo agendaste tú</small></div>
+ </div></div>
+
+<div class="esc" id="e3"><div class="pillt">⏰ Un día antes</div>
+ <div class="rec"><div class="t" id="rt">Hola 👋 te recordamos tu cita <b>mañana a las 9:00 a. m.</b> en NEGOCIO. ¿Nos confirmas?</div>
+  <div class="bt" id="bc" style="color:#2f9e44">✅ Confirmar</div><div class="bt" style="color:#e03131">❌ Cancelar</div></div>
+ <div class="ok" id="ok">✅ Confirmó</div></div>
+
+<div class="esc" id="e4"><div class="logo"><i><svg width="110" height="110" viewBox="0 0 100 100"><path d="M18 20h64a12 12 0 0 1 12 12v32a12 12 0 0 1-12 12H40L22 90l4-14h-8A12 12 0 0 1 6 64V32a12 12 0 0 1 12-12z" fill="#12b886"/><path d="M30 48l12 12 26-26" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Confirmapp</div>
+ <div class="pruebe">Pruébalo 7 días gratis</div><div class="fin1">Desde $149 al mes · sin tarjeta</div><div class="fin2">Tu recepcionista con IA en WhatsApp<br>confirmapp.com.mx</div></div>
+
+<div id="cap"></div>
+<script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}');
+const AC=d.ac||'#1d4ed8', HI=d.hi||'#fde047';
+document.body.style.setProperty('--ac',AC);document.body.style.setProperty('--hi',HI);
+document.body.innerHTML=document.body.innerHTML.replaceAll('QUIENMAY',(d.quien||'cliente').replace(/^./,c=>c.toUpperCase())).replaceAll('NEGOCIO',d.negocio||'tu negocio').replaceAll('LUGAR',d.lugar||'el negocio');
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>1-Math.pow(1-x,3);
+$('bg').style.background=`linear-gradient(170deg,color-mix(in srgb,${AC} 80%,#fff),${AC} 45%,color-mix(in srgb,${AC} 70%,#000))`;
+$('hook').innerHTML=(d.hook||['Tu negocio cierra.','Tu WhatsApp no.']).map((l,i)=>`<div class="${i==(d.hookHi??1)?'hi':''}">${l}</div>`).join('<br>');
+confiCrear(document.body,d.traje||'');
+for(const k in (d.html||{})) if($(k)) $(k).innerHTML=d.html[k];
+const B=d.beats||[];
+window.pintar=function(t,D){
+  let k=0; B.forEach((b,i)=>{if(t>=b.t0)k=i;}); const b=B[k]||{esc:0,t0:0,t1:D,ws:[]}, E=b.esc;
+  // tramo de cada escena
+  const ini=e=>{const x=B.find(y=>y.esc==e);return x?x.t0:0}, finE=e=>{const xs=B.filter(y=>y.esc==e);return xs.length?xs[xs.length-1].t1:0};
+  for(let e=0;e<5;e++){const a=ini(e), z=finE(e), v=e==0?1-cl(t,z-.2,z+.05):cl(t,a-.05,a+.25)*(e==4?1:1-cl(t,z-.2,z+.05));
+    $('e'+e).style.opacity=v; $('e'+e).style.transform=`scale(${.94+.06*ease(cl(t,a,a+.35))}) translateY(${(1-ease(cl(t,a,a+.35)))*40}px)`;}
+  $('br').style.left=(-160+220*Math.sin(t*.4))+'px'; $('br').style.top=(-300+260*Math.cos(t*.3))+'px';
+  // chat: los mensajes van saliendo durante su escena
+  const a1=ini(1), L1=finE(1)-a1; ['m1','m2','m3','m4'].forEach((id,i)=>{const p=cl(t,a1+L1*[.02,.22,.5,.62][i],a1+L1*[.02,.22,.5,.62][i]+.3);$(id).style.opacity=p;$(id).style.transform=`translateY(${(1-ease(p))*30}px)`;});
+  if(!d.html||!d.html.p1){$('p1').textContent=t>a1+L1*.66?'✅ Cita agendada':$('p1').dataset.t||($('p1').dataset.t=$('p1').textContent);}
+  // calendario: la cita nueva entra y luego se resalta la tuya
+  const a2=ini(2), L2=finE(2)-a2, ev=ease(cl(t,a2+.2,a2+.7)); $('ev1').style.transform=`translateX(${(1-ev)*700}px)`;
+  const r=B.filter(y=>y.esc==2), h2=r[1]?r[1].t0:a2+L2*.55, hl=cl(t,h2,h2+.3); $('ev2').style.boxShadow=`0 0 0 ${8*hl}px ${HI}`;
+  // recordatorio
+  const a3=ini(3), L3=finE(3)-a3, tp=a3+L3*.55, ok=cl(t,tp,tp+.3); $('bc').style.transform=`scale(${1-.1*Math.sin(Math.PI*cl(t,tp-.2,tp+.1))})`;
+  $('ok').style.opacity=ok; $('ok').style.transform=`translateX(-50%) scale(${.6+.4*ease(ok)}) rotate(-4deg)`;
+  // Confi: pequeño en la esquina; grande al final
+  const pos=[[540,1880,1.3,'saluda'],[930,1890,.85,'apunta'],[930,1890,.85,'apunta'],[930,1890,.85,'arriba'],[540,1700,1.9,'saluda']][E];
+  confi(t,pos[0],pos[1],pos[2],pos[3],E==3&&ok>0?1.3:.8,-1);
+  // frase de abajo (completa; la palabra que se dice en color)
+  const ws=b.ws||[]; let w=-1; ws.forEach((x,i)=>{if(t>=x[1])w=i;});
+  $('cap').innerHTML=E==0||E==4||!ws.length?'':`<span>${ws.map((x,i)=>i==w?`<b>${x[0]}</b>`:x[0]).join(' ')}</span>`;
+  $('cap').style.opacity=cl(t-b.t0,0,.2);
+};
+pintar(0,20);
+</script></body></html>
