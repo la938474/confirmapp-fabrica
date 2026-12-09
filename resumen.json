@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-09T13:59:51+00:00",
+ "leido": "2026-12-09T15:56:34+00:00",
  "resumen": {
-  "pendientes_por_publicar": 73,
+  "pendientes_por_publicar": 72,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-confi-psicologia",
+    "giro": "psicologia",
+    "gancho": "11:47 p. m. Te escribe un paciente… (Confi para psicólogos)",
+    "fecha": "2026-12-09",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-confi-otro",
     "giro": "otro",
@@ -429,17 +440,6 @@
     "gancho": "¿Ya tienes la agenda inteligente de Confirmapp?",
     "fecha": "2026-11-26",
     "vistas": 3,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-22-tiktok-todo-en-uno",
-    "giro": "otro",
-    "gancho": "¿Ya tienes la agenda inteligente de Confirmapp?",
-    "fecha": "2026-11-26",
-    "vistas": 9,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
