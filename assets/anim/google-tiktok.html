@@ -1,0 +1,165 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Molde "google-tiktok" (pantallas con los textos reales del sitio: Ajustes › Mi perfil en el buscador, «Aparecer en el buscador»,
+   Busca y agenda tu cita, ¿Qué buscas?, Cerca de mí, Llamar / WhatsApp / Cómo llegar, opiniones, Agendar). Estilo TikTok: un celular casi a pantalla completa con pantallas de Confirmapp (agenda, Google, Ajustes › Mi perfil en el buscador,
+   buscador "Busca y agenda tu cita", perfil público), cámara que hace zoom a lo que se toca y texto grande arriba palabra por palabra.
+   q: d = JSON {orden:[pantallas por escena], beats:[{t0,t1,esc,ws}], ac, hi, giro, giroPl, esp, ciudad, negocio, slug, emoji, perfiles:[[n,e,cal,km]], cliente, servicio, busqueda, traje} */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,-apple-system,system-ui,sans-serif;color:#1d1d1f}
+#bg{position:absolute;inset:0}
+#cam{position:absolute;inset:0;transform-origin:540px 1000px}
+.tel{position:absolute;left:110px;top:330px;width:860px;height:1560px;border-radius:90px;background:#0b0b0d;padding:22px;box-shadow:0 50px 120px #0008}
+.scr{position:absolute;left:22px;top:22px;right:22px;bottom:22px;border-radius:70px;overflow:hidden;background:#f5f5f7;opacity:0}
+.nav{height:150px;background:#0c1420;color:#fff;display:flex;align-items:flex-end;justify-content:space-between;padding:0 44px 26px;font-size:36px;font-weight:800}
+.nav small{font-size:30px;font-weight:600;opacity:.85}
+.mig{padding:22px 44px 0;font-size:28px;color:#6e6e73}
+h2{padding:14px 44px 0;font-size:58px;letter-spacing:-1px}
+.inp{margin:26px 40px 0;background:#fff;border-radius:26px;padding:28px 30px;font-size:40px;display:flex;gap:16px;align-items:center;box-shadow:0 2px 10px #0001;border:3px solid #e5e5ea}
+.cur{display:inline-block;width:4px;height:44px;background:#1d1d1f;vertical-align:middle}
+.chip{display:inline-block;margin:22px 0 0 40px;border-radius:999px;padding:14px 28px;font-size:32px;font-weight:700;background:#fff;border:3px solid #e5e5ea}
+.chip.on{color:#fff}
+.res{margin:22px 40px 0;background:#fff;border-radius:30px;padding:26px;display:flex;gap:24px;align-items:center;box-shadow:0 4px 16px #0001;opacity:0}
+.res .av{width:130px;height:130px;border-radius:30px;display:grid;place-items:center;font-size:72px;flex:none}
+.res b{display:block;font-size:36px}.res small{display:block;font-size:28px;color:#6e6e73;margin-top:4px}
+.res .ag{margin-left:auto;color:#fff;border-radius:20px;padding:16px 24px;font-size:30px;font-weight:800;flex:none}
+.est{color:#f59f00}
+/* agenda del dueño */
+.dia{padding:40px 40px 0}.dia h3{font-size:50px}.dia p{font-size:30px;color:#6e6e73;margin-top:6px}
+.hora{position:absolute;left:40px;right:40px;height:2px;background:#e5e5ea}.hora span{position:absolute;top:-18px;left:0;font-size:26px;color:#8e8e93}
+.ev{position:absolute;left:150px;right:40px;border-radius:22px;padding:18px 24px;font-size:32px;font-weight:800}
+.ev small{display:block;font-size:25px;font-weight:600;opacity:.85}
+.muerto{background:repeating-linear-gradient(45deg,#f2f2f7 0 18px,#e9e9ef 18px 36px);color:#8e8e93;border:3px dashed #c7c7cc}
+/* buscador web */
+.gbar{margin:70px 40px 0;background:#fff;border-radius:999px;padding:30px 40px;font-size:40px;box-shadow:0 6px 20px #0002;display:flex;gap:18px;align-items:center}
+.gres{margin:26px 40px 0;background:#fff;border-radius:26px;padding:30px;opacity:0}
+.gres .u{font-size:26px;color:#3c4043}.gres .t{font-size:40px;color:#1a0dab;font-weight:600;margin-top:6px}.gres .s{font-size:29px;color:#4d5156;margin-top:8px;line-height:1.35}
+.gris{height:22px;border-radius:11px;background:#e5e5ea;margin-top:14px}
+/* ajustes */
+.campo{margin:22px 40px 0;background:#fff;border-radius:24px;padding:22px 28px}
+.campo small{display:block;font-size:25px;color:#8e8e93}.campo div{font-size:36px;font-weight:600;min-height:46px;margin-top:4px}
+.sw{margin-left:auto;width:120px;height:68px;border-radius:34px;background:#d1d1d6;position:relative;flex:none}.sw i{position:absolute;top:6px;left:6px;width:56px;height:56px;border-radius:50%;background:#fff;box-shadow:0 2px 6px #0003}
+.fila{margin:22px 40px 0;background:#fff;border-radius:24px;padding:28px;display:flex;align-items:center;gap:16px;font-size:36px;font-weight:700}
+/* perfil */
+.cab{background:#fff;padding:40px 40px 30px;text-align:center}
+.cab .av{width:200px;height:200px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:110px}
+.cab b{display:block;font-size:48px;margin-top:18px}.cab small{display:block;font-size:30px;color:#6e6e73;margin-top:6px}
+.btns{display:flex;gap:16px;margin:24px 40px 0}.btns div{flex:1;background:#fff;border-radius:22px;padding:22px 0;text-align:center;font-size:30px;font-weight:800;box-shadow:0 2px 10px #0001}
+.sec{padding:30px 40px 0;font-size:36px;font-weight:900}
+.slots{display:flex;gap:14px;flex-wrap:wrap;padding:16px 40px 0}.slots span{background:#fff;border:3px solid #e5e5ea;border-radius:20px;padding:16px 24px;font-size:32px;font-weight:800}
+.slots span.on{color:#fff}
+.opi{margin:16px 40px 0;background:#fff;border-radius:22px;padding:22px 26px}
+.ok{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);background:#34c759;color:#fff;font-size:58px;font-weight:900;border-radius:30px;padding:26px 44px;white-space:nowrap;box-shadow:0 20px 50px #0005;opacity:0;text-align:center}
+.ok small{display:block;font-size:30px;font-weight:700;margin-top:6px}
+.dedo{position:absolute;width:130px;height:130px;border-radius:50%;background:#ffffff88;border:8px solid #1d1d1f;opacity:0;z-index:30;pointer-events:none}
+/* texto grande arriba (estilo TikTok) */
+#top{position:absolute;left:50px;right:50px;top:110px;text-align:center;font-size:72px;font-weight:900;line-height:1.08;color:#fff;z-index:40;
+ text-shadow:0 0 2px #000,0 4px 0 #000,0 -2px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 8px 22px #000a}
+#top b{color:var(--hi)}
+#emo{position:absolute;font-size:140px;z-index:41;opacity:0}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:45}
+#perro{z-index:44}
+#ej{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:22px;color:#ffffffaa;z-index:46}
+</style></head><body><div id="bg"></div>
+<div id="cam"><div class="tel" id="tel">
+ <!-- agenda con tiempos muertos -->
+ <div class="scr" id="agenda"><div class="dia"><h3>Hoy, martes</h3><p>NEGOCIO · tu agenda</p></div>
+  <div class="hora" style="top:260px"><span>9:00</span></div><div class="hora" style="top:460px"><span>11:00</span></div><div class="hora" style="top:660px"><span>13:00</span></div>
+  <div class="hora" style="top:860px"><span>15:00</span></div><div class="hora" style="top:1060px"><span>17:00</span></div><div class="hora" style="top:1260px"><span>19:00</span></div>
+  <div class="ev" style="top:275px;height:150px;background:#e8f5e9;color:#1b5e20">9:00 · Mariela Soto<small>SERVICIO</small></div>
+  <div class="ev muerto" id="m1" style="top:475px;height:350px">⏳ Tiempo muerto<small>11:00 – 15:00 · sin citas</small></div>
+  <div class="ev" style="top:875px;height:150px;background:#e8f5e9;color:#1b5e20">15:00 · Iván Rocha<small>SERVICIO</small></div>
+  <div class="ev muerto" id="m2" style="top:1075px;height:330px">⏳ Tiempo muerto<small>17:00 – 20:00 · sin citas</small></div>
+  <div class="ev acbg" id="n1" style="top:475px;height:150px;color:#fff;opacity:0">11:00 · Nueva cita<small>Te encontró en el buscador</small></div>
+  <div class="ev acbg" id="n2" style="top:675px;height:150px;color:#fff;opacity:0">13:00 · Nueva cita<small>Te encontró en Google</small></div>
+  <div class="ev acbg" id="n3" style="top:1075px;height:150px;color:#fff;opacity:0">17:00 · CLIENTE<small>Agendó desde tu perfil</small></div>
+  <div class="ev acbg" id="n4" style="top:1275px;height:130px;color:#fff;opacity:0">19:00 · Nueva cita<small>Confirmó por WhatsApp</small></div></div>
+ <!-- buscador web -->
+ <div class="scr" id="google"><div class="gbar">🔎 <span id="gq"></span><span class="cur" id="gc"></span></div>
+  <div class="gres" id="g1"><div class="u">confirmapp.com.mx › n › SLUG</div><div class="t">NEGOCIO · GIROMAY en CIUDAD</div>
+   <div class="s"><span class="est">★★★★★</span> 4.9 · Opiniones · Agenda en línea<br>📞 Teléfono · 📍 Cómo llegar · Agenda tu cita en segundos</div></div>
+  <div class="gres" id="g2"><div class="gris" style="width:60%"></div><div class="gris"></div><div class="gris" style="width:85%"></div></div>
+  <div class="gres" id="g3"><div class="gris" style="width:45%"></div><div class="gris"></div></div></div>
+ <!-- Ajustes › Mi perfil en el buscador -->
+ <div class="scr" id="ajustes"><div class="nav">Confirmapp<small>Ajustes</small></div><div class="mig">Ajustes › Mi perfil en el buscador</div><h2>Mi perfil en el buscador</h2>
+  <div class="campo"><small>Nombre del negocio</small><div id="f1"></div></div><div class="campo"><small>Giro</small><div id="f2"></div></div>
+  <div class="campo"><small>Especialidad</small><div id="f3"></div></div><div class="campo"><small>Ciudad</small><div id="f4"></div></div>
+  <div class="fila" id="fpub">Aparecer en el buscador<div class="sw" id="sw"><i id="swi"></i></div></div>
+  <div class="ok" id="okpub">✅ ¡Ya apareces!<small>en el buscador de Confirmapp</small></div></div>
+ <!-- buscador de Confirmapp -->
+ <div class="scr" id="buscar"><div class="nav">Confirmapp<small>Entrar</small></div><div class="mig">Inicio › Buscar</div><h2>Busca y agenda tu cita</h2>
+  <div class="inp">🔎 <span id="bq" style="color:#8e8e93">¿Qué buscas?</span><span class="cur" id="bc"></span></div>
+  <span class="chip acbg on" id="cerca">📍 Cerca de mí</span><div id="lista"></div></div>
+ <!-- perfil público -->
+ <div class="scr" id="perfil"><div class="cab"><div class="av acsoft">EMOJI</div><b>NEGOCIO</b><small>GIROMAY · ESP · CIUDAD</small>
+   <small><span class="est">★★★★★</span> 4.9 · opiniones</small></div>
+  <div class="btns"><div>📞 Llamar</div><div style="color:#1a7f37">💬 WhatsApp</div><div>📍 Cómo llegar</div></div>
+  <div class="sec">Agenda tu cita · mañana</div><div class="slots"><span>10:00</span><span>12:30</span><span id="slot">17:00</span><span>18:30</span></div>
+  <div class="fila acbg" id="bag" style="justify-content:center;color:#fff">Agendar</div>
+  <div class="sec">Opiniones</div><div class="opi"><span class="est">★★★★★</span><div class="gris"></div><div class="gris" style="width:70%"></div></div>
+  <div class="ok" id="okcita">✅ Cita agendada<small>Te llega la confirmación por WhatsApp</small></div></div>
+</div></div>
+<div id="top"></div><div id="emo"></div><div class="dedo" id="dedo"></div><div id="ej">Perfiles de ejemplo</div>
+<script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}');
+const AC=d.ac||'#0b7285', HI=d.hi||'#fde047', P=d.perfiles||[['Estudio Aurora','✨',4.9,1.2],['Casa Nube','🌿',4.7,2.4],['Punto Norte','⭐',4.8,3.1]];
+document.body.style.setProperty('--hi',HI);
+const RR={NEGOCIO:d.negocio||P[0][0],GIROMAY:(d.giro||'Negocio').replace(/^./,c=>c.toUpperCase()),ESP:d.esp||'General',CIUDAD:d.ciudad||'Saltillo',SLUG:d.slug||'mi-negocio',
+ EMOJI:d.emoji||'📅',SERVICIO:d.servicio||'Cita',CLIENTE:d.cliente||'Andrea Luna'};
+for(const k in RR) document.body.innerHTML=document.body.innerHTML.replaceAll(k,RR[k]);
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>1-Math.pow(1-x,3);
+$('bg').style.background=`radial-gradient(circle at 50% 20%,color-mix(in srgb,${AC} 70%,#fff),${AC} 50%,color-mix(in srgb,${AC} 55%,#000))`;
+document.querySelectorAll('.acbg').forEach(e=>e.style.background=AC);document.querySelectorAll('.acsoft').forEach(e=>e.style.background=`color-mix(in srgb,${AC} 20%,#fff)`);
+document.querySelectorAll('.slots span,.chip').forEach(e=>e.style.setProperty('--ac',AC));
+$('lista').innerHTML=P.map((p,i)=>`<div class="res" id="r${i}"><div class="av" style="background:${['#e3f2fd','#fce4ec','#f1f8e9'][i]}">${p[1]}</div><div><b>${p[0]}</b><small>${RR.GIROMAY} · <span class="est">★ ${p[2]}</span> · ${p[3]} km</small></div><div class="ag" style="background:${AC}">Agendar</div></div>`).join('');
+confiCrear(document.body,d.traje||'');
+const ORD=d.orden||['agenda','agenda','google','ajustes','ajustes','buscar','perfil','perfil','fin'], B=d.beats||[];
+// zoom de cámara por pantalla: [escala, x foco, y foco]
+const ZM={agenda:[1,540,1100],google:[1.05,540,800],ajustes:[1.04,540,1200],buscar:[1.02,540,1000],perfil:[1.03,540,1100],fin:[.9,540,1100]};
+function dedo(el,t,t0,t1){const r=$(el).getBoundingClientRect(),dd=$('dedo'),ap=cl(t,t0,t0+.3),sal=cl(t,t1,t1+.25),tap=cl(t,t0+.35,t0+.55);
+ dd.style.opacity=ap*(1-sal);dd.style.left=(r.left+r.width/2-65+(1-ap)*160)+'px';dd.style.top=(r.top+r.height/2-65+(1-ap)*260)+'px';dd.style.transform=`scale(${1-.25*Math.sin(Math.PI*tap)})`;return tap;}
+const escribe=(full,u,a,b)=>full.slice(0,Math.floor(cl(u,a,b)*full.length));
+window.pintar=function(t,D){
+  let k=0;B.forEach((b,i)=>{if(t>=b.t0)k=i;});const b=B[k]||{esc:0,t0:0,t1:D,ws:[]}, pan=ORD[b.esc]||'agenda';
+  const ini=p=>{const x=B.find(y=>ORD[y.esc]==p);return x?x.t0:99}, fin=p=>{const xs=B.filter(y=>ORD[y.esc]==p);return xs.length?xs[xs.length-1].t1:99};
+  const esN=(p,n)=>{const xs=B.filter(y=>ORD[y.esc]==p);return xs[n]?xs[n].t0:99};
+  ['agenda','google','ajustes','buscar','perfil'].forEach(p=>{const a=ini(p),z=fin(p),e=$(p);if(t<a-.02||t>z+.02){e.style.opacity=0;return;}
+    const k2=a==0?1:ease(cl(t,a,a+.3));e.style.opacity=1;e.style.transform=`translateX(${(1-k2)*820}px)`;});
+  $('tel').style.opacity=pan=='fin'?1-cl(t-ini('fin')||0,0,.3):1;
+  // cámara: zoom suave + golpe al cambiar de escena
+  const z=ZM[pan]||ZM.agenda, golpe=Math.sin(Math.PI*cl(t-b.t0,0,.25))*.035, s=z[0]+.025*cl(t-b.t0,0,b.t1-b.t0)+golpe;
+  $('cam').style.transformOrigin=`${z[1]}px ${z[2]}px`;$('cam').style.transform=`scale(${s})`;
+  $('dedo').style.opacity=0;
+  // agenda: tiempos muertos que parpadean, luego se llenan
+  const fa=esN('agenda',1)<99?esN('agenda',1):ini('agenda')+.6, llen=t>fa; ['m1','m2'].forEach(m=>$(m).style.opacity=llen?1-cl(t,fa,fa+.4):.7+.3*Math.abs(Math.sin(t*3)));
+  ['n1','n2','n3','n4'].forEach((n,i)=>{const p=cl(t,fa+.2+i*.35,fa+.5+i*.35);$(n).style.opacity=p;$(n).style.transform=`scale(${.8+.2*ease(p)})`;});
+  // google
+  const ug=t-ini('google'); $('gq').textContent=escribe((d.busqueda||'dentista')+' cerca de mí',ug,.1,1.3); $('gc').style.opacity=(t*2%1)<.5?1:0;
+  ['g1','g2','g3'].forEach((g,i)=>{const p=cl(ug,1.4+i*.2,1.7+i*.2);$(g).style.opacity=p;$(g).style.transform=`translateY(${(1-ease(p))*40}px)`;});
+  $('g1').style.boxShadow=ug>2.1?`0 0 0 8px ${HI}`:'';
+  // ajustes: se llenan los campos y se prende el botón
+  const ua=t-ini('ajustes'), tsw=esN('ajustes',1)-ini('ajustes');
+  [['f1',RR.NEGOCIO],['f2',RR.GIROMAY],['f3',RR.ESP],['f4',RR.CIUDAD]].forEach(([f,v],i)=>$(f).textContent=escribe(v,ua,.1+i*.45,.5+i*.45));
+  const tp=pan=='ajustes'&&t>=esN('ajustes',1)?dedo('sw',t,esN('ajustes',1)+.1,esN('ajustes',1)+.9):0, on=t>esN('ajustes',1)+.55;
+  $('sw').style.background=on?'#34c759':'#d1d1d6';$('swi').style.left=(on?58:6)+'px';$('fpub').style.boxShadow=on?`0 0 0 6px ${HI}`:'';
+  const op=cl(t,esN('ajustes',1)+.8,esN('ajustes',1)+1.1);$('okpub').style.opacity=op;$('okpub').style.transform=`translate(-50%,-50%) scale(${.6+.4*ease(op)})`;
+  // buscador de Confirmapp
+  const ub=t-ini('buscar'), bqt=escribe(d.busqueda||'dentista',ub,.1,1);$('bq').textContent=bqt||'¿Qué buscas?';$('bq').style.color=bqt?'#1d1d1f':'#8e8e93';$('bc').style.opacity=(t*2%1)<.5?1:0;
+  P.forEach((p,i)=>{const s2=cl(ub,1.1+i*.25,1.4+i*.25);$('r'+i).style.opacity=s2;$('r'+i).style.transform=`translateX(${(1-ease(s2))*300}px)`;});
+  if(pan=='buscar'&&ub>1.9) dedo('r0',t,ini('buscar')+1.9,fin('buscar')+.1);
+  // perfil: toca horario y agendar
+  const up=t-ini('perfil'), t2=esN('perfil',1); $('slot').style.background=t>t2+.5?AC:'';$('slot').style.color=t>t2+.5?'#fff':'';
+  if(pan=='perfil'&&t>t2){ if(t<t2+1.1) dedo('slot',t,t2+.1,t2+1); else dedo('bag',t,t2+1.1,t2+2);}
+  const oc=cl(t,t2+1.7,t2+2);$('okcita').style.opacity=oc;$('okcita').style.transform=`translate(-50%,-50%) scale(${.6+.4*ease(oc)})`;
+  // emoji de reacción en cada cambio
+  const em={agenda:llen?'🤩':'😩',google:'🔎',ajustes:'⚙️',buscar:'📍',perfil:'📅',fin:'🚀'}[pan], ue=cl(t-b.t0,0,.5);
+  $('emo').textContent=em;$('emo').style.opacity=Math.sin(Math.PI*ue);$('emo').style.left='800px';$('emo').style.top=(330-ue*120)+'px';
+  // Confi
+  const fin0=pan=='fin';
+  confi(t,fin0?540:905,fin0?1500:1890,fin0?2.2:.95,fin0?'saluda':pan=='ajustes'||pan=='perfil'?'apunta':'arriba',1,-1);
+  // texto grande arriba
+  const ws=b.ws||[];let w=-1;ws.forEach((x,i)=>{if(t>=x[1])w=i;});
+  $('top').innerHTML=fin0?`<div style="margin-top:380px">Pon tu negocio<br>en internet</div><div style="font-size:58px;margin-top:40px;color:${HI}">confirmapp.com.mx</div><div style="font-size:44px;margin-top:20px">7 días gratis</div>`
+    :(t<.04&&B[0]?`<div style="font-size:${B[0].ws.length>8?58:72}px">${B[0].ws.map(x=>x[0]).join(' ')}</div>`:(()=>{const g=Math.floor(Math.max(w,0)/5)*5;return ws.slice(g,w+1).map((x,i)=>g+i==w?`<b>${x[0]}</b>`:x[0]).join(' ');})());
+};
+pintar(0,30);
+</script></body></html>
