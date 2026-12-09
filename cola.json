@@ -1,0 +1,165 @@
+{
+ "creada": "2026-12-09T04:52:27+00:00",
+ "videos": [
+  {
+   "id": "2026-12-08-gt-barberia",
+   "video": "videos/2026-12-08-gt-barberia.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan barbería cerca 🔎\n¿Has notado tiempos muertos en tu barbería? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#emprendimiento #barberia #barbershop #citasenlinea #confirmapp",
+   "giro": "barberia",
+   "gancho": "¿Has notado tiempos muertos en tu barbería? Mira lo que pasa cuando alguien te busca en Gúgol.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-barberia.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-canina",
+   "video": "videos/2026-12-08-gt-canina.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan estética canina cerca 🔎\n¿Has notado tiempos muertos en tu estética? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#emprendedores #esteticacanina #grooming #agendaenlinea #confirmapp",
+   "giro": "canina",
+   "gancho": "¿Has notado tiempos muertos en tu estética? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-canina.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-consultor",
+   "video": "videos/2026-12-08-gt-consultor.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan contador cerca 🔎\n¿Has notado tiempos muertos en tu despacho? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#negociosenlinea #contador #abogados #agendaenlinea #confirmapp",
+   "giro": "consultor",
+   "gancho": "¿Has notado tiempos muertos en tu despacho? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-consultor.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-dental",
+   "video": "videos/2026-12-08-gt-dental.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan dentista cerca 🔎\n¿Has notado tiempos muertos en tu consultorio? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#negociosmexico #dentista #odontologia #masclientes #confirmapp",
+   "giro": "dental",
+   "gancho": "¿Has notado tiempos muertos en tu consultorio? Esto es lo que ven tus pacientes cuando buscan dentista.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-dental.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-entrenador",
+   "video": "videos/2026-12-08-gt-entrenador.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan entrenador personal cerca 🔎\n¿Has notado tiempos muertos en tus entrenamientos? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#emprendimiento #entrenadorpersonal #fitness #masclientes #confirmapp",
+   "giro": "entrenador",
+   "gancho": "¿Has notado tiempos muertos en tus entrenamientos? Esto es lo que ven tus clientes cuando buscan entrenador personal.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-entrenador.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-especialista-dental",
+   "video": "videos/2026-12-08-gt-especialista-dental.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan ortodoncista cerca 🔎\n¿Has notado tiempos muertos en tu clínica? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#pymesmexico #ortodoncia #brackets #agendaenlinea #confirmapp",
+   "giro": "especialista_dental",
+   "gancho": "¿Has notado tiempos muertos en tu clínica? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-especialista-dental.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-medico",
+   "video": "videos/2026-12-08-gt-medico.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan médico general cerca 🔎\n¿Has notado tiempos muertos en tu consultorio? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#emprendedores #medico #consultoriomedico #citasenlinea #confirmapp",
+   "giro": "medico",
+   "gancho": "¿Has notado tiempos muertos en tu consultorio? Mira lo que pasa cuando alguien te busca en Gúgol.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-medico.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-nutricion",
+   "video": "videos/2026-12-08-gt-nutricion.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan nutriólogo cerca 🔎\n¿Has notado tiempos muertos en tu consultorio? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#negociosenlinea #nutricion #nutriologo #citasenlinea #confirmapp",
+   "giro": "nutricion",
+   "gancho": "¿Has notado tiempos muertos en tu consultorio? Mira lo que pasa cuando alguien te busca en Gúgol.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-nutricion.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-otro",
+   "video": "videos/2026-12-08-gt-otro.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan negocio con citas cerca 🔎\n¿Has notado tiempos muertos en tu negocio? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#negociosenlinea #emprender #negocios #registratunegocio #confirmapp",
+   "giro": "otro",
+   "gancho": "¿Has notado tiempos muertos en tu negocio?",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-otro.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-psicologia",
+   "video": "videos/2026-12-08-gt-psicologia.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan psicólogo cerca 🔎\n¿Has notado tiempos muertos en tu consulta? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#emprendimiento #psicologia #terapia #registratunegocio #confirmapp",
+   "giro": "psicologia",
+   "gancho": "¿Has notado tiempos muertos en tu consulta?",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-psicologia.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-salon",
+   "video": "videos/2026-12-08-gt-salon.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan salón de belleza cerca 🔎\n¿Has notado tiempos muertos en tu salón? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#emprendedores #salondebelleza #estilista #masclientes #confirmapp",
+   "giro": "salon",
+   "gancho": "¿Has notado tiempos muertos en tu salón? Esto es lo que ven tus clientas cuando buscan salón de belleza.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-salon.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-spa",
+   "video": "videos/2026-12-08-gt-spa.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan spa cerca 🔎\n¿Has notado tiempos muertos en tu spa? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#pymesmexico #spa #masajes #registratunegocio #confirmapp",
+   "giro": "spa",
+   "gancho": "¿Has notado tiempos muertos en tu spa?",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-spa.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-tatuaje",
+   "video": "videos/2026-12-08-gt-tatuaje.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan tatuador cerca 🔎\n¿Has notado tiempos muertos en tu estudio? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#negociosenlinea #tatuajes #tattoo #masclientes #confirmapp",
+   "giro": "tatuaje",
+   "gancho": "¿Has notado tiempos muertos en tu estudio? Esto es lo que ven tus clientes cuando buscan tatuador.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-tatuaje.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-tutor",
+   "video": "videos/2026-12-08-gt-tutor.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan clases de matemáticas cerca 🔎\n¿Has notado tiempos muertos en tus clases? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#pymesmexico #clasesparticulares #tutorias #citasenlinea #confirmapp",
+   "giro": "tutor",
+   "gancho": "¿Has notado tiempos muertos en tus clases? Mira lo que pasa cuando alguien te busca en Gúgol.",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-tutor.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-unas",
+   "video": "videos/2026-12-08-gt-unas.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan uñas acrílicas cerca 🔎\n¿Has notado tiempos muertos en tu estudio? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#negociosmexico #unas #nailart #agendaenlinea #confirmapp",
+   "giro": "unas",
+   "gancho": "¿Has notado tiempos muertos en tu estudio? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-unas.jpg"
+  },
+  {
+   "id": "2026-12-08-gt-veterinaria",
+   "video": "videos/2026-12-08-gt-veterinaria.mp4",
+   "texto": "Pon tu negocio en internet: aparece en Google y en el buscador de Confirmapp cuando buscan veterinario cerca 🔎\n¿Has notado tiempos muertos en tu veterinaria? Prende tu perfil y te encuentran, ven tu teléfono, tus opiniones y agendan contigo 24/7 📅\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#negociosmexico #veterinaria #mascotas #registratunegocio #confirmapp",
+   "giro": "veterinaria",
+   "gancho": "¿Has notado tiempos muertos en tu veterinaria?",
+   "historia": true,
+   "tipo": "plantilla",
+   "portada": "videos/2026-12-08-gt-veterinaria.jpg"
+  }
+ ]
+}
