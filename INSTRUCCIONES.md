@@ -180,6 +180,14 @@ Datos del giro en `x` (ver comentario arriba de `assets/anim/buscador.html`). Ej
 (3 historias que se rotan: A el negocio publica su perfil, B el cliente busca y agenda, C las dos). **Perfiles siempre inventados**
 (nunca nombres de Luis, su clínica o su equipo). No decir cifras ni prometer resultados ("te pueden encontrar", no "vas a llenar").
 
+## Molde "google-tiktok" (Luis lo aprobó el 8-dic)
+`"pagina": "google-tiktok.html"` con `python3 fabrica.py sabias`. Pantallas con los textos reales: agenda con "⏳ Tiempo muerto",
+buscador genérico (sin logo de Google) con resultado confirmapp.com.mx › n › <slug>, **Mi perfil en el buscador** igual a la app
+("‹ Volver a la app", interruptor **«Aparecer en el buscador de Confirmapp y Google»**, "Ver mi perfil", "Copiar link",
+"Tus datos públicos"), "Busca y agenda tu cita" con "¿Qué buscas?" y "Cerca de mí", perfil con Llamar / WhatsApp / Cómo llegar,
+opiniones y Agendar. Siempre empezar con "¿Has notado tiempos muertos en …?". Rotar 4 órdenes (`extra.orden`; ver
+`guiones/2026-12-08-google-tiktok.json`). Perfiles inventados con "Perfiles de ejemplo".
+
 ## Videos con avatar IA (HeyGen a mano + todo lo demás automático)
 Luis prefiere la calidad de HeyGen (plan gratis, a mano). El flujo:
 1. Cada lunes GitHub (`avatar-ia.yml` → `avatar_ia.py --kit`) prepara en `kit-heygen/<num>-<personaje>/` la foto
