@@ -806,5 +806,133 @@
   "gancho": "¿Has notado que este mes tienes pocos clientes?",
   "formato": "directorio",
   "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-08-gt-barberia",
+  "fecha": "2026-12-08",
+  "giro": "barberia",
+  "gancho": "¿Has notado tiempos muertos en tu barbería? Mira lo que pasa cuando alguien te busca en Gúgol.",
+  "formato": "google-tiktok",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-08-gt-canina",
+  "fecha": "2026-12-08",
+  "giro": "canina",
+  "gancho": "¿Has notado tiempos muertos en tu estética? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+  "formato": "google-tiktok",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-08-gt-consultor",
+  "fecha": "2026-12-08",
+  "giro": "consultor",
+  "gancho": "¿Has notado tiempos muertos en tu despacho? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+  "formato": "google-tiktok",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-08-gt-dental",
+  "fecha": "2026-12-08",
+  "giro": "dental",
+  "gancho": "¿Has notado tiempos muertos en tu consultorio? Esto es lo que ven tus pacientes cuando buscan dentista.",
+  "formato": "google-tiktok",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-08-gt-entrenador",
+  "fecha": "2026-12-08",
+  "giro": "entrenador",
+  "gancho": "¿Has notado tiempos muertos en tus entrenamientos? Esto es lo que ven tus clientes cuando buscan entrenador personal.",
+  "formato": "google-tiktok",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-08-gt-especialista-dental",
+  "fecha": "2026-12-08",
+  "giro": "especialista_dental",
+  "gancho": "¿Has notado tiempos muertos en tu clínica? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+  "formato": "google-tiktok",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-08-gt-medico",
+  "fecha": "2026-12-08",
+  "giro": "medico",
+  "gancho": "¿Has notado tiempos muertos en tu consultorio? Mira lo que pasa cuando alguien te busca en Gúgol.",
+  "formato": "google-tiktok",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-08-gt-nutricion",
+  "fecha": "2026-12-08",
+  "giro": "nutricion",
+  "gancho": "¿Has notado tiempos muertos en tu consultorio? Mira lo que pasa cuando alguien te busca en Gúgol.",
+  "formato": "google-tiktok",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-08-gt-otro",
+  "fecha": "2026-12-08",
+  "giro": "otro",
+  "gancho": "¿Has notado tiempos muertos en tu negocio?",
+  "formato": "google-tiktok",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-08-gt-psicologia",
+  "fecha": "2026-12-08",
+  "giro": "psicologia",
+  "gancho": "¿Has notado tiempos muertos en tu consulta?",
+  "formato": "google-tiktok",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-08-gt-salon",
+  "fecha": "2026-12-08",
+  "giro": "salon",
+  "gancho": "¿Has notado tiempos muertos en tu salón? Esto es lo que ven tus clientas cuando buscan salón de belleza.",
+  "formato": "google-tiktok",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-08-gt-spa",
+  "fecha": "2026-12-08",
+  "giro": "spa",
+  "gancho": "¿Has notado tiempos muertos en tu spa?",
+  "formato": "google-tiktok",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-08-gt-tatuaje",
+  "fecha": "2026-12-08",
+  "giro": "tatuaje",
+  "gancho": "¿Has notado tiempos muertos en tu estudio? Esto es lo que ven tus clientes cuando buscan tatuador.",
+  "formato": "google-tiktok",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-08-gt-tutor",
+  "fecha": "2026-12-08",
+  "giro": "tutor",
+  "gancho": "¿Has notado tiempos muertos en tus clases? Mira lo que pasa cuando alguien te busca en Gúgol.",
+  "formato": "google-tiktok",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-08-gt-unas",
+  "fecha": "2026-12-08",
+  "giro": "unas",
+  "gancho": "¿Has notado tiempos muertos en tu estudio? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+  "formato": "google-tiktok",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-08-gt-veterinaria",
+  "fecha": "2026-12-08",
+  "giro": "veterinaria",
+  "gancho": "¿Has notado tiempos muertos en tu veterinaria?",
+  "formato": "google-tiktok",
+  "voz": "dora_suave"
  }
 ]
