@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-10T15:04:52+00:00",
+ "leido": "2026-12-10T16:52:50+00:00",
  "resumen": {
-  "pendientes_por_publicar": 70,
+  "pendientes_por_publicar": 69,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-confi-tatuaje",
+    "giro": "tatuaje",
+    "gancho": "11:47 p. m. Te escribe un cliente… (Confi para estudios de tatuaje)",
+    "fecha": "2026-12-10",
+    "vistas": 3,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-confi-spa",
     "giro": "spa",
@@ -153,7 +164,7 @@
     "giro": "veterinaria",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu veterinaria",
     "fecha": "2026-12-06",
-    "vistas": 10,
+    "vistas": 15,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -164,7 +175,7 @@
     "giro": "unas",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu estudio de uñas",
     "fecha": "2026-12-05",
-    "vistas": 8,
+    "vistas": 10,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -186,7 +197,7 @@
     "giro": "spa",
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu spa",
     "fecha": "2026-12-04",
-    "vistas": 2,
+    "vistas": 3,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -431,17 +442,6 @@
     "vistas": 9,
     "likes": 1,
     "compartidos": 1,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-22-comparar-lealtad",
-    "giro": "otro",
-    "gancho": "¿Ya tienes la agenda inteligente de Confirmapp? Ahora con tarjeta de lealtad",
-    "fecha": "2026-11-27",
-    "vistas": 0,
-    "likes": 0,
-    "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
    }
