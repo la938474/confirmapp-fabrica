@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-11T00:22:30+00:00",
+ "leido": "2026-12-11T02:59:22+00:00",
  "resumen": {
-  "pendientes_por_publicar": 68,
+  "pendientes_por_publicar": 67,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-confi-unas",
+    "giro": "unas",
+    "gancho": "11:47 p. m. Te escribe una clienta… (Confi para estudios de uñas)",
+    "fecha": "2026-12-11",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-confi-tutor",
     "giro": "tutor",
@@ -430,17 +441,6 @@
     "fecha": "2026-11-28",
     "vistas": 11,
     "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-22-dental-sinvscon",
-    "giro": "dental",
-    "gancho": "Mismo paciente. Misma cita. Sin vs con Confirmapp",
-    "fecha": "2026-11-27",
-    "vistas": 5,
-    "likes": 0,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
