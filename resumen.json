@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-12T02:04:06+00:00",
+ "leido": "2026-12-12T03:46:31+00:00",
  "resumen": {
-  "pendientes_por_publicar": 65,
+  "pendientes_por_publicar": 64,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-sabias-bodas",
+    "giro": "bodas",
+    "gancho": "¿Sabías que puedes saber cuántos invitados van a tu boda sin llamarle a nadie?",
+    "fecha": "2026-12-12",
+    "vistas": 114,
+    "likes": 2,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-sabias-barberia",
     "giro": "barberia",
     "gancho": "¿Sabías que tu barbería puede agendar clientes mientras tú haces un fade?",
     "fecha": "2026-12-11",
-    "vistas": 126,
+    "vistas": 127,
     "likes": 4,
     "compartidos": 0,
     "guardados": 0,
@@ -32,7 +43,7 @@
     "giro": "unas",
     "gancho": "11:47 p. m. Te escribe una clienta… (Confi para estudios de uñas)",
     "fecha": "2026-12-11",
-    "vistas": 14,
+    "vistas": 16,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "Doctor, ¿sillón vacío otra vez? Sin vs con Confirmapp",
     "fecha": "2026-11-29",
     "vistas": 11,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-22-dental-sinvscon-pro",
-    "giro": "dental",
-    "gancho": "¿Cuál consultorio eres tú? Sin vs con Confirmapp",
-    "fecha": "2026-11-28",
-    "vistas": 4,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
