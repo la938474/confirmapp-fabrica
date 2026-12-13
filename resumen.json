@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-13T03:02:04+00:00",
+ "leido": "2026-12-13T05:12:37+00:00",
  "resumen": {
   "pendientes_por_publicar": 61,
   "comentarios_7_dias": 0,
@@ -10,10 +10,10 @@
     "giro": "dental",
     "gancho": "¿Sabías que tu agenda puede trabajar mientras tú duermes? (dental)",
     "fecha": "2026-12-13",
-    "vistas": 0,
-    "likes": 0,
+    "vistas": 114,
+    "likes": 1,
     "compartidos": 0,
-    "guardados": 0,
+    "guardados": 1,
     "comentarios": 0
    },
    {
@@ -21,7 +21,7 @@
     "giro": "consultor",
     "gancho": "¿Sabías que tu despacho puede agendar asesorías mientras tú estás en junta?",
     "fecha": "2026-12-12",
-    "vistas": 24,
+    "vistas": 27,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -32,8 +32,8 @@
     "giro": "canina",
     "gancho": "¿Sabías que los dueños de perritos pueden agendar el baño a cualquier hora?",
     "fecha": "2026-12-12",
-    "vistas": 240,
-    "likes": 6,
+    "vistas": 275,
+    "likes": 7,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
@@ -43,7 +43,7 @@
     "giro": "bodas",
     "gancho": "¿Sabías que puedes saber cuántos invitados van a tu boda sin llamarle a nadie?",
     "fecha": "2026-12-12",
-    "vistas": 1232,
+    "vistas": 1233,
     "likes": 58,
     "compartidos": 3,
     "guardados": 11,
