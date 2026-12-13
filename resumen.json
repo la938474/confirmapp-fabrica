@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-13T13:44:27+00:00",
+ "leido": "2026-12-13T15:27:19+00:00",
  "resumen": {
-  "pendientes_por_publicar": 61,
+  "pendientes_por_publicar": 60,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-sabias-entrenador",
+    "giro": "entrenador",
+    "gancho": "¿Sabías que tus clientes pueden apartar su entrenamiento mientras tú das clase?",
+    "fecha": "2026-12-13",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-sabias-dental",
     "giro": "dental",
@@ -21,7 +32,7 @@
     "giro": "consultor",
     "gancho": "¿Sabías que tu despacho puede agendar asesorías mientras tú estás en junta?",
     "fecha": "2026-12-12",
-    "vistas": 30,
+    "vistas": 32,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -32,7 +43,7 @@
     "giro": "canina",
     "gancho": "¿Sabías que los dueños de perritos pueden agendar el baño a cualquier hora?",
     "fecha": "2026-12-12",
-    "vistas": 320,
+    "vistas": 328,
     "likes": 8,
     "compartidos": 0,
     "guardados": 0,
@@ -175,7 +186,7 @@
     "giro": "especialista_dental",
     "gancho": "11:47 p. m. Te escribe un paciente… (Confi para ortodoncistas y especialistas dentales)",
     "fecha": "2026-12-08",
-    "vistas": 41,
+    "vistas": 42,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -430,17 +441,6 @@
     "fecha": "2026-11-30",
     "vistas": 7,
     "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-23-tatuaje-problema",
-    "giro": "tatuaje",
-    "gancho": "Sábado, 11 am. Sesión larga apartada. Nadie llega.",
-    "fecha": "2026-11-30",
-    "vistas": 59,
-    "likes": 0,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
