@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-13T19:30:13+00:00",
+ "leido": "2026-12-13T21:18:08+00:00",
  "resumen": {
-  "pendientes_por_publicar": 60,
+  "pendientes_por_publicar": 59,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-11-30-sabias-especialista-dental",
+    "giro": "especialista_dental",
+    "gancho": "¿Sabías que tu clínica puede recordar cada cita de tus pacientes sin que tú escribas un mensaje?",
+    "fecha": "2026-12-13",
+    "vistas": 54,
+    "likes": 3,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-sabias-entrenador",
     "giro": "entrenador",
     "gancho": "¿Sabías que tus clientes pueden apartar su entrenamiento mientras tú das clase?",
     "fecha": "2026-12-13",
-    "vistas": 31,
+    "vistas": 64,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
@@ -430,17 +441,6 @@
     "fecha": "2026-11-30",
     "vistas": 10,
     "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-24-tutorial-iphone-inicio",
-    "giro": "otro",
-    "gancho": "¿Quieres Confirmapp como app en tu iPhone? Te enseño.",
-    "fecha": "2026-11-30",
-    "vistas": 7,
-    "likes": 1,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
