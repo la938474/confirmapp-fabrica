@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-17T17:14:35+00:00",
+ "leido": "2026-12-17T21:20:24+00:00",
  "resumen": {
-  "pendientes_por_publicar": 48,
+  "pendientes_por_publicar": 47,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-07-anuncio-bodas",
+    "giro": "bodas",
+    "gancho": "Tu boda es en un mes. Y muchos invitados no han contestado.",
+    "fecha": "2026-12-17",
+    "vistas": 14,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-07-anuncio-barberia",
     "giro": "barberia",
     "gancho": "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar.",
     "fecha": "2026-12-17",
-    "vistas": 1,
+    "vistas": 7,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -43,7 +54,7 @@
     "giro": "tutor",
     "gancho": "¿Sabías que tus alumnos pueden apartar su clase sin escribirte mil mensajes?",
     "fecha": "2026-12-16",
-    "vistas": 119,
+    "vistas": 120,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu spa",
     "fecha": "2026-12-04",
     "vistas": 3,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-26-salon-app-en-vivo",
-    "giro": "salon",
-    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu salón de belleza",
-    "fecha": "2026-12-04",
-    "vistas": 7,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
