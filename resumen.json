@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-17T10:59:56+00:00",
+ "leido": "2026-12-17T17:14:35+00:00",
  "resumen": {
-  "pendientes_por_publicar": 49,
+  "pendientes_por_publicar": 48,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-07-anuncio-barberia",
+    "giro": "barberia",
+    "gancho": "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar.",
+    "fecha": "2026-12-17",
+    "vistas": 1,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-11-30-sabias-veterinaria",
     "giro": "veterinaria",
@@ -175,7 +186,7 @@
     "giro": "bodas",
     "gancho": "¿Sabías que puedes saber cuántos invitados van a tu boda sin llamarle a nadie?",
     "fecha": "2026-12-12",
-    "vistas": 1238,
+    "vistas": 1243,
     "likes": 58,
     "compartidos": 3,
     "guardados": 11,
@@ -429,17 +440,6 @@
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu salón de belleza",
     "fecha": "2026-12-04",
     "vistas": 7,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-26-psicologia-app-en-vivo",
-    "giro": "psicologia",
-    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para psicólogos",
-    "fecha": "2026-12-04",
-    "vistas": 12,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
