@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-18T01:30:10+00:00",
+ "leido": "2026-12-18T08:22:28+00:00",
  "resumen": {
-  "pendientes_por_publicar": 47,
+  "pendientes_por_publicar": 46,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-07-anuncio-canina",
+    "giro": "canina",
+    "gancho": "Estás bañando a un perrito. Los dueños siguen escribiendo para agendar.",
+    "fecha": "2026-12-18",
+    "vistas": 12,
+    "likes": 1,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-07-anuncio-bodas",
     "giro": "bodas",
     "gancho": "Tu boda es en un mes. Y muchos invitados no han contestado.",
     "fecha": "2026-12-17",
-    "vistas": 29,
+    "vistas": 51,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -21,7 +32,7 @@
     "giro": "barberia",
     "gancho": "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar.",
     "fecha": "2026-12-17",
-    "vistas": 17,
+    "vistas": 41,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu estudio de tatuaje",
     "fecha": "2026-12-05",
     "vistas": 11,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-26-spa-app-en-vivo",
-    "giro": "spa",
-    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu spa",
-    "fecha": "2026-12-04",
-    "vistas": 3,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
