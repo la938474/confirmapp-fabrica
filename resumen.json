@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-18T08:22:28+00:00",
+ "leido": "2026-12-18T15:48:17+00:00",
  "resumen": {
-  "pendientes_por_publicar": 46,
+  "pendientes_por_publicar": 45,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-07-anuncio-consultor",
+    "giro": "consultor",
+    "gancho": "Estás en junta. Tus clientes quieren agendar una asesoría.",
+    "fecha": "2026-12-18",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-07-anuncio-canina",
     "giro": "canina",
@@ -21,7 +32,7 @@
     "giro": "bodas",
     "gancho": "Tu boda es en un mes. Y muchos invitados no han contestado.",
     "fecha": "2026-12-17",
-    "vistas": 51,
+    "vistas": 93,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -32,7 +43,7 @@
     "giro": "barberia",
     "gancho": "Estás haciendo un fade. Tus clientes siguen escribiendo para agendar.",
     "fecha": "2026-12-17",
-    "vistas": 41,
+    "vistas": 46,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -208,7 +219,7 @@
     "giro": "bodas",
     "gancho": "¿Sabías que puedes saber cuántos invitados van a tu boda sin llamarle a nadie?",
     "fecha": "2026-12-12",
-    "vistas": 1243,
+    "vistas": 1244,
     "likes": 58,
     "compartidos": 3,
     "guardados": 11,
@@ -429,17 +440,6 @@
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu estudio de uñas",
     "fecha": "2026-12-05",
     "vistas": 10,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-26-tatuaje-app-en-vivo",
-    "giro": "tatuaje",
-    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu estudio de tatuaje",
-    "fecha": "2026-12-05",
-    "vistas": 11,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
