@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-19T00:34:54+00:00",
+ "leido": "2026-12-19T06:19:41+00:00",
  "resumen": {
-  "pendientes_por_publicar": 44,
+  "pendientes_por_publicar": 43,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-07-anuncio-entrenador",
+    "giro": "entrenador",
+    "gancho": "Estás entrenando a alguien. Tus clientes quieren apartar su sesión.",
+    "fecha": "2026-12-19",
+    "vistas": 3,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-07-anuncio-dental",
     "giro": "dental",
     "gancho": "Tu consultorio cierra a las 7. Tus pacientes siguen escribiendo a las 11.",
     "fecha": "2026-12-18",
-    "vistas": 32,
+    "vistas": 34,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para maestros y tutores",
     "fecha": "2026-12-07",
     "vistas": 2,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-26-veterinaria-app-en-vivo",
-    "giro": "veterinaria",
-    "gancho": "¿Ya probaste la agenda inteligente de Confirmapp? · Para tu veterinaria",
-    "fecha": "2026-12-06",
-    "vistas": 15,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
