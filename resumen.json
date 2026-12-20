@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-20T13:26:11+00:00",
+ "leido": "2026-12-20T18:29:34+00:00",
  "resumen": {
-  "pendientes_por_publicar": 40,
+  "pendientes_por_publicar": 39,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-07-anuncio-otro",
+    "giro": "otro",
+    "gancho": "Cierras a las 7. Tus clientes siguen escribiendo a las 11.",
+    "fecha": "2026-12-20",
+    "vistas": 11,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-07-anuncio-nutricion",
     "giro": "nutricion",
@@ -32,7 +43,7 @@
     "giro": "especialista_dental",
     "gancho": "Terminas tu último ajuste. Tus pacientes siguen pidiendo cita en la noche.",
     "fecha": "2026-12-19",
-    "vistas": 60,
+    "vistas": 63,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -274,7 +285,7 @@
     "giro": "bodas",
     "gancho": "¿Sabías que puedes saber cuántos invitados van a tu boda sin llamarle a nadie?",
     "fecha": "2026-12-12",
-    "vistas": 1244,
+    "vistas": 1245,
     "likes": 58,
     "compartidos": 3,
     "guardados": 11,
@@ -429,17 +440,6 @@
     "gancho": "11:47 p. m. Te escribe un paciente… (Confi para dentistas)",
     "fecha": "2026-12-07",
     "vistas": 20,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-confi-consultor",
-    "giro": "consultor",
-    "gancho": "11:47 p. m. Te escribe un cliente… (Confi para consultores, abogados y contadores)",
-    "fecha": "2026-12-07",
-    "vistas": 0,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
