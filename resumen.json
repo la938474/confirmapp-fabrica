@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-21T02:12:31+00:00",
+ "leido": "2026-12-21T09:01:24+00:00",
  "resumen": {
-  "pendientes_por_publicar": 38,
+  "pendientes_por_publicar": 37,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-07-anuncio-salon",
+    "giro": "salon",
+    "gancho": "Estás con las manos en un tinte. Tus clientas siguen escribiendo para agendar.",
+    "fecha": "2026-12-21",
+    "vistas": 11,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-07-anuncio-psicologia",
     "giro": "psicologia",
     "gancho": "Estás en sesión. Tus pacientes te escriben para agendar.",
     "fecha": "2026-12-20",
-    "vistas": 18,
+    "vistas": 19,
     "likes": 0,
     "compartidos": 0,
     "guardados": 1,
@@ -429,17 +440,6 @@
     "gancho": "11:47 p. m. Te escribe un paciente… (Confi para ortodoncistas y especialistas dentales)",
     "fecha": "2026-12-08",
     "vistas": 42,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-confi-entrenador",
-    "giro": "entrenador",
-    "gancho": "11:47 p. m. Te escribe un cliente… (Confi para entrenadores)",
-    "fecha": "2026-12-07",
-    "vistas": 6,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
