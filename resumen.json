@@ -1,8 +1,8 @@
 {
- "leido": "2026-12-23T02:28:03+00:00",
+ "leido": "2026-12-23T10:13:20+00:00",
  "resumen": {
   "pendientes_por_publicar": 31,
-  "comentarios_7_dias": 4,
+  "comentarios_7_dias": 3,
   "errores": [],
   "publicados": [
    {
@@ -10,7 +10,7 @@
     "giro": "barberia",
     "gancho": "Mientras tú esperas clientes, alguien busca una barbería cerca de su casa.",
     "fecha": "2026-12-23",
-    "vistas": 0,
+    "vistas": 25,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -21,7 +21,7 @@
     "giro": "veterinaria",
     "gancho": "Tu veterinaria ya cerró. Los dueños quieren agendar la vacuna.",
     "fecha": "2026-12-22",
-    "vistas": 2,
+    "vistas": 3,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -32,7 +32,7 @@
     "giro": "unas",
     "gancho": "Tienes las manos ocupadas. Tus clientas quieren su cita ya.",
     "fecha": "2026-12-22",
-    "vistas": 30,
+    "vistas": 36,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
