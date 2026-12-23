@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-22T22:02:50+00:00",
+ "leido": "2026-12-23T02:28:03+00:00",
  "resumen": {
-  "pendientes_por_publicar": 32,
+  "pendientes_por_publicar": 31,
   "comentarios_7_dias": 4,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-dir-barberia",
+    "giro": "barberia",
+    "gancho": "Mientras tú esperas clientes, alguien busca una barbería cerca de su casa.",
+    "fecha": "2026-12-23",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-07-anuncio-veterinaria",
     "giro": "veterinaria",
     "gancho": "Tu veterinaria ya cerró. Los dueños quieren agendar la vacuna.",
     "fecha": "2026-12-22",
-    "vistas": 0,
+    "vistas": 2,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -21,7 +32,7 @@
     "giro": "unas",
     "gancho": "Tienes las manos ocupadas. Tus clientas quieren su cita ya.",
     "fecha": "2026-12-22",
-    "vistas": 28,
+    "vistas": 30,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "11:47 p. m. Te escribe una clienta… (Confi para spas)",
     "fecha": "2026-12-10",
     "vistas": 1,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-confi-salon",
-    "giro": "salon",
-    "gancho": "11:47 p. m. Te escribe una clienta… (Confi para salones de belleza)",
-    "fecha": "2026-12-09",
-    "vistas": 11,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
