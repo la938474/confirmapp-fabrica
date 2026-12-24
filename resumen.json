@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-24T18:49:10+00:00",
+ "leido": "2026-12-24T23:29:51+00:00",
  "resumen": {
-  "pendientes_por_publicar": 27,
+  "pendientes_por_publicar": 26,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-dir-especialista-dental",
+    "giro": "especialista_dental",
+    "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+    "fecha": "2026-12-24",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-dir-entrenador",
     "giro": "entrenador",
     "gancho": "¿Has notado que este mes tienes pocos clientes?",
     "fecha": "2026-12-24",
-    "vistas": 0,
+    "vistas": 1,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -430,17 +441,6 @@
     "fecha": "2026-12-11",
     "vistas": 128,
     "likes": 4,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-confi-veterinaria",
-    "giro": "veterinaria",
-    "gancho": "11:47 p. m. Te escribe una clienta… (Confi para veterinarias)",
-    "fecha": "2026-12-11",
-    "vistas": 7,
-    "likes": 0,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
