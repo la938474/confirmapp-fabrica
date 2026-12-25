@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-25T13:56:14+00:00",
+ "leido": "2026-12-25T19:53:44+00:00",
  "resumen": {
-  "pendientes_por_publicar": 25,
+  "pendientes_por_publicar": 24,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-dir-nutricion",
+    "giro": "nutricion",
+    "gancho": "¿Has notado que este mes tienes pocos pacientes?",
+    "fecha": "2026-12-25",
+    "vistas": 2,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-dir-medico",
     "giro": "medico",
@@ -21,7 +32,7 @@
     "giro": "especialista_dental",
     "gancho": "¿Has notado que este mes tienes pocos pacientes?",
     "fecha": "2026-12-24",
-    "vistas": 3,
+    "vistas": 4,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -432,17 +443,6 @@
     "likes": 8,
     "compartidos": 0,
     "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-sabias-bodas",
-    "giro": "bodas",
-    "gancho": "¿Sabías que puedes saber cuántos invitados van a tu boda sin llamarle a nadie?",
-    "fecha": "2026-12-12",
-    "vistas": 1245,
-    "likes": 58,
-    "compartidos": 3,
-    "guardados": 11,
     "comentarios": 0
    }
   ]
