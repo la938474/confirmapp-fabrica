@@ -39,6 +39,18 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans
 .m.ia{margin-left:auto;background:#d9fdd3}
 .gres{position:absolute;left:110px;right:110px;top:640px;padding:36px}
 .gres .u{font-size:26px;color:#3c4043}.gres .t{font-size:44px;color:#1a0dab;font-weight:700;margin-top:6px}.gres .s{font-size:30px;color:#4d5156;margin-top:10px}
+.kb{position:absolute;left:0;right:0;bottom:0;height:300px;background:#2b2b31;display:grid;grid-template-columns:repeat(10,1fr);gap:8px;padding:16px}
+.kb i{background:#4a4a52;border-radius:8px}
+.edi{position:absolute;bottom:260px;width:380px;height:520px;border-radius:20px 20px 0 0;background:#2a2347;border:4px solid #ffffff22}
+.edi .let{position:absolute;left:20px;right:20px;top:-60px;height:90px;border-radius:18px;display:grid;place-items:center;font-size:34px;font-weight:900;color:#fff}
+.edi .vt{position:absolute;width:110px;height:130px;border-radius:14px;background:#ffe9a8;opacity:.9}
+.billete{position:absolute;font-size:110px}
+.vacia{position:absolute;left:110px;right:110px;top:560px;padding:34px;background:#ffffff14;border:3px dashed #ffffff44;border-radius:36px}
+.vacia .g{height:26px;border-radius:13px;background:#ffffff22;margin-top:16px}
+.etq{display:inline-block;margin:16px 10px 0 0;padding:10px 18px;border-radius:14px;background:#ff6b6b33;color:#ffa8a8;font-size:28px;font-weight:800}
+.perf{position:absolute;left:110px;right:110px;top:560px;padding:0;overflow:hidden}
+.fotos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;height:220px}.fotos div{display:grid;place-items:center;font-size:90px}
+.anio{position:absolute;left:0;right:0;top:560px;text-align:center;font-size:320px;font-weight:900;color:var(--hi);letter-spacing:-8px;text-shadow:0 30px 60px #0008}
 #confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:15}
 #perro{z-index:14}
 </style></head><body><div id="bg"><div class="agua" id="agua"></div></div><div id="capas"></div><div id="sub"></div>
@@ -65,6 +77,16 @@ const H={
  conteo:e=>`<div class="cnum" data-cn>${e.n||'1'}</div><div class="ctxt">${e.t||''}</div>`,
  chat:e=>`<div class="tel"><div class="p" style="background:#efeae2"><div style="background:#075e54;color:#fff;padding:60px 24px 20px;font-size:28px;font-weight:800">🤖 Confi · ${NEG}</div>`+(e.items||[['¿Tienes lugar mañana? 🙏',0],['¡Claro! 10:00, 12:30 o 5:00 😊',1],['5:00 porfa',0],['✅ Listo, quedó mañana 5:00',1]]).map((x,i)=>`<div class="m ${x[1]?'ia':''}" data-m="${i}">${x[0]}</div>`).join('')+`</div></div>`,
  google:e=>`<div class="card gres"><div class="u">confirmapp.com.mx › n › ${NEG.toLowerCase().normalize('NFD').replace(/[^a-z ]/g,'').trim().replace(/ +/g,'-')}</div><div class="t">${NEG} · ${e.giro||'Agenda en línea'}</div><div class="s"><span style="color:#f59f00">★★★★★</span> 4.9 · Opiniones · Agenda tu cita</div></div><div class="big" style="top:1080px;font-size:54px">🔎 “${e.t||'cerca de mí'}”</div>`,
+ chatamiga:e=>`<div class="tel" style="top:470px;height:1000px"><div class="p" style="background:#111"><div style="background:#1f1f24;color:#fff;padding:60px 24px 20px;font-size:30px;font-weight:800">👩 ${e.amiga||'Amiga'}</div>`+(e.items||[['Se me rompió una muela 😩',1],['¿Conoces un buen dentista?',1],['Ve con mi dentista, ¡es buenísimo! ⭐⭐⭐⭐⭐',0]]).map((x,i)=>`<div class="m ${x[1]?'ia':''}" data-m="${i}" style="${x[1]?'':'background:#2f9e44;color:#fff'}">${x[0]}</div>`).join('')+`<div class="kb">${'<i></i>'.repeat(30)}</div></div></div>`,
+ dinero:e=>`<div class="edi" style="left:80px;top:${1660-520-260}px"><div class="let" style="background:#495057">TÚ</div><div class="vt" style="left:40px;top:80px;opacity:.3"></div><div class="vt" style="right:40px;top:80px;opacity:.3"></div></div>
+   <div class="edi" style="left:620px;top:${1660-520-260}px"><div class="let" style="background:#e03131">${e.otro||'EL DE ENFRENTE'}</div><div class="vt" style="left:40px;top:80px"></div><div class="vt" style="right:40px;top:80px"></div></div>
+   <div class="billete" data-bi style="left:300px;top:760px">${e.icono||'🧑'}</div><div class="big" style="top:520px;font-size:60px">${e.t||''}</div>`,
+ busqueda:e=>`<div class="vacia"><div style="font-size:34px;color:#cbd5e1">🔎 ${e.q||'tu negocio'}</div><div style="font-size:44px;font-weight:900;margin-top:16px">${e.nom||'Tu negocio'}</div><div class="g" style="width:70%"></div><div class="g"></div><div class="g" style="width:50%"></div>
+   <div><span class="etq" data-et="0">Sin fotos</span><span class="etq" data-et="1">Sin opiniones</span><span class="etq" data-et="2">Sin horarios</span><span class="etq" data-et="3">Sin botón para agendar</span></div></div>`,
+ perfil:e=>`<div class="card perf"><div class="fotos">${(e.fotos||['😁','🦷','👩‍⚕️']).map((f,i)=>`<div style="background:${['#ffe3e3','#e7f5ff','#ebfbee'][i]}">${f}</div>`).join('')}</div><div style="padding:30px"><div style="font-size:46px;font-weight:900">${e.nom||'Otro negocio'}</div>
+   <div style="font-size:32px;margin-top:8px"><span style="color:#f59f00">★★★★★</span> 4.9 · opiniones</div><div style="font-size:28px;color:#2f9e44;margin-top:6px">Abierto · Agenda en línea</div>
+   <div data-ag style="margin-top:22px;background:#25d366;color:#04281c;border-radius:20px;padding:22px;text-align:center;font-size:38px;font-weight:900">📅 Agendar</div></div></div>`,
+ historico:e=>`<div class="anio" data-cn style="font-size:${e.fs||320}px;line-height:.95">${e.n||'1992'}</div><div class="big" style="top:920px;font-size:${e.s||64}px;line-height:1.15">${e.t||''}</div>`,
  cta:e=>`<div class="big" style="top:600px;font-size:84px;line-height:1.08">${e.t||'Guárdalo para cuando lo necesites.'}</div><div class="big" style="top:930px"><span style="display:inline-block;background:#25d366;color:#04281c;border-radius:999px;padding:26px 54px;font-size:56px">confirmapp.com.mx</span></div><div class="big" style="top:1100px;font-size:46px">${e.s||'Comenta <span class=serif>PRUEBA</span> y te mando el link'}</div>`,
 };
 $('capas').innerHTML=ES.map((e,i)=>`<div class="blk" id="b${i}">${(H[e.b]||H.pregunta)(e)}</div>`).join('');
@@ -85,16 +107,19 @@ window.pintar=function(t,D){
     S('[data-c]').forEach(x=>{const p2=cl(u,.1,.6);x.style.transform=`scale(${.5+.5*ease(p2)}) rotate(${(1-ease(p2))*-8}deg)`;});
     S('[data-f]').forEach(x=>{const j=+x.dataset.f;x.className='nodo'+(u>.2+j*(L-.4)/5?' on':'');});
     S('[data-tb]').forEach(x=>{const j=+x.dataset.tb;x.style.height=(100*cl(u,.2+j*(L-.4)/5,.2+(j+1)*(L-.4)/5))+'%';});
-    S('[data-cn]').forEach(x=>{const p2=cl(u,0,.35);x.style.transform=`scale(${2-ease(p2)})`;});
+    S('[data-bi]').forEach(x=>{const p2=ease(cl(u,.4,L*.8));x.style.left=(260+p2*480)+'px';x.style.top=(760-Math.sin(Math.PI*p2)*200)+'px';});
+    S('[data-et]').forEach(x=>{const j=+x.dataset.et,p2=cl(u,.5+j*(L-1)/4,.8+j*(L-1)/4);x.style.opacity=p2;x.style.transform=`scale(${.7+.3*ease(p2)})`;});
+    S('[data-ag]').forEach(x=>{x.style.transform=`scale(${1+.05*Math.sin(t*6)})`;});
+    S('[data-cn]').forEach(x=>{const p2=a==0?1:cl(u,0,.35);x.style.transform=`scale(${2-ease(p2)})`;});
     S('[data-m]').forEach(x=>{const j=+x.dataset.m,p2=cl(u,.3+j*(L-.6)/4,.6+j*(L-.6)/4);x.style.opacity=p2;x.style.transform=`translateY(${(1-ease(p2))*20}px)`;});
   });
   // Confi: personaje fijo abajo, reacciona
-  const e=ES[b.esc]||{}, br={pregunta:'',olvido:'',notif:'apunta',check:'arriba',agenda:'apunta',tachas:'',carpeta:'arriba',flujo:'apunta',conteo:'apunta',chat:'apunta',google:'apunta',cta:'saluda'}[e.b]||'';
+  const e=ES[b.esc]||{}, br={chatamiga:'apunta',dinero:'',busqueda:'',perfil:'apunta',historico:'arriba',pregunta:'',olvido:'',notif:'apunta',check:'arriba',agenda:'apunta',tachas:'',carpeta:'arriba',flujo:'apunta',conteo:'apunta',chat:'apunta',google:'apunta',cta:'saluda'}[e.b]||'';
   confi(t,e.b=='cta'?540:860,1880,e.b=='cta'?1.6:1.05,br,e.b=='olvido'?.2:1,-1);
   // subtítulo: aparece palabra por palabra, la clave en cursiva dorada
   const ws=b.ws||[];let w=-1;ws.forEach((x,i)=>{if(t>=x[1])w=i;});
   const n=x=>x.toLowerCase().normalize('NFD').replace(/[^a-z0-9ñ]/g,'');
-  const g0=Math.floor(Math.max(w,0)/6)*6, pal=(t<.04&&B[0]?B[0].ws:ws.slice(g0,w+1)), off=t<.04?0:g0;
+  const g0=Math.floor(Math.max(w,0)/6)*6, cov=B[0]?(()=>{const j=B[0].ws.findIndex(x=>/[?:.]$/.test(x[0]));return B[0].ws.slice(0,j>=0&&j<9?j+1:Math.min(8,B[0].ws.length));})():[], pal=(t<.04?cov:ws.slice(g0,w+1)), off=t<.04?0:g0;
   $('sub').innerHTML=pal.map((x,i)=>CL.includes(n(x[0]))?`<i>${x[0]}</i>`:`<span class="${t<.04||i+off==w?'ya':'v'}">${x[0]}</span>`).join(' ');
 };
 pintar(0,30);
