@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* "Caricatura actuada" (estilo reels de retos/curiosidades): fondo morado de cine, título fijo arriba con una línea en
+   MAYÚSCULAS de color, estampita amarilla con lo que se dice, y en cada frase una escena donde los personajes actúan lo narrado.
+   q: d = JSON {titulo:[l1,l2], color, beats:[{t0,t1,esc,ws}], actos:[{fondo:'noche'|'dia'|'calle'|'local', el:[…], confi:{…}}], traje}
+   el: {e:'🧑'|txt|html, x,y,s, a:inicio(0-1 del acto), z:fin, mv:[x,y], sh:1 (tiembla), sp:1 (gira), sw:['🙂','😞'], b:1 (globo de chat), w:ancho, cls} */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#1a1030;font-family:Inter,system-ui,sans-serif;color:#fff}
+#tit{position:absolute;left:50px;right:50px;top:120px;text-align:center;z-index:30;text-shadow:0 6px 20px #000a}
+#tit .l1{font-size:58px;font-weight:800;line-height:1.1}#tit .l2{font-size:96px;font-weight:900;line-height:1;margin-top:6px;letter-spacing:-1px}
+.acto{position:absolute;inset:0;opacity:0;overflow:hidden}
+.esc{position:absolute;left:0;right:0;top:430px;height:1300px;transform-origin:50% 62%}
+.piso{position:absolute;left:-100px;right:-100px;bottom:0;height:420px;transform:perspective(900px) rotateX(55deg);transform-origin:50% 100%}
+.luz{position:absolute;border-radius:50%;filter:blur(60px)}
+.el{position:absolute;transform:translate(-50%,-50%);line-height:1;text-align:center;filter:drop-shadow(0 18px 18px #0007)}
+.glob{background:#fff;color:#111;border-radius:30px;padding:20px 26px;font-size:34px;font-weight:700;line-height:1.3;filter:drop-shadow(0 10px 20px #0006);white-space:normal}
+.glob.ia{background:#d9fdd3}
+.tarj{background:#fff;color:#111;border-radius:26px;padding:22px 26px;font-size:32px;font-weight:800;text-align:left;filter:drop-shadow(0 14px 24px #0008)}
+.letrero{border-radius:16px;padding:12px 24px;font-size:34px;font-weight:900;color:#fff}
+#st{position:absolute;left:50%;top:1600px;transform:translateX(-50%) rotate(-2deg);background:#ffd43b;color:#111;font-size:50px;font-weight:900;line-height:1.15;padding:16px 30px;border-radius:16px;z-index:30;box-shadow:0 10px 24px #0008;text-align:center;max-width:900px}
+#st b{color:#c92a2a}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:20}
+#perro{z-index:19}
+</style></head><body>
+<div id="tit"><div class="l1" id="l1"></div><div class="l2" id="l2"></div></div>
+<div id="actos"></div><div id="st"></div>
+<script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}');
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const COL=d.color||'#ff4d4d'; $('l1').innerHTML=(d.titulo||['',''])[0]; $('l2').innerHTML=(d.titulo||['',''])[1]; $('l2').style.color=COL;
+const FONDOS={
+ noche:`<div class="luz" style="left:640px;top:520px;width:420px;height:420px;background:#7b5cff55"></div><div style="position:absolute;left:640px;top:520px;width:300px;height:360px;border-radius:20px;background:#0c0820;border:10px solid #3a2a5a"></div><div class="el" style="left:790px;top:620px;font-size:110px">🌙</div><div class="piso" style="background:linear-gradient(#2a1d48,#140c26)"></div><div class="el" style="left:120px;top:200px;font-size:40px;opacity:.7">✨</div><div class="el" style="left:960px;top:160px;font-size:34px;opacity:.6">✨</div><div class="luz" style="left:520px;top:640px;width:260px;height:260px;background:#ffcf7a44"></div><div class="el" style="left:560px;top:760px;font-size:120px">🛋️</div><div class="el" style="left:120px;top:700px;font-size:120px">🪴</div>`,
+ dia:`<div class="luz" style="left:560px;top:420px;width:520px;height:520px;background:#ffd8a855"></div><div style="position:absolute;left:600px;top:520px;width:320px;height:380px;border-radius:20px;background:#ffe9b8;border:10px solid #c7a26b"></div><div class="el" style="left:760px;top:640px;font-size:110px">☀️</div><div class="piso" style="background:linear-gradient(#7a5236,#3d2818)"></div><div class="el" style="left:140px;top:640px;font-size:130px">🪴</div><div class="el" style="left:330px;top:420px;font-size:110px">🖼️</div>`,
+ calle:`<div style="position:absolute;left:-40px;top:430px;width:500px;height:700px;background:#3a2a5a;border-radius:20px 20px 0 0"></div><div style="position:absolute;left:620px;top:430px;width:500px;height:700px;background:#4a2a3a;border-radius:20px 20px 0 0"></div><div class="piso" style="background:linear-gradient(#3a3550,#1c1830)"></div><div class="el" style="left:540px;top:820px;font-size:110px">🌳</div><div class="el" style="left:120px;top:700px;font-size:90px">🚲</div><div class="el" style="left:980px;top:760px;font-size:90px">🪴</div>`,
+ local:`<div class="luz" style="left:200px;top:400px;width:700px;height:500px;background:#ffb86b44"></div><div style="position:absolute;left:120px;top:460px;width:840px;height:620px;border-radius:24px;background:#2d1f45;border:8px solid #4b3570"></div><div class="piso" style="background:linear-gradient(#4a3420,#24180e)"></div><div class="el" style="left:190px;top:560px;font-size:100px">🪴</div><div class="el" style="left:900px;top:560px;font-size:90px">💡</div><div class="el" style="left:540px;top:520px;font-size:90px">🖼️</div>`};
+const AC=d.actos||[];
+$('actos').innerHTML=AC.map((a,i)=>`<div class="acto" id="a${i}"><div class="esc">${FONDOS[a.fondo]||FONDOS.noche}`+(a.el||[]).map((e,j)=>{
+  const sty=`left:${e.x}px;top:${e.y}px;${e.s?`font-size:${e.s}px;`:''}${e.w?`width:${e.w}px;`:''}`;
+  const inner=e.b?`<div class="glob ${e.b==2?'ia':''}">${e.e}</div>`:e.card?`<div class="tarj">${e.e}</div>`:e.sign?`<div class="letrero" style="background:${e.sign}">${e.e}</div>`:e.e;
+  return `<div class="el" id="a${i}e${j}" style="${sty}">${inner}</div>`;}).join('')+`</div></div>`).join('');
+confiCrear(document.body,d.traje||'');
+const B=d.beats||[];
+window.pintar=function(t,D){
+  let k=0;B.forEach((b,i)=>{if(t>=b.t0)k=i;});const b=B[k]||{esc:0,t0:0,t1:D,ws:[]};
+  AC.forEach((a,i)=>{const xs=B.filter(y=>y.esc==i),A=$('a'+i);if(!xs.length){A.style.opacity=0;return;}const t0=xs[0].t0,t1=xs[xs.length-1].t1,L=t1-t0,u=t-t0;
+    if(t<t0-.02||t>t1+.02){A.style.opacity=0;return;}A.style.opacity=(t0==0?1:cl(u,0,.25))*(t>t1-.12?cl(t1+.02-t,0,.14):1);
+    const zoom=1.22+.05*cl(u,0,L);A.querySelector('.esc').style.transform=`scale(${zoom})`;
+    (a.el||[]).forEach((e,j)=>{const E=$(`a${i}e${j}`),ta=(e.a||0)*L,tz=(e.z!=null?e.z:1)*L,p=cl(u,ta,ta+.3),out=e.z!=null?cl(u,tz,tz+.25):0;
+      let x=e.x,y=e.y;if(e.mv){const m=ease(cl(u,ta,e.mz!=null?e.mz*L:L));x=e.x+(e.mv[0]-e.x)*m;y=e.y+(e.mv[1]-e.y)*m;}
+      const walk=e.mv&&cl(u,ta,e.mz!=null?e.mz*L:L)<1&&u>ta?-14*Math.abs(Math.sin(t*9)):0, sh=e.sh&&u>ta?8*Math.sin(t*40):0, rot=e.sp?u*200:(e.sh&&u>ta?6*Math.sin(t*30):0);
+      E.style.left=(x+sh)+'px';E.style.top=(y+walk)+'px';E.style.opacity=p*(1-out);E.style.transform=`translate(-50%,-50%) scale(${.6+.4*Math.min(1,p*1.2)}) rotate(${rot}deg)`;
+      if(e.sw){const n=Math.min(e.sw.length-1,Math.floor(cl(u,ta,L*.9)*e.sw.length));if(E.dataset.n!=n){E.dataset.n=n;E.innerHTML=e.sw[n];}}});
+    if(b.esc==i){const c=a.confi;if(c&&!c.no){let cx=c.x,cy=c.y;if(c.mv){const m=ease(cl(u,(c.a||0)*L,(c.mz||1)*L));cx=c.x+(c.mv[0]-c.x)*m;cy=c.y+(c.mv[1]-c.y)*m;}
+        const anda=c.mv&&cl(u,(c.a||0)*L,(c.mz||1)*L)<1;confi(t,cx,cy+430,c.s||1.3,anda?'':(c.br||''),c.dorm?0:(anda?1.4:.6),c.mira||0);
+        $('confi').style.opacity=cl(u,(c.a||0)*L,(c.a||0)*L+.25);if(c.dorm){$('confi').style.transform+=' rotate(-12deg)';}}
+      else $('confi').style.opacity=0;}
+  });
+  // estampita amarilla = lo que se dice (bloques de 4 palabras)
+  const ws=b.ws||[];let w=-1;ws.forEach((x,i)=>{if(t>=x[1])w=i;});const g0=Math.floor(Math.max(w,0)/4)*4;
+  $('st').innerHTML=w<0?'':ws.slice(g0,Math.min(ws.length,g0+4)).map((x,i)=>g0+i==w?`<b>${x[0]}</b>`:x[0]).join(' ');
+  $('st').style.opacity=w<0?0:1;
+};
+pintar(0,30);
+</script></body></html>
