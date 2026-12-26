@@ -1,0 +1,107 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Historia en 3D real (three.js): objetos con volumen, luz y sombras; cámara que se mueve; números grandes amarillos arriba y
+   subtítulo palabra por palabra abajo (estilo reels 3D). Empieza por el momento más fuerte y luego cuenta la historia.
+   q: d = JSON {beats:[{t0,t1,esc,ws}], esc:[{c:'silla'|'telefono'|'calendario'|'whats'|'check'|'llego'|'cta', top, sub}], ac, traje}
+   Licencia three.js: MIT. */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;background:#070b18;font-family:Inter,system-ui,sans-serif}
+canvas{position:absolute;left:0;top:0}
+#top{position:absolute;left:0;right:0;top:110px;text-align:center;z-index:10;color:#ffd43b;font-weight:900;font-size:150px;line-height:1;
+ text-shadow:0 0 3px #000,0 6px 0 #000,0 10px 30px #000c;letter-spacing:-2px}
+#top small{display:block;color:#fff;font-size:64px;letter-spacing:2px;margin-top:10px}
+#sub{position:absolute;left:50px;right:50px;top:1380px;text-align:center;z-index:10;font-size:76px;font-weight:900;color:#fff;
+ text-shadow:0 0 3px #000,0 5px 0 #000,3px 0 0 #000,-3px 0 0 #000,0 10px 26px #000c}
+#sub b{color:#ffd43b}
+#cta{position:absolute;left:60px;right:60px;top:300px;text-align:center;z-index:10;opacity:0;color:#fff}
+#cta h2{font-size:110px;font-weight:900;color:#ffd43b;text-shadow:0 6px 0 #000}#cta p{font-size:52px;font-weight:800;margin-top:20px}
+#cta span{display:inline-block;margin-top:40px;background:#25d366;color:#04281c;border-radius:999px;padding:26px 54px;font-size:58px;font-weight:900}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:12}
+#perro{z-index:11}
+</style></head><body><div id="top"></div><div id="sub"></div>
+<div id="cta"><h2>Confirmapp</h2><p>Que tu sillón no se quede vacío</p><span>confirmapp.com.mx</span><p style="font-size:42px">7 días gratis · sin tarjeta</p></div>
+<script src="vendor/three.min.js"></script><script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}');
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const AC=new THREE.Color(d.ac||'#12b886');
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(1080,1920);R.setPixelRatio(1);
+R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;R.toneMappingExposure=1.45;
+document.body.prepend(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color('#0a1022');S.fog=new THREE.Fog('#0a1022',14,40);
+const cam=new THREE.PerspectiveCamera(38,1080/1920,.1,100);
+const amb=new THREE.HemisphereLight('#b8c8ff','#2a1c30',1.0);S.add(amb);
+const key=new THREE.SpotLight('#fff1d6',220,40,Math.PI/6,.45,1.6);key.position.set(3,9,5);key.castShadow=true;key.shadow.mapSize.set(1024,1024);S.add(key);S.add(key.target);
+const rim=new THREE.PointLight(AC,40,20);rim.position.set(-4,3,-3);S.add(rim);
+const M=(c,r=.5,m=0,e)=>new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m,emissive:e||'#000'});
+const box=(w,h,dd,mat,r)=>{const g=new THREE.BoxGeometry(w,h,dd,1,1,1);const o=new THREE.Mesh(g,mat);o.castShadow=o.receiveShadow=true;return o;};
+// piso
+const piso=new THREE.Mesh(new THREE.PlaneGeometry(80,80),M('#1b2238',.9));piso.rotation.x=-Math.PI/2;piso.receiveShadow=true;S.add(piso);
+// ---------- sillón dental ----------
+const silla=new THREE.Group();S.add(silla);
+const tap=M(d.ac||'#12b886',.45,.05), met=M('#c9ced6',.25,.8), blanco=M('#f1f3f5',.4);
+const base=new THREE.Mesh(new THREE.CylinderGeometry(.55,.7,.35,40),met);base.position.y=.18;base.castShadow=true;silla.add(base);
+const col=new THREE.Mesh(new THREE.CylinderGeometry(.18,.18,1.1,24),met);col.position.y=.9;silla.add(col);
+const asiento=box(1.2,.28,1.6,tap);asiento.position.set(0,1.5,0);silla.add(asiento);
+const resp=box(1.15,.28,1.9,tap);resp.position.set(0,2.25,-1.35);resp.rotation.x=-1.05;silla.add(resp);
+const cab=box(.7,.22,.45,tap);cab.position.set(0,3.08,-2.0);cab.rotation.x=-1.2;silla.add(cab);
+const pies=box(1.0,.24,1.2,tap);pies.position.set(0,1.18,1.3);pies.rotation.x=.55;silla.add(pies);
+const brazo=new THREE.Mesh(new THREE.CylinderGeometry(.06,.06,2.6,12),met);brazo.position.set(1.2,3.1,-.6);brazo.rotation.z=.5;silla.add(brazo);
+const lampara=box(.7,.18,.4,blanco);lampara.position.set(.6,4.15,-.1);silla.add(lampara);
+const foco=new THREE.SpotLight('#fff6e0',0,12,Math.PI/7,.5,1.2);foco.position.set(.6,4.05,-.1);foco.target.position.set(0,1.5,0);foco.castShadow=true;silla.add(foco);silla.add(foco.target);
+// paciente (aparece al final)
+const pac=new THREE.Group();const cuerpo=new THREE.Mesh(new THREE.CapsuleGeometry(.38,1.2,8,20),M('#4c6ef5',.6));cuerpo.rotation.x=-1.0;cuerpo.position.set(0,2.05,-.5);cuerpo.castShadow=true;
+const cabeza=new THREE.Mesh(new THREE.SphereGeometry(.34,32,24),M('#e0ac69',.5));cabeza.position.set(0,2.85,-1.55);cabeza.castShadow=true;pac.add(cuerpo,cabeza);
+const pier=new THREE.Mesh(new THREE.CapsuleGeometry(.22,1.2,6,14),M('#343a40',.7));pier.rotation.x=1.0;pier.position.set(0,1.55,.95);pac.add(pier);silla.add(pac);pac.visible=false;
+// ---------- teléfono ----------
+const tel=new THREE.Group();tel.position.set(6,1.7,0);tel.rotation.x=1.2;S.add(tel);
+const cuerpoT=box(1.3,.12,2.6,M('#111318',.3,.6));cuerpoT.position.y=.06;tel.add(cuerpoT);
+function texturaTexto(lin,bg,fg,w=1024,h=512,fs=70){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');g.fillStyle=bg;g.fillRect(0,0,w,h);
+  g.fillStyle=fg;g.font=`800 ${fs}px Inter, sans-serif`;lin.forEach((l,i)=>g.fillText(l,50,110+i*(fs+30)));const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t;}
+const pantT=new THREE.Mesh(new THREE.PlaneGeometry(1.18,2.45),new THREE.MeshBasicMaterial({map:texturaTexto(['9:00','','💬 Nuevo','mensaje'],'#1b2a4a','#ffffff',512,1024,90)}));
+pantT.rotation.x=-Math.PI/2;pantT.position.y=.125;tel.add(pantT);
+const glob=new THREE.Mesh(new THREE.PlaneGeometry(3.2,1.6),new THREE.MeshBasicMaterial({map:texturaTexto(['Recordatorio · mañana 9:00','✅ Confirmar   ❌ Cancelar'],'#d9fdd3','#0b141a',1024,512,64),transparent:true}));
+glob.position.set(6,3.7,0);S.add(glob);
+// ---------- calendario de cubos ----------
+const cal=new THREE.Group();cal.position.set(-7,0,0);S.add(cal);const cubos=[];
+for(let r=0;r<5;r++)for(let c=0;c<7;c++){const o=box(.8,.8,.25,M('#dee2e6',.6));o.position.set(-2.7+c*.9,4.2-r*.9,0);cal.add(o);cubos.push(o);}
+const HUECOS=[3,9,16,22,26,31];
+// ---------- palomita ----------
+const check=new THREE.Group();check.position.set(0,0,14);S.add(check);const verde=M('#2f9e44',.35,.1,'#0a3d12');
+const c1=box(.5,1.4,.5,verde);c1.position.set(-.55,2.6,0);c1.rotation.z=.75;const c2=box(.5,2.6,.5,verde);c2.position.set(.45,3.1,0);c2.rotation.z=-.6;check.add(c1,c2);
+// lluvia de partículas (ambiente)
+const N=400,pg=new THREE.BufferGeometry(),pp=new Float32Array(N*3);for(let i=0;i<N;i++){pp[i*3]=(Math.random()-.5)*30;pp[i*3+1]=Math.random()*14;pp[i*3+2]=(Math.random()-.5)*30;}
+pg.setAttribute('position',new THREE.BufferAttribute(pp,3));const polvo=new THREE.Points(pg,new THREE.PointsMaterial({color:'#9fb7ff',size:.05,transparent:true,opacity:.6}));S.add(polvo);
+confiCrear(document.body,d.traje||'');$('confi').style.opacity=0;
+// cámara por escena: [posición, mira]
+const CAM={silla:[[7,4.8,9],[0,1.9,-.5]],telefono:[[6.6,2.4,6.5],[6,1.8,0]],calendario:[[-7,2.3,14.5],[-7,2.3,0]],whats:[[6.8,3.0,8],[6,2.6,0]],check:[[0,3.4,24],[0,2.6,14]],llego:[[-6.5,4.6,8.5],[0,1.9,-.5]],cta:[[0,6.5,15],[0,2,0]]};
+const ES=d.esc||[], B=d.beats||[];
+let antes=null;
+window.pintar=function(t,D){
+  let k=0;B.forEach((b,i)=>{if(t>=b.t0)k=i;});const b=B[k]||{esc:0,t0:0,t1:D,ws:[]}, e=ES[b.esc]||{c:'silla'}, u=t-b.t0, L=b.t1-b.t0;
+  const prev=ES[(B[k-1]||{esc:b.esc}).esc]||e, tr=ease(cl(u,0,.8)), A=CAM[prev.c]||CAM.silla, Bc=CAM[e.c]||CAM.silla;
+  const orb=.25*Math.sin(t*.35);
+  const P=A[0].map((v,i)=>v+(Bc[0][i]-v)*tr), T=A[1].map((v,i)=>v+(Bc[1][i]-v)*tr);
+  cam.position.set(P[0]+orb,P[1],P[2]-orb*.5);cam.lookAt(T[0],T[1],T[2]);
+  // estados
+  const final=e.c=='llego'||e.c=='cta';
+  pac.visible=final; foco.intensity=final?60:18+6*Math.sin(t*2);
+  key.color.set(final?'#ffe8c2':'#c8d6ff');
+  const tw=cl(t-(B.find(x=>ES[x.esc]&&ES[x.esc].c=='whats')||{t0:99}).t0,0,.6);
+  glob.scale.setScalar(.01+.6*ease(tw));glob.position.y=3.7+.1*Math.sin(t*3);glob.lookAt(cam.position);
+  pantT.material.emissiveIntensity=0;tel.rotation.z=e.c=='telefono'?.06*Math.sin(t*40):0;
+  const tc=(B.find(x=>ES[x.esc]&&ES[x.esc].c=='calendario')||{t0:99}).t0, tchk=(B.find(x=>ES[x.esc]&&ES[x.esc].c=='check')||{t0:99}).t0;
+  cubos.forEach((o,i)=>{const h=HUECOS.indexOf(i);let col='#dee2e6';if(h>=0&&t>tc+.3+h*.25)col='#e03131';if(t>tchk+.2)col=h>=0?'#2f9e44':'#b2f2bb';o.material.color.set(col);
+    o.position.z=(h>=0&&t>tc+.3+h*.25&&t<tchk)?-.3:0;});
+  check.rotation.y=t*1.2; check.scale.setScalar(t>tchk?ease(cl(t,tchk,tchk+.5)):.01);
+  const pos=polvo.geometry.attributes.position;for(let i=0;i<N;i++){let y=(pp[i*3+1]-t*.6)%14;if(y<0)y+=14;pos.array[i*3+1]=y;}pos.needsUpdate=true;
+  R.render(S,cam);
+  // textos
+  $('top').innerHTML=e.c=='cta'?'':(e.top?`${e.top}${e.sub?`<small>${e.sub}</small>`:''}`:'');
+  $('top').style.transform=`scale(${1+.12*Math.sin(Math.PI*cl(u,0,.35))})`;
+  const ws=b.ws||[];let w=-1;ws.forEach((x,i)=>{if(t>=x[1])w=i;});const g0=Math.floor(Math.max(w,0)/3)*3;
+  $('sub').innerHTML=e.c=='cta'||w<0?'':ws.slice(g0,w+1).map((x,i)=>g0+i==w?`<b>${x[0]}</b>`:x[0]).join(' ');
+  $('cta').style.opacity=e.c=='cta'?cl(u,0,.4):0;
+  if(e.c=='cta'){$('confi').style.opacity=cl(u,.2,.5);confi(t,540,1780,1.9,'saluda',1,0);} else $('confi').style.opacity=0;
+};
+pintar(0,30);
+</script></body></html>
