@@ -1,0 +1,88 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* "Tu agenda en autopiloto": visualización estilo autopiloto (camino en perspectiva, recuadros de detección, tablero).
+   q: d = JSON {beats:[{t0,t1,esc,ws}], esc:[{b:'inicio'|'detecta'|'convierte'|'colores'|'hueco'|'copiloto'|'cta'}], ac, hi, negocio, traje, clave}
+   No usa nombre ni logo de ninguna marca de autos. */
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,system-ui,sans-serif;color:#e9f1ff;background:#05070c}
+canvas{position:absolute;left:0;top:0}
+.hud{position:absolute;z-index:10}
+#modo{left:50px;top:80px;display:flex;align-items:center;gap:16px;background:#0e1a33cc;border:3px solid #3d8bfd;border-radius:999px;padding:14px 30px;font-size:34px;font-weight:800;letter-spacing:1px}
+#modo i{width:22px;height:22px;border-radius:50%;background:#3d8bfd;box-shadow:0 0 18px #3d8bfd}
+#reloj{right:50px;top:80px;font-size:54px;font-weight:800;font-variant-numeric:tabular-nums}
+#tablero{left:50%;bottom:70px;transform:translateX(-50%);display:flex;gap:18px}
+#tablero div{background:#0e1626dd;border:2px solid #ffffff22;border-radius:22px;padding:16px 24px;text-align:center;min-width:200px}
+#tablero b{display:block;font-size:52px}#tablero small{font-size:24px;color:#9fb3d1;letter-spacing:1px}
+.obj{position:absolute;z-index:6;transform-origin:50% 100%;opacity:0}
+.caja{position:relative;border-radius:16px;padding:16px 22px;font-size:30px;font-weight:800;white-space:nowrap;background:#ffffff14;border:3px solid #ffffff55;backdrop-filter:blur(2px)}
+.caja small{display:block;font-size:22px;font-weight:600;opacity:.85;margin-top:2px}
+.caja:before,.caja:after{content:'';position:absolute;width:34px;height:34px;border:5px solid var(--c,#3d8bfd)}
+.caja:before{left:-12px;top:-12px;border-right:0;border-bottom:0}.caja:after{right:-12px;bottom:-12px;border-left:0;border-top:0}
+#sub{position:absolute;left:60px;right:60px;top:190px;text-align:center;font-size:62px;font-weight:800;line-height:1.2;z-index:20;text-shadow:0 4px 18px #000}
+#sub .v{opacity:.5}#sub i{font-family:Georgia,serif;font-style:italic;color:var(--hi)}
+#cta{position:absolute;left:60px;right:60px;top:620px;text-align:center;z-index:20;opacity:0}
+#cta h2{font-size:84px;line-height:1.05}#cta h2 span{color:var(--hi)}
+#cta p{display:inline-block;margin-top:40px;background:#25d366;color:#04281c;border-radius:999px;padding:26px 54px;font-size:56px;font-weight:900}
+#cta small{display:block;margin-top:24px;font-size:42px;font-weight:700}
+#confi{position:absolute;left:0;top:0;width:240px;height:255px;transform-origin:120px 250px;z-index:8}
+#perro{z-index:7}
+</style></head><body><canvas id="cv" width="1080" height="1920"></canvas>
+<div class="hud" id="modo"><i></i>AGENDA EN AUTOPILOTO</div><div class="hud" id="reloj">9:00</div>
+<div class="hud" id="tablero"><div><b id="kc">0</b><small>CONFIRMADAS</small></div><div><b id="kp">0</b><small>PENDIENTES</small></div><div><b id="kn">0</b><small>MENSAJES</small></div></div>
+<div id="objs"></div><div id="sub"></div>
+<div id="cta"><h2>Tu agenda,<br><span>en autopiloto.</span></h2><p>confirmapp.com.mx</p><small>7 días gratis · sin tarjeta</small></div>
+<script src="confi-personaje.js"></script>
+<script>
+const q=new URLSearchParams(location.search), d=JSON.parse(q.get('d')||'{}');
+const AC=d.ac||'#3d8bfd', HI=d.hi||'#7cc4ff', CL=(d.clave||[]).map(x=>x.toLowerCase());
+document.body.style.setProperty('--hi',HI);
+const $=id=>document.getElementById(id), cl=(x,a,b)=>Math.max(0,Math.min(1,(x-a)/(b-a))), ease=x=>1-Math.pow(1-x,3);
+const cv=$('cv'), g=cv.getContext('2d'), HZ=820, VX=540;
+// objetos que aparecen en el camino: [carril -1..1, aparece (s relativo a escena), escena, texto, sub, color]
+const OB=d.objetos||[
+ [-0.55,0.3,1,'💬 Nuevo mensaje','11:42 p. m.','#9fb3d1'],[0.55,0.9,1,'💬 Nuevo mensaje','12:15 a. m.','#9fb3d1'],
+ [0,0.2,2,'📅 Cita agendada','mañana 10:00','#3d8bfd'],
+ [-0.6,0.1,3,'✅ Confirmó','10:00 · Ana','#3d8bfd'],[0.6,0.4,3,'🟡 Esperando','12:30 · Iván','#adb5bd'],[0,0.8,3,'❎ Canceló','4:00 · Luis','#ff5c5c'],
+ [0,0.3,4,'⬜ Horario libre','4:00 · se puede agendar','#7cc4ff'],[0.0,1.6,4,'📅 Nueva cita','4:00 · desde tu perfil','#3d8bfd']];
+$('objs').innerHTML=OB.map((o,i)=>`<div class="obj" id="o${i}" style="--c:${o[5]}"><div class="caja" style="border-color:${o[5]}88">${o[3]}<small>${o[4]}</small></div></div>`).join('');
+confiCrear(document.body,d.traje||'');
+const B=d.beats||[];
+function proy(x,z){const s=1/z;return [VX+x*900*s, HZ+(1920-HZ)*s*1.05, s];}
+window.pintar=function(t,D){
+  let k=0;B.forEach((b,i)=>{if(t>=b.t0)k=i;});const b=B[k]||{esc:0,t0:0,t1:D,ws:[]};
+  const ini=e=>{const x=B.find(y=>y.esc==e);return x?x.t0:99};
+  const fin=ini(6)<99?ini(6):D, vel=t*3.2;
+  // cielo y camino
+  const sky=g.createLinearGradient(0,0,0,HZ);sky.addColorStop(0,'#05070c');sky.addColorStop(1,'#0b1430');g.fillStyle=sky;g.fillRect(0,0,1080,HZ);
+  const gr=g.createLinearGradient(0,HZ,0,1920);gr.addColorStop(0,'#0a0f1c');gr.addColorStop(1,'#141c2e');g.fillStyle=gr;g.fillRect(0,HZ,1080,1920-HZ);
+  // cuadrícula del piso
+  g.strokeStyle='#ffffff0d';g.lineWidth=2;for(let i=0;i<30;i++){const z=1+((i-vel)%30+30)%30*.7,[,y]=proy(0,z);g.beginPath();g.moveTo(0,y);g.lineTo(1080,y);g.stroke();}
+  // orillas (azul) y carriles
+  const lado=(x,col,w,dash)=>{g.strokeStyle=col;g.lineWidth=w;g.setLineDash(dash||[]);g.lineDashOffset=-vel*60;g.beginPath();for(let z=1;z<=30;z+=.25){const [px,py]=proy(x,z);z==1?g.moveTo(px,py):g.lineTo(px,py);}g.stroke();g.setLineDash([]);};
+  lado(-1.15,'#3d8bfd',8);lado(1.15,'#3d8bfd',8);lado(-0.38,'#ffffff55',5,[40,50]);lado(0.38,'#ffffff55',5,[40,50]);
+  // ruta azul de Confi (se dobla hacia el hueco en la escena 4)
+  const dobla=b.esc==4?Math.sin(Math.PI*cl(t-ini(4),.3,2.2))*.0:0;
+  g.shadowColor=AC;g.shadowBlur=40;g.fillStyle=`${AC}66`;g.beginPath();for(let z=1.15;z<=14;z+=.2){const [px,py,s]=proy(-.22+dobla,z);g.lineTo(px,py);}for(let z=14;z>=1.15;z-=.2){const [px,py]=proy(.22+dobla,z);g.lineTo(px,py);}g.closePath();g.fill();g.shadowBlur=0;
+  // objetos detectados: avanzan hacia la cámara
+  const porEsc={};OB.forEach((o,i)=>{(porEsc[o[2]]=porEsc[o[2]]||[]).push(i);});
+  OB.forEach((o,i)=>{const a=ini(o[2])+o[1],e=$('o'+i),u=t-a,j=porEsc[o[2]].indexOf(i),zt=1.9+j*1.1,zz=zt+Math.max(0,7-u*9);
+    let vivo=u>0&&b.esc==o[2]&&t<fin;
+    if(o[2]==4&&j==0&&u>1.3) vivo=false;               // el horario libre se convierte en cita
+    if(!vivo){e.style.opacity=0;return;}const [px,py,s2]=proy(o[0],zz);
+    e.style.opacity=cl(u,0,.25);e.style.left=px+'px';e.style.top=py+'px';e.style.transform=`translate(-50%,-100%) scale(${Math.min(1.45,2.7*s2)})`;});
+  // tablero y reloj
+  const h=9+Math.min(10,t*.42);$('reloj').textContent=`${Math.floor(h)}:${String(Math.floor((h%1)*60)).padStart(2,'0')}`;
+  $('kn').textContent=Math.min(12,Math.floor(cl(t,ini(1),ini(3))*6)+(t>ini(4)?6:0));$('kc').textContent=t>ini(3)?(t>ini(4)+1.6?6:5):Math.floor(cl(t,ini(2),ini(3))*3);$('kp').textContent=t>ini(3)?1:0;
+  $('modo').style.boxShadow=`0 0 ${20+10*Math.sin(t*4)}px #3d8bfd88`;
+  // Confi conduce abajo al centro
+  const enCta=t>=fin;
+  confi(t,540,enCta?1700:1680,enCta?1.9:1.25,enCta?'saluda':(b.esc==5?'arriba':''),enCta?1:.35,0);
+  ['objs','tablero','modo','reloj'].forEach(id=>$(id).style.opacity=enCta?1-cl(t,fin,fin+.3):1);
+  $('cta').style.opacity=cl(t,fin,fin+.35);
+  // subtítulo
+  const ws=b.ws||[];let w=-1;ws.forEach((x,i)=>{if(t>=x[1])w=i;});
+  const n=x=>x.toLowerCase().normalize('NFD').replace(/[^a-z0-9ñ]/g,''), g0=Math.floor(Math.max(w,0)/6)*6;
+  const pal=t<.04&&B[0]?B[0].ws:(enCta?[]:ws.slice(g0,w+1)), off=t<.04?0:g0;
+  $('sub').innerHTML=pal.map((x,i)=>CL.includes(n(x[0]))?`<i>${x[0]}</i>`:`<span class="${t<.04||i+off==w?'':'v'}">${x[0]}</span>`).join(' ');
+};
+pintar(0,30);
+</script></body></html>
