@@ -1,0 +1,719 @@
+[
+ {
+  "id": "historia-general-verdad",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "otro",
+  "voz": "santa_firme",
+  "ac": "#0b5a43",
+  "hi": "#3ee6b0",
+  "traje": "",
+  "extra": {
+   "negocio": "Tu negocio",
+   "cliente": "Sofía",
+   "clave": [
+    "verdad",
+    "tiempo",
+    "confi",
+    "prueba"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "Aquí va una <span class=serif>verdad</span>"
+    },
+    {
+     "b": "chatamiga",
+     "amiga": "Cliente",
+     "items": [
+      [
+       "Hola, ¿tienes lugar hoy? 🙏",
+       1
+      ],
+      [
+       "¿Hola? 🥲",
+       1
+      ],
+      [
+       "(sin respuesta)",
+       0
+      ]
+     ]
+    },
+    {
+     "b": "flujo"
+    },
+    {
+     "b": "agenda",
+     "t": "Tu agenda de mañana"
+    },
+    {
+     "b": "cta",
+     "t": "Que ningún mensaje se quede sin contestar",
+     "s": "Comenta <span class=serif>PRUEBA</span> · 7 días gratis"
+    }
+   ]
+  },
+  "gancho": "Aquí va una verdad",
+  "texto": "x",
+  "frases": [
+   [
+    "Aquí va una verdad: muchos negocios no pierden clientes por malos… los pierden por no contestar a tiempo.",
+    0,
+    ""
+   ],
+   [
+    "Te escriben, esperan… y se van con otro.",
+    1,
+    ""
+   ],
+   [
+    "Con Confirm ap, Confi contesta, agenda, recuerda y confirma por ti.",
+    2,
+    ""
+   ],
+   [
+    "Y tu agenda se llena sola.",
+    3,
+    ""
+   ],
+   [
+    "Comenta prueba y pruébalo siete días gratis.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "historia-orto-para",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "especialista_dental",
+  "voz": "dora_clara",
+  "ac": "#364fc7",
+  "hi": "#91a7ff",
+  "traje": "especialista_dental",
+  "extra": {
+   "negocio": "Orto Brillo",
+   "cliente": "Camila",
+   "clave": [
+    "segundo",
+    "ajuste",
+    "antes",
+    "toque",
+    "prueba"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "Para un <span class=serif>segundo</span>."
+    },
+    {
+     "b": "olvido",
+     "t": "se le pasó su ajuste"
+    },
+    {
+     "b": "notif",
+     "hora": "9:00",
+     "t": "Te recordamos tu ajuste de brackets mañana a las 4:00. ¿Confirmas?"
+    },
+    {
+     "b": "check",
+     "t": "Confirmó ✅"
+    },
+    {
+     "b": "cta",
+     "t": "Cero ajustes olvidados",
+     "s": "Comenta <span class=serif>PRUEBA</span> · 7 días gratis"
+    }
+   ]
+  },
+  "gancho": "Para un segundo.",
+  "texto": "x",
+  "frases": [
+   [
+    "Para un segundo. ¿Cuántos ajustes de brackets se te pasaron este mes?",
+    0,
+    ""
+   ],
+   [
+    "Tus pacientes no lo hacen a propósito: se les olvida.",
+    1,
+    ""
+   ],
+   [
+    "Confirm ap les manda un guatsap un día antes…",
+    2,
+    ""
+   ],
+   [
+    "y confirman con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Comenta prueba y pruébalo siete días gratis.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "historia-nutri-notado",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "nutricion",
+  "voz": "alex_joven",
+  "ac": "#5c940d",
+  "hi": "#c0eb75",
+  "traje": "nutricion",
+  "extra": {
+   "negocio": "Nutri Balance Verde",
+   "cliente": "Ricardo",
+   "clave": [
+    "notado",
+    "seguimiento",
+    "olvido",
+    "solo",
+    "prueba"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "¿Alguna vez has <span class=serif>notado</span> esto?"
+    },
+    {
+     "b": "olvido",
+     "t": "la curva del olvido"
+    },
+    {
+     "b": "notif",
+     "hora": "8:30",
+     "t": "Te recordamos tu cita de seguimiento mañana a las 10:00. ¿Confirmas?"
+    },
+    {
+     "b": "check",
+     "t": "Confirmó ✅"
+    },
+    {
+     "b": "agenda",
+     "t": "Tus seguimientos"
+    },
+    {
+     "b": "cta",
+     "t": "Que nadie abandone su plan",
+     "s": "Comenta <span class=serif>PRUEBA</span> · 7 días gratis"
+    }
+   ]
+  },
+  "gancho": "¿Alguna vez has notado esto?",
+  "texto": "x",
+  "frases": [
+   [
+    "¿Alguna vez has notado que tus pacientes dejan de ir justo en el seguimiento?",
+    0,
+    ""
+   ],
+   [
+    "No es que no quieran: el cerebro olvida rapidísimo. Se llama la curva del olvido.",
+    1,
+    ""
+   ],
+   [
+    "Por eso Confirm ap les recuerda solo, un día antes, por guatsap.",
+    2,
+    ""
+   ],
+   [
+    "Y confirman con un toque.",
+    3,
+    ""
+   ],
+   [
+    "Así tus seguimientos se llenan.",
+    4,
+    ""
+   ],
+   [
+    "Comenta prueba y te mando el link.",
+    5,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "historia-tattoo-necesitas",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "tatuaje",
+  "voz": "santa_calido",
+  "ac": "#c92a2a",
+  "hi": "#ffa8a8",
+  "traje": "tatuaje",
+  "extra": {
+   "negocio": "Tinta Norte",
+   "cliente": "Bruno",
+   "clave": [
+    "necesitas",
+    "ahora",
+    "google",
+    "sola",
+    "prueba"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "Si tatúas, <span class=serif>necesitas</span> esto ahora."
+    },
+    {
+     "b": "chat",
+     "items": [
+      [
+       "¿Tienes espacio para un fine line el sábado? 🙏",
+       0
+      ],
+      [
+       "¡Sí! 12:00 o 5:00 🖋️",
+       1
+      ],
+      [
+       "5:00",
+       0
+      ],
+      [
+       "✅ Apartado, sábado 5:00",
+       1
+      ]
+     ]
+    },
+    {
+     "b": "google",
+     "giro": "Tatuador en Guadalajara",
+     "t": "tatuador cerca de mí"
+    },
+    {
+     "b": "agenda",
+     "t": "Tus sesiones"
+    },
+    {
+     "b": "cta",
+     "t": "Tú tatúa. Confi agenda.",
+     "s": "Comenta <span class=serif>PRUEBA</span> · 7 días gratis"
+    }
+   ]
+  },
+  "gancho": "Necesitas esto ahora.",
+  "texto": "x",
+  "frases": [
+   [
+    "Si tatúas, necesitas esto ahora.",
+    0,
+    ""
+   ],
+   [
+    "Alguien quiere apartar sesión mientras tú estás tatuando… y Confi le contesta y le aparta su lugar.",
+    1,
+    ""
+   ],
+   [
+    "Además, apareces en Gúgol cuando buscan tatuador cerca.",
+    2,
+    ""
+   ],
+   [
+    "Y tu agenda se llena sola.",
+    3,
+    ""
+   ],
+   [
+    "Comenta prueba y te mando el link.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "historia-canina-acuerdo",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "canina",
+  "voz": "dora_brillante",
+  "ac": "#d9480f",
+  "hi": "#ffd43b",
+  "traje": "canina",
+  "extra": {
+   "negocio": "Patitas Felices",
+   "cliente": "Paola",
+   "clave": [
+    "acuerdo",
+    "trabajo",
+    "confi",
+    "prueba"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "Puede que no estés de <span class=serif>acuerdo</span>, pero…"
+    },
+    {
+     "b": "tachas",
+     "items": [
+      [
+       "💬",
+       "Contestar WhatsApp"
+      ],
+      [
+       "📞",
+       "Confirmar citas"
+      ],
+      [
+       "📒",
+       "Recordar a cada dueño"
+      ]
+     ]
+    },
+    {
+     "b": "flujo",
+     "items": [
+      [
+       "💬",
+       "Te escriben"
+      ],
+      [
+       "🤖",
+       "Confi contesta"
+      ],
+      [
+       "📅",
+       "Se agenda"
+      ],
+      [
+       "⏰",
+       "Recordatorio"
+      ],
+      [
+       "✅",
+       "Confirma"
+      ]
+     ]
+    },
+    {
+     "b": "cta",
+     "t": "Tú baña perritos. Confi contesta. 🐶",
+     "s": "Comenta <span class=serif>PRUEBA</span> · 7 días gratis"
+    }
+   ]
+  },
+  "gancho": "Puede que no estés de acuerdo con esto, pero…",
+  "texto": "x",
+  "frases": [
+   [
+    "Puede que no estés de acuerdo con esto, pero… contestar guatsap no debería ser tu trabajo.",
+    0,
+    ""
+   ],
+   [
+    "Ni confirmar citas, ni recordarle a cada dueño.",
+    1,
+    ""
+   ],
+   [
+    "Con Confirm ap, Confi contesta, agenda, recuerda, y el dueño confirma con un toque.",
+    2,
+    ""
+   ],
+   [
+    "Comenta prueba y pruébalo siete días gratis.",
+    3,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "historia-tutor-cuenta",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "tutor",
+  "voz": "dora_suave",
+  "ac": "#2b3a9e",
+  "hi": "#ffd43b",
+  "traje": "tutor",
+  "extra": {
+   "negocio": "Tutorías Brújula",
+   "cliente": "Emilio",
+   "clave": [
+    "cuenta",
+    "solos",
+    "google",
+    "prueba"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "Acabo de darme <span class=serif>cuenta</span> de esto…"
+    },
+    {
+     "b": "google",
+     "giro": "Clases de matemáticas",
+     "t": "clases de matemáticas cerca de mí"
+    },
+    {
+     "b": "chat",
+     "items": [
+      [
+       "¿Hay clase el martes? 📚",
+       0
+      ],
+      [
+       "¡Sí! 4:00 o 6:00 ✏️",
+       1
+      ],
+      [
+       "6:00",
+       0
+      ],
+      [
+       "✅ Apartada, martes 6:00",
+       1
+      ]
+     ]
+    },
+    {
+     "b": "agenda",
+     "t": "Tus clases"
+    },
+    {
+     "b": "cta",
+     "t": "Tus clases se llenan solas",
+     "s": "Comenta <span class=serif>PRUEBA</span> · 7 días gratis"
+    }
+   ]
+  },
+  "gancho": "Acabo de darme cuenta de esto y te lo cuento.",
+  "texto": "x",
+  "frases": [
+   [
+    "Acabo de darme cuenta de esto, y te lo cuento.",
+    0,
+    ""
+   ],
+   [
+    "Los papás buscan clases de matemáticas cerca… y te pueden encontrar en Gúgol y en el buscador de Confirm ap.",
+    1,
+    ""
+   ],
+   [
+    "Ahí apartan la clase solos, y Confi les contesta por guatsap.",
+    2,
+    ""
+   ],
+   [
+    "Y tus clases se llenan.",
+    3,
+    ""
+   ],
+   [
+    "Comenta prueba y te mando el link.",
+    4,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "historia-coach-sinenterarse",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "entrenador",
+  "voz": "alex_grave",
+  "ac": "#2b8a3e",
+  "hi": "#a9e34b",
+  "traje": "entrenador",
+  "extra": {
+   "negocio": "Coach Iván Fit",
+   "cliente": "Laura",
+   "clave": [
+    "enterarse",
+    "enteraste",
+    "abandonada",
+    "tuyo"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "Así pierde un entrenador a un cliente… <span class=serif>sin enterarse</span>"
+    },
+    {
+     "b": "chatamiga",
+     "items": [
+      [
+       "Quiero empezar a entrenar 💪",
+       1
+      ],
+      [
+       "¿Conoces un buen coach?",
+       1
+      ],
+      [
+       "Ve con el mío, ¡es buenísimo! ⭐⭐⭐⭐⭐",
+       0
+      ]
+     ]
+    },
+    {
+     "b": "dinero",
+     "icono": "🏃",
+     "t": "Tu mejor cliente…"
+    },
+    {
+     "b": "busqueda",
+     "q": "entrenador personal",
+     "nom": "Tu perfil de entrenador"
+    },
+    {
+     "b": "perfil",
+     "nom": "Coach de enfrente",
+     "fotos": [
+      "🏋️",
+      "💪",
+      "🤸"
+     ]
+    },
+    {
+     "b": "cta",
+     "t": "Con Confirmapp, ese perfil puede ser <span class=serif>el tuyo</span>",
+     "s": "Prende «Aparecer en el buscador de Confirmapp y Google»"
+    }
+   ]
+  },
+  "gancho": "Así pierde un entrenador a un cliente sin enterarse",
+  "texto": "x",
+  "frases": [
+   [
+    "Así pierde un entrenador a un cliente… sin enterarse.",
+    0,
+    ""
+   ],
+   [
+    "Alguien le escribe a su amiga: quiero empezar a entrenar, ¿conoces un buen coach?",
+    1,
+    ""
+   ],
+   [
+    "Tu mejor cliente pudo ser él… pero se va con otro. Y tú ni te enteraste.",
+    2,
+    ""
+   ],
+   [
+    "Te buscó en internet, y encontró un perfil abandonado: sin fotos, sin opiniones, sin horarios.",
+    3,
+    ""
+   ],
+   [
+    "Justo arriba, otro coach: con fotos, opiniones y botón para agendar.",
+    4,
+    ""
+   ],
+   [
+    "Con Confirm ap, ese perfil puede ser el tuyo. Prende: aparecer en el buscador de Confirm ap y Gúgol.",
+    5,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "historia-consultor-dentro",
+  "pagina": "historia.html",
+  "formato": "historia",
+  "giro": "consultor",
+  "voz": "santa_firme",
+  "ac": "#0b3d91",
+  "hi": "#74c0fc",
+  "traje": "consultor",
+  "extra": {
+   "negocio": "Despacho Olmos",
+   "cliente": "Arturo",
+   "clave": [
+    "dentro",
+    "confi",
+    "google",
+    "junta",
+    "prueba"
+   ],
+   "esc": [
+    {
+     "b": "pregunta",
+     "t": "Así funciona un despacho <span class=serif>por dentro</span>"
+    },
+    {
+     "b": "flujo",
+     "items": [
+      [
+       "💬",
+       "Te escriben"
+      ],
+      [
+       "🤖",
+       "Confi contesta"
+      ],
+      [
+       "📅",
+       "Se agenda"
+      ],
+      [
+       "⏰",
+       "Recordatorio"
+      ],
+      [
+       "✅",
+       "Confirma"
+      ]
+     ]
+    },
+    {
+     "b": "google",
+     "giro": "Contador en Querétaro",
+     "t": "contador cerca de mí"
+    },
+    {
+     "b": "conteo",
+     "n": "24/7",
+     "t": "aunque estés en junta 💼"
+    },
+    {
+     "b": "cta",
+     "t": "Guárdalo para cuando lo necesites",
+     "s": "Comenta <span class=serif>PRUEBA</span> · 7 días gratis"
+    }
+   ]
+  },
+  "gancho": "Así funciona un despacho por dentro",
+  "texto": "x",
+  "frases": [
+   [
+    "Si tienes un despacho, esto es lo que pasa por dentro de Confirm ap.",
+    0,
+    ""
+   ],
+   [
+    "Te escriben por guatsap… Confi contesta… la asesoría se agenda… un día antes llega el recordatorio… y tu cliente confirma.",
+    1,
+    ""
+   ],
+   [
+    "Además, apareces en Gúgol cuando buscan contador cerca.",
+    2,
+    ""
+   ],
+   [
+    "Todo esto, veinticuatro siete, aunque estés en junta.",
+    3,
+    ""
+   ],
+   [
+    "Guárdalo, y comenta prueba para probarlo siete días gratis.",
+    4,
+    ""
+   ]
+  ]
+ }
+]

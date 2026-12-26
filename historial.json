@@ -934,5 +934,133 @@
   "gancho": "¿Has notado tiempos muertos en tu veterinaria?",
   "formato": "google-tiktok",
   "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-25-cuento-dental-sinenterarse",
+  "fecha": "2026-12-25",
+  "giro": "dental",
+  "gancho": "Así pierde un dentista a un paciente sin enterarse",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-curioso-medico-olvido",
+  "fecha": "2026-12-25",
+  "giro": "medico",
+  "gancho": "Dato curioso: tu cerebro está hecho para olvidar",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-curioso-spa-whatsapp",
+  "fecha": "2026-12-25",
+  "giro": "spa",
+  "gancho": "Dato curioso: 9 de cada 10 mexicanos en internet lo usan para mandar mensajes",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-gancho-psico-nadie",
+  "fecha": "2026-12-25",
+  "giro": "psicologia",
+  "gancho": "Nadie menciona esto.",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-gancho-salon-ojala",
+  "fecha": "2026-12-25",
+  "giro": "salon",
+  "gancho": "Ojalá hubiera sabido esto antes.",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-gancho-unas-horas",
+  "fecha": "2026-12-25",
+  "giro": "unas",
+  "gancho": "Déjame ahorrarte horas.",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-gancho-vet-sorprender",
+  "fecha": "2026-12-25",
+  "giro": "veterinaria",
+  "gancho": "Esto puede sorprenderte.",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-barberia-lepedi",
+  "fecha": "2026-12-25",
+  "giro": "barberia",
+  "gancho": "Le pedí a Confi que me agendara a los clientes de esta noche… y me entregó esto",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-canina-acuerdo",
+  "fecha": "2026-12-25",
+  "giro": "canina",
+  "gancho": "Puede que no estés de acuerdo con esto, pero…",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-coach-sinenterarse",
+  "fecha": "2026-12-25",
+  "giro": "entrenador",
+  "gancho": "Así pierde un entrenador a un cliente sin enterarse",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-consultor-dentro",
+  "fecha": "2026-12-25",
+  "giro": "consultor",
+  "gancho": "Así funciona un despacho por dentro",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-general-verdad",
+  "fecha": "2026-12-25",
+  "giro": "otro",
+  "gancho": "Aquí va una verdad",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-nutri-notado",
+  "fecha": "2026-12-25",
+  "giro": "nutricion",
+  "gancho": "¿Alguna vez has notado esto?",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-orto-para",
+  "fecha": "2026-12-25",
+  "giro": "especialista_dental",
+  "gancho": "Para un segundo.",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-tattoo-necesitas",
+  "fecha": "2026-12-25",
+  "giro": "tatuaje",
+  "gancho": "Si tatúas, necesitas esto ahora.",
+  "formato": "historia",
+  "voz": ""
+ },
+ {
+  "id": "2026-12-25-historia-tutor-cuenta",
+  "fecha": "2026-12-25",
+  "giro": "tutor",
+  "gancho": "Acabo de darme cuenta de esto y te lo cuento.",
+  "formato": "historia",
+  "voz": ""
  }
 ]
