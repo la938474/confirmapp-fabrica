@@ -188,6 +188,16 @@ buscador genérico (sin logo de Google) con resultado confirmapp.com.mx › n �
 opiniones y Agendar. Siempre empezar con "¿Has notado tiempos muertos en …?". Rotar 4 órdenes (`extra.orden`; ver
 `guiones/2026-12-08-google-tiktok.json`). Perfiles inventados con "Perfiles de ejemplo".
 
+## Molde "historia" (Luis lo aprobó el 25-dic: el que más vistas da)
+`"pagina": "historia.html"` (o `camino.html`, igual pero Confi camina por un mundo) con `python3 fabrica.py sabias`.
+Ganchos de la lista de Luis (rotar, nunca el mismo seguido): "Nadie menciona esto." · "Ojalá hubiera sabido esto antes." ·
+"Para un segundo." · "¿Alguna vez has notado esto?" · "Aquí va una verdad." · "Déjame ahorrarte horas." · "Esto puede
+sorprenderte." · "Necesitas esto ahora." · "Puede que no estés de acuerdo con esto, pero…" · "Acabo de darme cuenta de esto y
+te lo cuento." · y los de historia: "Así pierde un <giro> a un cliente… sin enterarse", "Le pedí a Confi… y me entregó esto",
+"Así funciona por dentro", "Dato curioso: …". Datos curiosos SOLO verificados (curva del olvido de Ebbinghaus; ENDUTIH: 9 de
+cada 10 mexicanos que usan internet lo usan para mensajes). Bloques: pregunta, olvido, notif, check, agenda, tachas, carpeta,
+flujo, conteo, chat, google, chatamiga, dinero, busqueda, perfil, historico, cta. 15–30 s. Ejemplo: `guiones/2026-12-25-historia.json`.
+
 ## Videos con avatar IA (HeyGen a mano + todo lo demás automático)
 Luis prefiere la calidad de HeyGen (plan gratis, a mano). El flujo:
 1. Cada lunes GitHub (`avatar-ia.yml` → `avatar_ia.py --kit`) prepara en `kit-heygen/<num>-<personaje>/` la foto
