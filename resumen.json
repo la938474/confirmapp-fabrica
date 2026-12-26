@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-26T00:07:14+00:00",
+ "leido": "2026-12-26T06:00:13+00:00",
  "resumen": {
-  "pendientes_por_publicar": 23,
+  "pendientes_por_publicar": 38,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-dir-psicologia",
+    "giro": "psicologia",
+    "gancho": "Mientras tú esperas pacientes, alguien está buscando un psicólogo cerca de su casa.",
+    "fecha": "2026-12-26",
+    "vistas": 5,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-dir-otro",
     "giro": "otro",
     "gancho": "Mientras tú esperas clientes, alguien está buscando un lugar para su cita cerca de su casa.",
     "fecha": "2026-12-25",
-    "vistas": 0,
+    "vistas": 1,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -21,7 +32,7 @@
     "giro": "nutricion",
     "gancho": "¿Has notado que este mes tienes pocos pacientes?",
     "fecha": "2026-12-25",
-    "vistas": 2,
+    "vistas": 4,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -32,7 +43,7 @@
     "giro": "medico",
     "gancho": "Mientras tú esperas pacientes, alguien está buscando un médico cerca de su casa.",
     "fecha": "2026-12-25",
-    "vistas": 10,
+    "vistas": 11,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -432,17 +443,6 @@
     "likes": 1,
     "compartidos": 0,
     "guardados": 1,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-sabias-consultor",
-    "giro": "consultor",
-    "gancho": "¿Sabías que tu despacho puede agendar asesorías mientras tú estás en junta?",
-    "fecha": "2026-12-12",
-    "vistas": 33,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
     "comentarios": 0
    }
   ]
