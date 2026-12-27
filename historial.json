@@ -1190,5 +1190,133 @@
   "gancho": "Datos interesantes que no sabías",
   "formato": "3d",
   "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-26-3d-barberia-tips",
+  "fecha": "2026-12-26",
+  "giro": "barberia",
+  "gancho": "Dato interesante + 3 tips para que no te dejen la silla vacía",
+  "formato": "3d-tips",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-26-3d-canina-tips",
+  "fecha": "2026-12-26",
+  "giro": "canina",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-26-3d-consultor-tips",
+  "fecha": "2026-12-26",
+  "giro": "consultor",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-26-3d-dental-tips",
+  "fecha": "2026-12-26",
+  "giro": "dental",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-26-3d-entrenador-tips",
+  "fecha": "2026-12-26",
+  "giro": "entrenador",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-26-3d-especialista_dental-tips",
+  "fecha": "2026-12-26",
+  "giro": "especialista_dental",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-26-3d-medico-tips",
+  "fecha": "2026-12-26",
+  "giro": "medico",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-26-3d-nutricion-tips",
+  "fecha": "2026-12-26",
+  "giro": "nutricion",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-26-3d-otro-tips",
+  "fecha": "2026-12-26",
+  "giro": "otro",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-26-3d-psicologia-tips",
+  "fecha": "2026-12-26",
+  "giro": "psicologia",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-26-3d-salon-tips",
+  "fecha": "2026-12-26",
+  "giro": "salon",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-26-3d-spa-tips",
+  "fecha": "2026-12-26",
+  "giro": "spa",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-26-3d-tatuaje-tips",
+  "fecha": "2026-12-26",
+  "giro": "tatuaje",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-26-3d-tutor-tips",
+  "fecha": "2026-12-26",
+  "giro": "tutor",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-26-3d-unas-tips",
+  "fecha": "2026-12-26",
+  "giro": "unas",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-26-3d-veterinaria-tips",
+  "fecha": "2026-12-26",
+  "giro": "veterinaria",
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "formato": "3d-tips",
+  "voz": "santa_firme"
  }
 ]
