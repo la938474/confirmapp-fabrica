@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-27T08:54:45+00:00",
+ "leido": "2026-12-27T16:16:36+00:00",
  "resumen": {
-  "pendientes_por_publicar": 67,
+  "pendientes_por_publicar": 66,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-dir-tutor",
+    "giro": "tutor",
+    "gancho": "Mientras tú esperas alumnos, alguien está buscando un maestro cerca de su casa.",
+    "fecha": "2026-12-27",
+    "vistas": 2,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-dir-tatuaje",
     "giro": "tatuaje",
@@ -429,17 +440,6 @@
     "gancho": "¿Sabías que puedes recordarle su cita a cada paciente sin mandar un solo mensaje?",
     "fecha": "2026-12-14",
     "vistas": 14,
-    "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-sabias-medico",
-    "giro": "medico",
-    "gancho": "¿Sabías que tu consultorio puede agendar citas aunque ya hayas cerrado?",
-    "fecha": "2026-12-14",
-    "vistas": 165,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
