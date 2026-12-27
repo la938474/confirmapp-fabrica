@@ -1062,5 +1062,133 @@
   "gancho": "Acabo de darme cuenta de esto y te lo cuento.",
   "formato": "historia",
   "voz": ""
+ },
+ {
+  "id": "2026-12-26-3d-barberia-datos",
+  "fecha": "2026-12-26",
+  "giro": "barberia",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-26-3d-canina-datos",
+  "fecha": "2026-12-26",
+  "giro": "canina",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-26-3d-consultor-datos",
+  "fecha": "2026-12-26",
+  "giro": "consultor",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-26-3d-dental-datos",
+  "fecha": "2026-12-26",
+  "giro": "dental",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "santa_firme"
+ },
+ {
+  "id": "2026-12-26-3d-entrenador-datos",
+  "fecha": "2026-12-26",
+  "giro": "entrenador",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-26-3d-especialista_dental-datos",
+  "fecha": "2026-12-26",
+  "giro": "especialista_dental",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-26-3d-general-funciones",
+  "fecha": "2026-12-26",
+  "giro": "otro",
+  "gancho": "Todo lo que hace Confirmapp (y 2 datos interesantes)",
+  "formato": "3d",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-26-3d-medico-datos",
+  "fecha": "2026-12-26",
+  "giro": "medico",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "alex_grave"
+ },
+ {
+  "id": "2026-12-26-3d-nutricion-datos",
+  "fecha": "2026-12-26",
+  "giro": "nutricion",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-26-3d-psicologia-datos",
+  "fecha": "2026-12-26",
+  "giro": "psicologia",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "dora_suave"
+ },
+ {
+  "id": "2026-12-26-3d-salon-datos",
+  "fecha": "2026-12-26",
+  "giro": "salon",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "dora_brillante"
+ },
+ {
+  "id": "2026-12-26-3d-spa-datos",
+  "fecha": "2026-12-26",
+  "giro": "spa",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "santa_calido"
+ },
+ {
+  "id": "2026-12-26-3d-tatuaje-datos",
+  "fecha": "2026-12-26",
+  "giro": "tatuaje",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-26-3d-tutor-datos",
+  "fecha": "2026-12-26",
+  "giro": "tutor",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "alex_joven"
+ },
+ {
+  "id": "2026-12-26-3d-unas-datos",
+  "fecha": "2026-12-26",
+  "giro": "unas",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "dora_clara"
+ },
+ {
+  "id": "2026-12-26-3d-veterinaria-datos",
+  "fecha": "2026-12-26",
+  "giro": "veterinaria",
+  "gancho": "Datos interesantes que no sabías",
+  "formato": "3d",
+  "voz": "santa_firme"
  }
 ]
