@@ -1,0 +1,1590 @@
+[
+ {
+  "id": "3d-dental-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "dental",
+  "voz": "santa_firme",
+  "traje": "dental",
+  "extra": {
+   "obj": "dental",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "9,000 AÑOS",
+     "sub": "YA HABÍA DENTISTAS"
+    },
+    {
+     "c": "detalle",
+     "top": "1839",
+     "sub": "NACE EL «OK»"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "link",
+     "top": "AUTOAGENDA",
+     "sub": "TU LINK 24/7"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu sillón no se quede vacío",
+   "busca": "dentista cerca de mí",
+   "ac": "#0ca678"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para dentistas 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tu link de autoagenda deja que elijan su horario.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #dentista #odontologia #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: hace unos nueve mil años, en lo que hoy es Pakistán, ya taladraban muelas.",
+    0,
+    ""
+   ],
+   [
+    "Y el oquéi nació como broma en un periódico de Boston, en mil ochocientos treinta y nueve. Hoy es lo que te contesta tu paciente.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu paciente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con tu link de autoagenda, tu paciente escoge su horario libre… aunque sean las once de la noche.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu sillón ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-especialista_dental-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "especialista_dental",
+  "voz": "dora_suave",
+  "traje": "especialista_dental",
+  "extra": {
+   "obj": "diente",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ESMALTE",
+     "sub": "LO MÁS DURO DEL CUERPO"
+    },
+    {
+     "c": "detalle",
+     "top": "1728",
+     "sub": "PIERRE FAUCHARD"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "magic",
+     "top": "MAGIC",
+     "sub": "ESCRIBE CON EL DEDO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu sillón no se quede vacío",
+   "busca": "ortodoncista cerca de mí",
+   "ac": "#0ca678"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para ortodoncistas y especialistas dentales 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y con Magic escribes la cita con el dedo.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#sabiasque #ortodoncia #dentista #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el esmalte de tus dientes es lo más duro de todo tu cuerpo.",
+    0,
+    ""
+   ],
+   [
+    "Y en mil setecientos veintiocho, Pierre Fosshar publicó el libro que lo volvió el padre de la odontología moderna.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu paciente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con Máyic escribes la cita con el dedo, como en tu libreta… y se agenda sola.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu sillón ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-barberia-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "barberia",
+  "voz": "alex_grave",
+  "traje": "barberia",
+  "extra": {
+   "obj": "barberia",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ROJO Y BLANCO",
+     "sub": "EL POSTE DE BARBERÍA"
+    },
+    {
+     "c": "detalle",
+     "top": "1.25 CM",
+     "sub": "CRECE TU PELO AL MES"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "link",
+     "top": "AUTOAGENDA",
+     "sub": "TU LINK 24/7"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu silla no se quede vacía",
+   "busca": "barbería cerca de mí",
+   "ac": "#1864ab"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para barberías 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tu link de autoagenda deja que elijan su horario.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#curiosidades #barberia #barber #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el poste rojo y blanco viene de cuando los barberos también hacían sangrías y sacaban muelas.",
+    0,
+    ""
+   ],
+   [
+    "Y el pelo crece más o menos un centímetro al mes. O sea: tu cliente siempre va a volver.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu cliente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con tu link de autoagenda, tu cliente escoge su horario libre… aunque sean las once de la noche.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu silla ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-salon-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "salon",
+  "voz": "dora_brillante",
+  "traje": "salon",
+  "extra": {
+   "obj": "salon",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "100,000",
+     "sub": "CABELLOS EN TU CABEZA"
+    },
+    {
+     "c": "detalle",
+     "top": "1 CM",
+     "sub": "CRECE CADA MES"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "perfil",
+     "top": "BUSCADOR",
+     "sub": "CONFIRMAPP Y GOOGLE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu silla no se quede vacía",
+   "busca": "salón de belleza cerca de mí",
+   "ac": "#c2255c"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para salones de belleza 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tu perfil público aparece en el buscador de Confirmapp y Google.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #salondebelleza #estilista #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: en la cabeza tenemos alrededor de cien mil cabellos.",
+    0,
+    ""
+   ],
+   [
+    "Y cada uno crece como un centímetro al mes. Tu clienta siempre va a necesitar volver.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu clienta se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con tu perfil público apareces en el buscador de Confirm ap y Gúgol, para que puedan encontrarte y agendar.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu silla ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-unas-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "unas",
+  "voz": "dora_clara",
+  "traje": "unas",
+  "extra": {
+   "obj": "unas",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "3.5 MM",
+     "sub": "CRECEN TUS UÑAS AL MES"
+    },
+    {
+     "c": "detalle",
+     "top": "LA MITAD",
+     "sub": "LAS DE LOS PIES"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "lealtad",
+     "top": "LEALTAD",
+     "sub": "TARJETA CON SELLOS"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "uñas cerca de mí",
+   "ac": "#e64980"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para estudios de uñas 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tarjeta de lealtad con sellos.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #unas #nailart #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: las uñas de las manos crecen unos tres milímetros y medio al mes.",
+    0,
+    ""
+   ],
+   [
+    "Y las de los pies… a menos de la mitad de esa velocidad.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu clienta se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con la tarjeta de lealtad, cada visita suma un sello hasta su premio.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu mesa ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-spa-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "spa",
+  "voz": "santa_calido",
+  "traje": "spa",
+  "extra": {
+   "obj": "spa",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "SPA",
+     "sub": "ES UN PUEBLO DE BÉLGICA"
+    },
+    {
+     "c": "detalle",
+     "top": "AGUAS",
+     "sub": "MINERALES"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "chat",
+     "top": "2:00 A. M.",
+     "sub": "CONFIRCHAT IA"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu cabina no se quede vacía",
+   "busca": "spa cerca de mí",
+   "ac": "#0c8599"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para spas 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y ConfirChat IA contesta tu WhatsApp y agenda 24/7.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#sabiasque #spa #masajes #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la palabra spa viene de Spa, un pueblo de Bélgica famoso por sus aguas minerales.",
+    0,
+    ""
+   ],
+   [
+    "O sea, cada vez que dices voy al spa… estás nombrando un pueblo belga.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu cliente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y si alguien escribe a las dos de la mañana, Confirchat i a le contesta… y le agenda.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu cabina ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-medico-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "medico",
+  "voz": "alex_grave",
+  "traje": "medico",
+  "extra": {
+   "obj": "medico",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1816",
+     "sub": "NACE EL ESTETOSCOPIO"
+    },
+    {
+     "c": "detalle",
+     "top": "PAPEL",
+     "sub": "ENROLLADO"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "link",
+     "top": "AUTOAGENDA",
+     "sub": "TU LINK 24/7"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consultorio no tenga huecos",
+   "busca": "médico cerca de mí",
+   "ac": "#1971c2"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para consultorios médicos 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tu link de autoagenda deja que elijan su horario.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#curiosidades #medico #consultoriomedico #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el estetoscopio se inventó en mil ochocientos dieciséis… porque al médico le dio pena pegar la oreja al pecho de su paciente.",
+    0,
+    ""
+   ],
+   [
+    "Su primer estetoscopio fue… una hoja de papel enrollada.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu paciente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con tu link de autoagenda, tu paciente escoge su horario libre… aunque sean las once de la noche.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu consultorio ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-psicologia-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "psicologia",
+  "voz": "dora_suave",
+  "traje": "psicologia",
+  "extra": {
+   "obj": "psicologia",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ZEIGARNIK",
+     "sub": "EL EFECTO"
+    },
+    {
+     "c": "detalle",
+     "top": "\"SÍ, AHÍ ESTARÉ\"",
+     "sub": "COMPROMISO"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "magic",
+     "top": "MAGIC",
+     "sub": "ESCRIBE CON EL DEDO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consultorio no tenga huecos",
+   "busca": "psicólogo cerca de mí",
+   "ac": "#7048e8"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para psicólogos 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y con Magic escribes la cita con el dedo.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #psicologia #psicologo #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: recordamos mejor lo que dejamos pendiente que lo que ya terminamos. Se llama efecto Zeigárnik.",
+    0,
+    ""
+   ],
+   [
+    "Y cuando alguien dice: sí, ahí estaré… es más probable que cumpla. En psicología se llama compromiso.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu paciente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con Máyic escribes la cita con el dedo, como en tu libreta… y se agenda sola.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu consultorio ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-nutricion-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "nutricion",
+  "voz": "dora_clara",
+  "traje": "nutricion",
+  "extra": {
+   "obj": "nutricion",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "PLÁTANO",
+     "sub": "ES UNA BAYA"
+    },
+    {
+     "c": "detalle",
+     "top": "LA FRESA",
+     "sub": "NO LO ES"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "perfil",
+     "top": "BUSCADOR",
+     "sub": "CONFIRMAPP Y GOOGLE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consulta no tenga huecos",
+   "busca": "nutriólogo cerca de mí",
+   "ac": "#5c940d"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para nutriólogos 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tu perfil público aparece en el buscador de Confirmapp y Google.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #nutricion #nutriologo #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: para la botánica, el plátano es una baya…",
+    0,
+    ""
+   ],
+   [
+    "…y la fresa, no. Ya puedes presumirlo en tu próxima consulta.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu paciente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con tu perfil público apareces en el buscador de Confirm ap y Gúgol, para que puedan encontrarte y agendar.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu consulta ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-tatuaje-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "tatuaje",
+  "voz": "alex_joven",
+  "traje": "tatuaje",
+  "extra": {
+   "obj": "tatuaje",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "61",
+     "sub": "TATUAJES DE ÖTZI"
+    },
+    {
+     "c": "detalle",
+     "top": "5,300 AÑOS",
+     "sub": "TATUÁNDONOS"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "chat",
+     "top": "2:00 A. M.",
+     "sub": "CONFIRCHAT IA"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "tatuajes cerca de mí",
+   "ac": "#495057"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para estudios de tatuaje 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y ConfirChat IA contesta tu WhatsApp y agenda 24/7.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#sabiasque #tatuajes #tattoo #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: Ótsi, un hombre de hace cinco mil trescientos años encontrado en el hielo, tenía sesenta y un tatuajes.",
+    0,
+    ""
+   ],
+   [
+    "O sea, llevamos más de cinco mil años tatuándonos.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu cliente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y si alguien escribe a las dos de la mañana, Confirchat i a le contesta… y le agenda.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu estudio ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-canina-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "canina",
+  "voz": "dora_brillante",
+  "traje": "canina",
+  "extra": {
+   "obj": "canina",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ÚNICA",
+     "sub": "LA NARIZ DE TU PERRO"
+    },
+    {
+     "c": "detalle",
+     "top": "🐾",
+     "sub": "SUDAN POR LAS PATAS"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "lealtad",
+     "top": "LEALTAD",
+     "sub": "TARJETA CON SELLOS"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "estética canina cerca de mí",
+   "ac": "#e8590c"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para estéticas caninas 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tarjeta de lealtad con sellos.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#curiosidades #esteticacanina #grooming #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la huella de la nariz de cada perro es única, como nuestra huella digital.",
+    0,
+    ""
+   ],
+   [
+    "Y los perros sudan… por las almohadillas de las patas.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu cliente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con la tarjeta de lealtad, cada visita suma un sello hasta su premio.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu estética ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-veterinaria-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "veterinaria",
+  "voz": "santa_firme",
+  "traje": "veterinaria",
+  "extra": {
+   "obj": "veterinaria",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1761",
+     "sub": "1ª ESCUELA VETERINARIA"
+    },
+    {
+     "c": "detalle",
+     "top": "PESTE BOVINA",
+     "sub": "POR ESO NACIÓ"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "link",
+     "top": "AUTOAGENDA",
+     "sub": "TU LINK 24/7"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consultorio no tenga huecos",
+   "busca": "veterinaria cerca de mí",
+   "ac": "#2f9e44"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para veterinarias 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tu link de autoagenda deja que elijan su horario.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #veterinaria #mascotas #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la primera escuela de veterinaria del mundo abrió en Lyon, Francia, en mil setecientos sesenta y uno.",
+    0,
+    ""
+   ],
+   [
+    "Y nació para combatir una plaga que estaba matando al ganado.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu cliente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con tu link de autoagenda, tu cliente escoge su horario libre… aunque sean las once de la noche.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu consultorio ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-tutor-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "tutor",
+  "voz": "alex_joven",
+  "traje": "tutor",
+  "extra": {
+   "obj": "tutor",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ESCUELA",
+     "sub": "= TIEMPO LIBRE"
+    },
+    {
+     "c": "detalle",
+     "top": "1885",
+     "sub": "CURVA DEL OLVIDO"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "magic",
+     "top": "MAGIC",
+     "sub": "ESCRIBE CON EL DEDO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tus clases no tengan huecos",
+   "busca": "clases particulares cerca de mí",
+   "ac": "#f08c00"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para clases particulares 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y con Magic escribes la cita con el dedo.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #clasesparticulares #maestros #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la palabra escuela viene del griego scolé… que significaba tiempo libre.",
+    0,
+    ""
+   ],
+   [
+    "Y desde mil ochocientos ochenta y cinco sabemos que olvidamos rapidísimo lo que no repasamos.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu alumno se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con Máyic escribes la cita con el dedo, como en tu libreta… y se agenda sola.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tus clases ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-entrenador-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "entrenador",
+  "voz": "alex_grave",
+  "traje": "entrenador",
+  "extra": {
+   "obj": "entrenador",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "100,000",
+     "sub": "LATIDOS AL DÍA"
+    },
+    {
+     "c": "detalle",
+     "top": "0",
+     "sub": "DÍAS DE DESCANSO"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "chat",
+     "top": "2:00 A. M.",
+     "sub": "CONFIRCHAT IA"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tus clases no tengan huecos",
+   "busca": "entrenador personal cerca de mí",
+   "ac": "#e03131"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para entrenadores personales 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y ConfirChat IA contesta tu WhatsApp y agenda 24/7.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#sabiasque #entrenadorpersonal #fitness #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: tu corazón late unas cien mil veces al día.",
+    0,
+    ""
+   ],
+   [
+    "Y no descansa ni un solo día. Tus clientes tampoco deberían faltar.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu cliente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y si alguien escribe a las dos de la mañana, Confirchat i a le contesta… y le agenda.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tus clases ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-consultor-datos",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "consultor",
+  "voz": "santa_firme",
+  "traje": "consultor",
+  "extra": {
+   "obj": "consultor",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1968",
+     "sub": "UN PEGAMENTO FALLIDO"
+    },
+    {
+     "c": "detalle",
+     "top": "1980",
+     "sub": "LLEGAN A LAS TIENDAS"
+    },
+    {
+     "c": "calendario",
+     "top": "HUECOS",
+     "sub": "CITAS OLVIDADAS"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "UN WHATSAPP"
+    },
+    {
+     "c": "perfil",
+     "top": "BUSCADOR",
+     "sub": "CONFIRMAPP Y GOOGLE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "CONFIRMADOS"
+    },
+    {
+     "c": "llego",
+     "top": "A TIEMPO",
+     "sub": "LLEGÓ"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "contador cerca de mí",
+   "ac": "#364fc7"
+  },
+  "gancho": "Datos interesantes que no sabías",
+  "texto": "Agenda y confirmación de citas por WhatsApp para despachos de contadores y abogados 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y tu perfil público aparece en el buscador de Confirmapp y Google.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#curiosidades #contador #abogados #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: las notitas amarillas que se pegan nacieron de un pegamento que salió… demasiado débil.",
+    0,
+    ""
+   ],
+   [
+    "Doce años después llegaron a las tiendas. Y hoy tu agenda sigue llena de notitas.",
+    1,
+    ""
+   ],
+   [
+    "El problema es cuando a tu cliente se le olvida la cita… y te deja un hueco.",
+    2,
+    ""
+   ],
+   [
+    "Por eso Confirm ap le manda un guatsap un día antes, con un botón para confirmar.",
+    3,
+    ""
+   ],
+   [
+    "Y con tu perfil público apareces en el buscador de Confirm ap y Gúgol, para que puedan encontrarte y agendar.",
+    4,
+    ""
+   ],
+   [
+    "Tú solo ves quién viene.",
+    5,
+    ""
+   ],
+   [
+    "Ahora ya lo sabes… y tu despacho ya no tiene huecos.",
+    6,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    7,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-general-funciones",
+  "pagina": "escena3d.html",
+  "formato": "3d",
+  "giro": "otro",
+  "voz": "santa_calido",
+  "traje": "otro",
+  "extra": {
+   "obj": "tienda",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1994",
+     "sub": "NACE EL CÓDIGO QR"
+    },
+    {
+     "c": "detalle",
+     "top": "1971",
+     "sub": "EL PRIMER @"
+    },
+    {
+     "c": "whats",
+     "top": "1 DÍA ANTES",
+     "sub": "CONFIRMA POR WHATSAPP"
+    },
+    {
+     "c": "chat",
+     "top": "2:00 A. M.",
+     "sub": "CONFIRCHAT IA"
+    },
+    {
+     "c": "link",
+     "top": "AUTOAGENDA",
+     "sub": "TU LINK 24/7"
+    },
+    {
+     "c": "magic",
+     "top": "MAGIC",
+     "sub": "ESCRIBE CON EL DEDO"
+    },
+    {
+     "c": "perfil",
+     "top": "BUSCADOR",
+     "sub": "CONFIRMAPP Y GOOGLE"
+    },
+    {
+     "c": "lealtad",
+     "top": "LEALTAD",
+     "sub": "TARJETA CON SELLOS"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "GOOGLE CALENDAR · OUTLOOK"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Todo para que tu agenda no tenga huecos",
+   "busca": "negocios cerca de mí",
+   "ac": "#0ca678"
+  },
+  "gancho": "Todo lo que hace Confirmapp (y 2 datos interesantes)",
+  "texto": "Agenda y confirmación de citas por WhatsApp para cualquier negocio con citas 📅\nDatos interesantes que no sabías… y ahora ya sabes 🤯 Y de paso: Confirmapp manda el recordatorio un día antes, tu cliente confirma con un toque y confirmación por WhatsApp, ConfirChat IA, autoagenda, Magic, perfil público y tarjeta de lealtad.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#datoscuriosos #negociosmexico #emprendedores #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el código QR se inventó en mil novecientos noventa y cuatro… para rastrear piezas de coches.",
+    0,
+    ""
+   ],
+   [
+    "Y la arroba del correo la escogió Ray Tómlinson en mil novecientos setenta y uno. Ahora, mira todo lo que hace Confirm ap:",
+    1,
+    ""
+   ],
+   [
+    "Confirma tus citas por guatsap un día antes.",
+    2,
+    ""
+   ],
+   [
+    "Confirchat i a contesta tus mensajes y agenda, hasta de madrugada.",
+    3,
+    ""
+   ],
+   [
+    "Tu link de autoagenda deja que tus clientes escojan su horario.",
+    4,
+    ""
+   ],
+   [
+    "Con Máyic escribes la cita con el dedo, y se agenda sola.",
+    5,
+    ""
+   ],
+   [
+    "Tu perfil público te muestra en el buscador de Confirm ap y Gúgol.",
+    6,
+    ""
+   ],
+   [
+    "Y la tarjeta de lealtad suma sellos en cada visita.",
+    7,
+    ""
+   ],
+   [
+    "Todo funciona con Gúgol Calendar o Áutluk.",
+    8,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    9,
+    ""
+   ]
+  ]
+ }
+]
