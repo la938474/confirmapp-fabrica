@@ -1,0 +1,1410 @@
+[
+ {
+  "id": "3d-barberia-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "barberia",
+  "voz": "alex_grave",
+  "traje": "barberia",
+  "extra": {
+   "obj": "barberia",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ROJO Y BLANCO",
+     "sub": "EL POSTE DE BARBERÍA"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "link",
+     "top": "TIP 2",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "lealtad",
+     "top": "TIP 3",
+     "sub": "PREMIA AL QUE VUELVE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu silla no se quede vacía",
+   "busca": "barbería cerca de mí",
+   "ac": "#1864ab"
+  },
+  "gancho": "Dato interesante + 3 tips para que no te dejen la silla vacía",
+  "texto": "Tips para barberías: cómo evitar citas olvidadas y tener la agenda llena 💈\nUn dato interesante y 3 tips: recordatorio un día antes, tu link de agenda en la bio y premiar al que regresa. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #barberia #barber #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el poste rojo y blanco de las barberías viene de cuando los barberos también hacían sangrías y sacaban muelas.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no te dejen la silla vacía.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: premia al que regresa. Una tarjeta de sellos le da un motivo para volver contigo.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-dental-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "dental",
+  "voz": "santa_firme",
+  "traje": "dental",
+  "extra": {
+   "obj": "dental",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "9,000 AÑOS",
+     "sub": "YA HABÍA DENTISTAS"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "link",
+     "top": "TIP 2",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "perfil",
+     "top": "TIP 3",
+     "sub": "QUE TE ENCUENTREN"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu sillón no se quede vacío",
+   "busca": "dentista cerca de mí",
+   "ac": "#0ca678"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para dentistas: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, tu link de agenda en la bio y activar tu perfil público. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #dentista #odontologia #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: hace unos nueve mil años, en lo que hoy es Pakistán, ya taladraban muelas.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: activa tu perfil público, para aparecer cuando buscan dentista cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-especialista_dental-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "especialista_dental",
+  "voz": "dora_suave",
+  "traje": "especialista_dental",
+  "extra": {
+   "obj": "diente",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ESMALTE",
+     "sub": "LO MÁS DURO DEL CUERPO"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "magic",
+     "top": "TIP 2",
+     "sub": "ANÓTALA AL MOMENTO"
+    },
+    {
+     "c": "chat",
+     "top": "TIP 3",
+     "sub": "CONTESTA RÁPIDO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu sillón no se quede vacío",
+   "busca": "ortodoncista cerca de mí",
+   "ac": "#0ca678"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para ortodoncistas y especialistas dentales: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, anotar la cita al momento y contestar rápido. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #ortodoncia #dentista #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el esmalte de tus dientes es lo más duro de todo tu cuerpo.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: anota la cita en el momento, no en un papelito que luego se pierde.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: contesta rápido, aunque sea de noche. Quien pregunta a las once… quiere agendar a las once.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-salon-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "salon",
+  "voz": "dora_brillante",
+  "traje": "salon",
+  "extra": {
+   "obj": "salon",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "100,000",
+     "sub": "CABELLOS EN TU CABEZA"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "perfil",
+     "top": "TIP 2",
+     "sub": "QUE TE ENCUENTREN"
+    },
+    {
+     "c": "lealtad",
+     "top": "TIP 3",
+     "sub": "PREMIA AL QUE VUELVE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu silla no se quede vacía",
+   "busca": "salón de belleza cerca de mí",
+   "ac": "#c2255c"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para salones de belleza: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, activar tu perfil público y premiar al que regresa. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #salondebelleza #estilista #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: en la cabeza tenemos alrededor de cien mil cabellos.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: activa tu perfil público, para aparecer cuando buscan salón de belleza cerca de mí.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: premia al que regresa. Una tarjeta de sellos le da un motivo para volver contigo.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-unas-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "unas",
+  "voz": "dora_clara",
+  "traje": "unas",
+  "extra": {
+   "obj": "unas",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "3.5 MM",
+     "sub": "CRECEN TUS UÑAS AL MES"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "lealtad",
+     "top": "TIP 2",
+     "sub": "PREMIA AL QUE VUELVE"
+    },
+    {
+     "c": "link",
+     "top": "TIP 3",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "uñas cerca de mí",
+   "ac": "#e64980"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para estudios de uñas: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, premiar al que regresa y tu link de agenda en la bio. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #unas #nailart #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: las uñas de las manos crecen unos tres milímetros y medio al mes.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: premia al que regresa. Una tarjeta de sellos le da un motivo para volver contigo.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-spa-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "spa",
+  "voz": "santa_calido",
+  "traje": "spa",
+  "extra": {
+   "obj": "spa",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "SPA",
+     "sub": "ES UN PUEBLO DE BÉLGICA"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "chat",
+     "top": "TIP 2",
+     "sub": "CONTESTA RÁPIDO"
+    },
+    {
+     "c": "lealtad",
+     "top": "TIP 3",
+     "sub": "PREMIA AL QUE VUELVE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu cabina no se quede vacía",
+   "busca": "spa cerca de mí",
+   "ac": "#0c8599"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para spas: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, contestar rápido y premiar al que regresa. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #spa #masajes #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la palabra spa viene de Spa, un pueblo de Bélgica famoso por sus aguas minerales.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: contesta rápido, aunque sea de noche. Quien pregunta a las once… quiere agendar a las once.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: premia al que regresa. Una tarjeta de sellos le da un motivo para volver contigo.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-medico-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "medico",
+  "voz": "alex_grave",
+  "traje": "medico",
+  "extra": {
+   "obj": "medico",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1816",
+     "sub": "NACE EL ESTETOSCOPIO"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "link",
+     "top": "TIP 2",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "perfil",
+     "top": "TIP 3",
+     "sub": "QUE TE ENCUENTREN"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consultorio no tenga huecos",
+   "busca": "médico cerca de mí",
+   "ac": "#1971c2"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para consultorios médicos: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, tu link de agenda en la bio y activar tu perfil público. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #medico #consultoriomedico #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el estetoscopio se inventó en mil ochocientos dieciséis… porque al médico le dio pena pegar la oreja al pecho de su paciente.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: activa tu perfil público, para aparecer cuando buscan médico cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-psicologia-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "psicologia",
+  "voz": "dora_suave",
+  "traje": "psicologia",
+  "extra": {
+   "obj": "psicologia",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ZEIGARNIK",
+     "sub": "EL EFECTO"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "magic",
+     "top": "TIP 2",
+     "sub": "ANÓTALA AL MOMENTO"
+    },
+    {
+     "c": "link",
+     "top": "TIP 3",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consultorio no tenga huecos",
+   "busca": "psicólogo cerca de mí",
+   "ac": "#7048e8"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para psicólogos: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, anotar la cita al momento y tu link de agenda en la bio. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #psicologia #psicologo #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: recordamos mejor lo que dejamos pendiente que lo que ya terminamos. Se llama efecto Zeigárnik.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: anota la cita en el momento, no en un papelito que luego se pierde.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-nutricion-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "nutricion",
+  "voz": "dora_clara",
+  "traje": "nutricion",
+  "extra": {
+   "obj": "nutricion",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "PLÁTANO",
+     "sub": "ES UNA BAYA"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "perfil",
+     "top": "TIP 2",
+     "sub": "QUE TE ENCUENTREN"
+    },
+    {
+     "c": "chat",
+     "top": "TIP 3",
+     "sub": "CONTESTA RÁPIDO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consulta no tenga huecos",
+   "busca": "nutriólogo cerca de mí",
+   "ac": "#5c940d"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para nutriólogos: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, activar tu perfil público y contestar rápido. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #nutricion #nutriologo #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: para la botánica, el plátano es una baya…",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: activa tu perfil público, para aparecer cuando buscan nutriólogo cerca de mí.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: contesta rápido, aunque sea de noche. Quien pregunta a las once… quiere agendar a las once.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-tatuaje-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "tatuaje",
+  "voz": "alex_joven",
+  "traje": "tatuaje",
+  "extra": {
+   "obj": "tatuaje",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "61",
+     "sub": "TATUAJES DE ÖTZI"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "chat",
+     "top": "TIP 2",
+     "sub": "CONTESTA RÁPIDO"
+    },
+    {
+     "c": "perfil",
+     "top": "TIP 3",
+     "sub": "QUE TE ENCUENTREN"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "tatuajes cerca de mí",
+   "ac": "#495057"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para estudios de tatuaje: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, contestar rápido y activar tu perfil público. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #tatuajes #tattoo #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: Ótsi, un hombre de hace cinco mil trescientos años encontrado en el hielo, tenía sesenta y un tatuajes.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: contesta rápido, aunque sea de noche. Quien pregunta a las once… quiere agendar a las once.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: activa tu perfil público, para aparecer cuando buscan tatuajes cerca de mí.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-canina-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "canina",
+  "voz": "dora_brillante",
+  "traje": "canina",
+  "extra": {
+   "obj": "canina",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ÚNICA",
+     "sub": "LA NARIZ DE TU PERRO"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "lealtad",
+     "top": "TIP 2",
+     "sub": "PREMIA AL QUE VUELVE"
+    },
+    {
+     "c": "link",
+     "top": "TIP 3",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "estética canina cerca de mí",
+   "ac": "#e8590c"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para estéticas caninas: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, premiar al que regresa y tu link de agenda en la bio. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #esteticacanina #grooming #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la huella de la nariz de cada perro es única, como nuestra huella digital.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: premia al que regresa. Una tarjeta de sellos le da un motivo para volver contigo.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-veterinaria-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "veterinaria",
+  "voz": "santa_firme",
+  "traje": "veterinaria",
+  "extra": {
+   "obj": "veterinaria",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1761",
+     "sub": "1ª ESCUELA VETERINARIA"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "link",
+     "top": "TIP 2",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "chat",
+     "top": "TIP 3",
+     "sub": "CONTESTA RÁPIDO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu consultorio no tenga huecos",
+   "busca": "veterinaria cerca de mí",
+   "ac": "#2f9e44"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para veterinarias: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, tu link de agenda en la bio y contestar rápido. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #veterinaria #mascotas #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la primera escuela de veterinaria del mundo abrió en Lyon, Francia, en mil setecientos sesenta y uno.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: contesta rápido, aunque sea de noche. Quien pregunta a las once… quiere agendar a las once.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-tutor-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "tutor",
+  "voz": "alex_joven",
+  "traje": "tutor",
+  "extra": {
+   "obj": "tutor",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "ESCUELA",
+     "sub": "= TIEMPO LIBRE"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "magic",
+     "top": "TIP 2",
+     "sub": "ANÓTALA AL MOMENTO"
+    },
+    {
+     "c": "link",
+     "top": "TIP 3",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tus clases no tengan huecos",
+   "busca": "clases particulares cerca de mí",
+   "ac": "#f08c00"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para clases particulares: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, anotar la cita al momento y tu link de agenda en la bio. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #clasesparticulares #maestros #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: la palabra escuela viene del griego scolé… que significaba tiempo libre.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: anota la cita en el momento, no en un papelito que luego se pierde.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-entrenador-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "entrenador",
+  "voz": "alex_grave",
+  "traje": "entrenador",
+  "extra": {
+   "obj": "entrenador",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "100,000",
+     "sub": "LATIDOS AL DÍA"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "chat",
+     "top": "TIP 2",
+     "sub": "CONTESTA RÁPIDO"
+    },
+    {
+     "c": "lealtad",
+     "top": "TIP 3",
+     "sub": "PREMIA AL QUE VUELVE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tus clases no tengan huecos",
+   "busca": "entrenador personal cerca de mí",
+   "ac": "#e03131"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para entrenadores personales: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, contestar rápido y premiar al que regresa. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #entrenadorpersonal #fitness #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: tu corazón late unas cien mil veces al día.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: contesta rápido, aunque sea de noche. Quien pregunta a las once… quiere agendar a las once.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: premia al que regresa. Una tarjeta de sellos le da un motivo para volver contigo.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-consultor-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "consultor",
+  "voz": "santa_firme",
+  "traje": "consultor",
+  "extra": {
+   "obj": "consultor",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1968",
+     "sub": "UN PEGAMENTO FALLIDO"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "perfil",
+     "top": "TIP 2",
+     "sub": "QUE TE ENCUENTREN"
+    },
+    {
+     "c": "magic",
+     "top": "TIP 3",
+     "sub": "ANÓTALA AL MOMENTO"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Que tu agenda no tenga huecos",
+   "busca": "contador cerca de mí",
+   "ac": "#364fc7"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para despachos de contadores y abogados: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, activar tu perfil público y anotar la cita al momento. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #contador #abogados #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: las notitas amarillas que se pegan nacieron de un pegamento que salió… demasiado débil.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: activa tu perfil público, para aparecer cuando buscan contador cerca de mí.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: anota la cita en el momento, no en un papelito que luego se pierde.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "3d-otro-tips",
+  "pagina": "escena3d.html",
+  "formato": "3d-tips",
+  "giro": "otro",
+  "voz": "santa_calido",
+  "traje": "otro",
+  "extra": {
+   "obj": "tienda",
+   "esc": [
+    {
+     "c": "silla",
+     "top": "1994",
+     "sub": "NACE EL CÓDIGO QR"
+    },
+    {
+     "c": "calendario",
+     "top": "3 TIPS",
+     "sub": "PARA NO TENER HUECOS"
+    },
+    {
+     "c": "whats",
+     "top": "TIP 1",
+     "sub": "AVISA UN DÍA ANTES"
+    },
+    {
+     "c": "link",
+     "top": "TIP 2",
+     "sub": "TU LINK EN LA BIO"
+    },
+    {
+     "c": "lealtad",
+     "top": "TIP 3",
+     "sub": "PREMIA AL QUE VUELVE"
+    },
+    {
+     "c": "check",
+     "top": "✅",
+     "sub": "LOS 3 EN AUTOMÁTICO"
+    },
+    {
+     "c": "cta"
+    }
+   ],
+   "lema": "Todo para que tu agenda no tenga huecos",
+   "busca": "negocios cerca de mí",
+   "ac": "#0ca678"
+  },
+  "gancho": "Dato interesante + 3 tips para no tener huecos",
+  "texto": "Tips para cualquier negocio con citas: cómo evitar citas olvidadas y tener la agenda llena 📅\nUn dato interesante y 3 tips: recordatorio un día antes, tu link de agenda en la bio y premiar al que regresa. Confirmapp hace los tres en automático.\n💬 Comenta PRUEBA y te mando el link 📩\nconfirmapp.com.mx · 7 días gratis\n\n#tipsdenegocio #negociosmexico #emprendedores #citasporwhatsapp #confirmapp",
+  "frases": [
+   [
+    "Dato interesante: el código QR se inventó en mil novecientos noventa y cuatro… para rastrear piezas de coches.",
+    0,
+    ""
+   ],
+   [
+    "Y ahora, tres tips para que ya no tengas huecos en tu agenda.",
+    1,
+    ""
+   ],
+   [
+    "Tip uno: manda el recordatorio un día antes, no el mismo día. Así le da tiempo de avisarte si no puede.",
+    2,
+    ""
+   ],
+   [
+    "Tip dos: pon tu link de agenda en tu bio y en tu guatsap. Que agenden sin tener que escribirte.",
+    3,
+    ""
+   ],
+   [
+    "Tip tres: premia al que regresa. Una tarjeta de sellos le da un motivo para volver contigo.",
+    4,
+    ""
+   ],
+   [
+    "Y si lo quieres en automático, Confirm ap hace los tres.",
+    5,
+    ""
+   ],
+   [
+    "Confirm ap. Pruébalo siete días gratis.",
+    6,
+    ""
+   ]
+  ]
+ }
+]
