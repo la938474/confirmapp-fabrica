@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-28T08:19:15+00:00",
+ "leido": "2026-12-28T20:05:03+00:00",
  "resumen": {
-  "pendientes_por_publicar": 64,
+  "pendientes_por_publicar": 63,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-gt-barberia",
+    "giro": "barberia",
+    "gancho": "¿Has notado tiempos muertos en tu barbería? Mira lo que pasa cuando alguien te busca en Gúgol.",
+    "fecha": "2026-12-28",
+    "vistas": 1,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-dir-veterinaria",
     "giro": "veterinaria",
@@ -429,17 +440,6 @@
     "gancho": "¿Sabías que tu salón puede agendar clientas mientras tú estás pintando un cabello?",
     "fecha": "2026-12-15",
     "vistas": 118,
-    "likes": 1,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-sabias-psicologia",
-    "giro": "psicologia",
-    "gancho": "¿Sabías que tus pacientes pueden agendar su sesión sin que tú interrumpas tu consulta?",
-    "fecha": "2026-12-15",
-    "vistas": 77,
     "likes": 1,
     "compartidos": 0,
     "guardados": 0,
