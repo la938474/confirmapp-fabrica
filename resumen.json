@@ -1,16 +1,27 @@
 {
- "leido": "2026-12-30T00:44:56+00:00",
+ "leido": "2026-12-30T07:58:08+00:00",
  "resumen": {
-  "pendientes_por_publicar": 59,
+  "pendientes_por_publicar": 58,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-gt-especialista-dental",
+    "giro": "especialista_dental",
+    "gancho": "¿Has notado tiempos muertos en tu clínica? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+    "fecha": "2026-12-30",
+    "vistas": 5,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-gt-entrenador",
     "giro": "entrenador",
     "gancho": "¿Has notado tiempos muertos en tus entrenamientos? Esto es lo que ven tus clientes cuando buscan entrenador personal.",
     "fecha": "2026-12-29",
-    "vistas": 1,
+    "vistas": 3,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -430,17 +441,6 @@
     "fecha": "2026-12-17",
     "vistas": 113,
     "likes": 4,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-sabias-unas",
-    "giro": "unas",
-    "gancho": "¿Sabías que puedes agendar clientas sin tocar el celular con las uñas recién pintadas?",
-    "fecha": "2026-12-16",
-    "vistas": 115,
-    "likes": 2,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
