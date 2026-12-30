@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-29T18:53:40+00:00",
+ "leido": "2026-12-30T00:44:56+00:00",
  "resumen": {
-  "pendientes_por_publicar": 60,
+  "pendientes_por_publicar": 59,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-gt-entrenador",
+    "giro": "entrenador",
+    "gancho": "¿Has notado tiempos muertos en tus entrenamientos? Esto es lo que ven tus clientes cuando buscan entrenador personal.",
+    "fecha": "2026-12-29",
+    "vistas": 1,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-gt-dental",
     "giro": "dental",
@@ -430,17 +441,6 @@
     "fecha": "2026-12-16",
     "vistas": 115,
     "likes": 2,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-11-30-sabias-tutor",
-    "giro": "tutor",
-    "gancho": "¿Sabías que tus alumnos pueden apartar su clase sin escribirte mil mensajes?",
-    "fecha": "2026-12-16",
-    "vistas": 120,
-    "likes": 1,
     "compartidos": 0,
     "guardados": 0,
     "comentarios": 0
