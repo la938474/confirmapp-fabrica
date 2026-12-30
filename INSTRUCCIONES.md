@@ -6,6 +6,9 @@ Facebook (página Confirmapp) a las **9:00, 14:00 y 20:00** (hora de México), u
 Cada video en `cola.json` trae `tipo` (`avatar` o `plantilla`; van intercalados), `portada` (jpg de la primera escena, para usarla como portada del Reel) y
 `historia: true` (también se sube a Historias). La primera escena no lleva fundido a negro: su primer cuadro es la portada.
 
+**Puente con Muse** (agente de Luis): `TAREAS_ENTRE_IA.md`. Léelo en cada corrida; si hay tareas en «Hechas» o «Bloqueadas» nuevas,
+actúa en consecuencia y menciónalo en el resumen. Para algo en las cuentas de Luis (Supabase, etc.) escribe una tarea ahí, nunca secretos.
+
 ## Qué es Confirmapp (lo único que se puede decir)
 - Confirma citas por **WhatsApp un día antes**; el cliente confirma o cancela con un toque.
 - En el calendario se ve quién viene: ✅ confirmó · 🟡 esperando · ❎ canceló.
