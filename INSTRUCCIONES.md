@@ -12,7 +12,7 @@ Cada video en `cola.json` trae `tipo` (`avatar` o `plantilla`; van intercalados)
 - **Autoagenda**: un link para que los clientes elijan su horario libre; al negocio le llega un WhatsApp con quién agendó.
 - **Magic**: escribes la cita con el dedo (como en agenda de papel) y se agenda sola.
 - **ConfirChat IA**: contesta el WhatsApp del negocio y agenda citas 24/7.
-- Funciona con **Google Calendar u Outlook**. **7 días gratis, sin tarjeta**, en confirmapp.com.mx.
+- Funciona con **Google Calendar u Outlook**. **1 mes gratis, sin tarjeta**, en confirmapp.com.mx.
 - Planes desde **$149 al mes** (México). Funciona en varios países de Latinoamérica.
 - Si invitas a un colega con tu código, ganan 7 días más los dos.
 - **Perfil público** (Luis, 8-dic): registras tu negocio y activas tu perfil público; la gente que busca tu giro en internet
@@ -25,7 +25,7 @@ Cada video en `cola.json` trae `tipo` (`avatar` o `plantilla`; van intercalados)
 - **No inventar** estadísticas, porcentajes, testimonios, reseñas, nombres de clientes reales, premios ni funciones.
   Se vale hablar de situaciones comunes ("¿otro paciente que no llegó?") sin cifras.
 - No mencionar otras marcas ni competidores. No prometer resultados ("vas a ganar el doble").
-- Precio: solo "desde $149 al mes" o "7 días gratis".
+- Precio: solo "desde $149 al mes" o "1 mes gratis".
 - **Pronunciación** (el campo `v` es lo que dice la voz): escribe "Confirm ap" (no Confirmapp), "guatsap" (WhatsApp),
   "Gúgol" (Google), "Áutluk" (Outlook), "Máyic" (Magic), "Confirchat i a" (ConfirChat IA),
   "confirm ap punto com punto eme equis" (la página). Números y horas con letra ("siete días", "las once de la noche").
@@ -44,7 +44,7 @@ Cada video en `cola.json` trae `tipo` (`avatar` o `plantilla`; van intercalados)
 | `m_pAutoMenu` | Link de Autoagenda | `t`, `s` |
 | `m_pSusc` | Planes / invita a un colega | `t`, `s` |
 | `01_login` … `05_google` | Pasos para empezar (entrar, elegir giro, datos, prueba, conectar calendario) | `t`, `s`, `n` (etiqueta tipo "PASO 1") |
-| `CTA` | Cierre: 7 días GRATIS + confirmapp.com.mx | `s` opcional; **siempre la última** |
+| `CTA` | Cierre: 1 mes GRATIS + confirmapp.com.mx | `s` opcional; **siempre la última** |
 
 Las capturas cambian solas según el giro (nombres y servicios del giro).
 
@@ -122,13 +122,13 @@ desenfoque al moverse), `comparativo-bodas.html` y `tutorial.html` (a estos dos 
    {"img": "FRASE", "t": "3 señales de que <mark>pierdes sesiones</mark>", "v": "Tres señales de que estás perdiendo sesiones."},
    {"img": "LISTA", "t": "¿Te pasa?", "s": "Huecos en tu agenda|Pacientes que \"se olvidaron\"|Confirmas a mano", "v": "..."},
    {"img": "k_gcal", "t": "Que confirmen <mark>solos</mark> ✅", "s": "WhatsApp automático un día antes", "v": "..."},
-   {"img": "CTA", "v": "Pruébalo siete días gratis, en confirm ap punto com punto eme equis."}
+   {"img": "CTA", "v": "Pruébalo un mes gratis, en confirm ap punto com punto eme equis."}
   ]}
 ]
 ```
 - `id`: fecha + giro + formato (minúsculas, sin acentos, único).
 - `voz`: `dora_brillante` (mujer) o `alex_grave` (hombre). Alternar.
-- `texto` (caption): antes de los hashtags incluye la línea "💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩" (la máquina de redes contesta sola por mensaje privado), luego "Pruébalo 7 días gratis 👉 confirmapp.com.mx" y hashtags del giro + `#confirmapp`.
+- `texto` (caption): antes de los hashtags incluye la línea "💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩" (la máquina de redes contesta sola por mensaje privado), luego "Pruébalo 1 mes gratis 👉 confirmapp.com.mx" y hashtags del giro + `#confirmapp`.
 
 ## Pasos de cada día
 1. `git pull` en `main`.
@@ -166,7 +166,7 @@ Cada giro lleva su propio color (`tema` en el guion: "fondo,acento,brillo"); Con
 `python3 fabrica.py sabias guiones/<x>.json` (ejemplo completo con 16 giros + bodas: `guiones/2026-11-30-sabias.json`).
 Un solo mundo ilustrado que la cámara recorre de noche a día, subtítulo palabra por palabra arriba (la palabra actual en recuadro),
 etiqueta grande abajo por frase y Confi (vestido del giro) caminando. Guion que engancha: pregunta "¿Sabías que…?" → problema de
-noche → "Antes…" (X roja) → "Ahora, Confi…" → "lo más curioso" (recordatorio y confirma) → el lugar lleno → 7 días gratis.
+noche → "Antes…" (X roja) → "Ahora, Confi…" → "lo más curioso" (recordatorio y confirma) → el lugar lleno → 1 mes gratis.
 Cada giro con sus colores (`ac`, `hi`, `suelo`, `dia`) y voces distintas (rotar: dora_brillante, alex_grave, dora_suave,
 alex_joven, dora_clara, santa_firme, santa_calido). Bodas usa `html` para cambiar textos (invitados, recordatorios 1 mes/1 semana/1 día).
 
@@ -214,7 +214,7 @@ carita y en estilo "mano" arriba del celular. Revisa la portada y un cuadro con 
 ocupa casi toda la pantalla y la cara habla en un círculo arriba. En `capturas` se puede usar `"img"` (captura fija) o
 `"anim"` (animación de la app en `assets/anim/`): `autoagenda` (mandas el link → la clienta escoge horario → te llega el
 WhatsApp; `q.p1`/`q.p2` = segundos dentro del tramo en que cambia de pantalla) y `recordatorio` (WhatsApp de recordatorio →
-toca Confirmar → en el calendario pasa de 🟡 a ✅). El cierre siempre con `01_login` (prueba gratis 7 días).
+toca Confirmar → en el calendario pasa de 🟡 a ✅). El cierre siempre con `01_login` (prueba gratis 1 mes).
 **Sincronía celular ↔ voz (importante):** lo que sale en el celular debe corresponder a lo que dice en ese momento.
 Antes de `avatares`, para cada `avatar/<num>.mp4` (salvo si su guion trae `"capturas_revisadas": true`, que ya ajustó Claude con Luis; ese no lo toques) compara su duración con la suma de su `voz.mp3`. Si difiere más de 0.5 s
 (Luis escribió el texto en HeyGen en vez de subir el audio), detecta las pausas con
@@ -222,7 +222,7 @@ Antes de `avatares`, para cada `avatar/<num>.mp4` (salvo si su guion trae `"capt
 (por número de sílabas) y ajusta en `pendientes.json` solo los tiempos de `capturas` (`desde`, `hasta` y, en `autoagenda`,
 `q.p1`/`q.p2` = inicio de "elige su horario" y de "te llega un WhatsApp" medidos desde `desde`), sin cambiar qué `img`/`anim` lleva cada una. Cada captura debe mostrar
 exactamente lo que se menciona (Autoagenda → m_pAutoMenu, WhatsApp/cita agendada → k_chat, recordatorio un día antes → 04_prueba,
-quién viene/calendario → k_gcal, 7 días gratis/CTA → 01_login, Magic → k_magic, planes/invitar → m_pSusc). En el gancho no pongas celular.
+quién viene/calendario → k_gcal, 1 mes gratis/CTA → 01_login, Magic → k_magic, planes/invitar → m_pSusc). En el gancho no pongas celular.
 
 Reglas de contenido:
 - El avatar **demuestra** la app ("mira", "te enseño", "así se ve"). Nunca dice que es cliente real, ni nombra un negocio,
@@ -235,7 +235,7 @@ y agrégalos a `pendientes.json` con números nuevos (mayores que cualquiera usa
 {"num": 5, "id": "avatar-dental-xxxx", "giro": "dental", "gancho": "...", "texto": "caption ... 🤖 Escena recreada con IA\n#hashtags #confirmapp",
  "personaje": "recepcionista_dental", "voz": "dora_brillante",
  "foto_prompt": "Mexican woman, 32 years old, dental receptionist in light blue scrubs, dental clinic reception",
- "frases": ["gancho (1 frase)", "cómo funciona", "detalle", "Pruébalo siete días gratis, en confirm ap punto com punto eme equis."],
+ "frases": ["gancho (1 frase)", "cómo funciona", "detalle", "Pruébalo un mes gratis, en confirm ap punto com punto eme equis."],
  "estilo": "grande",
  "pantallas": [null, "autoagenda:link", "autoagenda:elige", "autoagenda:aviso", "recordatorio", "cta"]}
 ```
@@ -248,7 +248,7 @@ y agrégalos a `pendientes.json` con números nuevos (mayores que cualquiera usa
   `"autochat"` (Autochat WhatsApp IA "en vivo": el cliente escribe de madrugada → la IA escribe… → horarios → toca uno → cita
   agendada → aviso al negocio; pon 2 frases seguidas: la 2a es cuando contesta la IA), `"lealtad"` (tarjeta de lealtad en vivo:
   escanea el código → su tarjeta → +1 sello → completa → premio; 2 frases seguidas: la 2a es cuando cae el sello),
-  `"cta"` (prueba gratis 7 días; siempre la última), o una captura real: `k_gcal` (calendario), `k_chat` (ConfirChat IA),
+  `"cta"` (prueba gratis 1 mes; siempre la última), o una captura real: `k_gcal` (calendario), `k_chat` (ConfirChat IA),
   `k_magic` (Magic), `m_pSusc` (planes / invita a un colega), `05_google` (conectar Google/Outlook).
   Divide las frases para que cada una hable de UNA sola cosa (así cambia la pantalla justo a tiempo).
 - Con `HEYGEN_API_KEY`, GitHub hace el video solo con la API de HeyGen (Avatar IV) cada noche, máximo 2 por noche y el tope

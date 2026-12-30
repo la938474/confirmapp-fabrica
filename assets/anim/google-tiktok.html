@@ -172,7 +172,7 @@ window.pintar=function(t,D){
   confi(t,fin0?540:905,fin0?1500:1890,fin0?2.2:.95,fin0?'saluda':pan=='ajustes'||pan=='perfil'?'apunta':'arriba',1,-1);
   // texto grande arriba
   const ws=b.ws||[];let w=-1;ws.forEach((x,i)=>{if(t>=x[1])w=i;});
-  $('top').innerHTML=fin0?`<div style="margin-top:380px">Pon tu negocio<br>en internet</div><div style="font-size:58px;margin-top:40px;color:${HI}">confirmapp.com.mx</div><div style="font-size:44px;margin-top:20px">7 días gratis</div>`
+  $('top').innerHTML=fin0?`<div style="margin-top:380px">Pon tu negocio<br>en internet</div><div style="font-size:58px;margin-top:40px;color:${HI}">confirmapp.com.mx</div><div style="font-size:44px;margin-top:20px">1 mes gratis</div>`
     :(t<.04&&B[0]?(()=>{const ws0=B[0].ws.map(x=>x[0]),j=ws0.findIndex(x=>x.endsWith('?')),c=ws0.slice(0,j>=0?j+1:ws0.length);return `<div style="font-size:${c.length>8?62:76}px">${c.join(' ')}</div>`;})():(()=>{const g=Math.floor(Math.max(w,0)/5)*5;return ws.slice(g,w+1).map((x,i)=>g+i==w?`<b>${x[0]}</b>`:x[0]).join(' ');})());
 };
 pintar(0,30);

@@ -28,6 +28,6 @@ const R=document.getElementById("r");
 if(img==="HOOK") R.innerHTML=marca+`<div class="cen"><div class="e">${e.startsWith("ilus:")?`<img class="ilus" src="ilus/${e.slice(5)}.svg">`:e}</div><h1>${t}</h1><p>${s}</p></div>`;
 else if(img==="FRASE") R.innerHTML=marca+`<div class="frase"><h1>${t}</h1>${s?`<p>${s}</p>`:""}</div>`;
 else if(img==="LISTA") R.innerHTML=marca+`<div class="lista"><h1>${t}</h1><ul>${s.split("|").map((x,i)=>`<li><b>${i+1}</b><span>${x}</span></li>`).join("")}</ul></div>`;
-else if(img==="CTA") R.innerHTML=`<div class="cen cta"><img src="icon-192.png"><h1>7 días<br><mark>GRATIS</mark> 🎁</h1><p>${s||"Con Outlook o Google · sin tarjeta"}</p><div class="url">confirmapp.com.mx</div><div class="ref">🤝 Con código de un colega: +7 días</div></div>`;
+else if(img==="CTA") R.innerHTML=`<div class="cen cta"><img src="icon-192.png"><h1>1 mes<br><mark>GRATIS</mark> 🎁</h1><p>${s||"Con Outlook o Google · sin tarjeta"}</p><div class="url">confirmapp.com.mx</div><div class="ref">🤝 Con código de un colega: +7 días</div></div>`;
 else R.innerHTML=marca+(n?`<span class="paso">${n}</span>`:"")+`<div class="txt"><h1>${t}</h1>${s?`<p>${s}</p>`:""}</div><div class="tel"><div><img src="cap/${img}.jpg"></div></div>`;
 </script></body></html>
