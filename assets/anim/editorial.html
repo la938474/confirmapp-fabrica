@@ -65,7 +65,7 @@ const H={
  perfil:e=>`<h1 style="font-size:78px">${e.t||''}</h1><div class="res" style="top:540px"><div class="u">confirmapp.com.mx › n › ${e.slug||'tu-negocio'}</div><div class="t">${e.nom||'Tu negocio'}</div>
    <div style="font-size:30px;margin-top:8px"><span style="color:#c77d00">★★★★★</span> opiniones · fotos · horarios</div><div data-ag style="margin-top:20px;background:#f26a1b;color:#fff;border-radius:16px;padding:18px;text-align:center;font-size:34px;font-weight:900">📅 Agendar</div></div>`,
  ajustes:e=>`<h1 style="font-size:76px">${e.t||''}</h1>${e.n?`<div class="nota" style="left:60px;top:420px">${e.n}</div>`:''}`+
-   (e.items||['Recordatorio por WhatsApp','Autochat WhatsApp IA','Aparecer en el buscador de Confirmapp y Google']).map((x,i)=>`<div class="opc" style="top:${600+i*230}px">${['⏰','🤖','🔎'][i]||'✅'} ${x}<div class="sw" data-s="${i}"><i></i></div></div>`).join(''),
+   (e.items||['Recordatorio por WhatsApp','Autoasistente WhatsApp','Aparecer en el buscador de Confirmapp y Google']).map((x,i)=>`<div class="opc" style="top:${600+i*230}px">${['⏰','🤖','🔎'][i]||'✅'} ${x}<div class="sw" data-s="${i}"><i></i></div></div>`).join(''),
  confi:e=>`<h1>${e.t||''}</h1><div style="position:absolute;left:280px;top:700px;width:520px;height:520px;border-radius:50%;background:#f26a1b"></div>${e.n?`<div class="nota" style="left:60px;top:560px">${e.n}</div>`:''}`,
 };
 $('capas').innerHTML=ES.map((e,i)=>`<div class="blk" id="b${i}">${(H[e.b]||H.titulo)(e)}</div>`).join('');

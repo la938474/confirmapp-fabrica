@@ -136,9 +136,9 @@ def render(d, n, salida, zoom, voces=None):
 
 
 # ---------------- Estilo PRO (subtítulos, brillo, efectos) ----------------
-MOSTRAR = [(r'confirm ap punto com punto eme equis', 'confirmapp.com.mx'), (r'confirchat i a', 'ConfirChat IA'), (r'confirm ap', 'Confirmapp'),
+MOSTRAR = [(r'confirm ap punto com punto eme equis', 'confirmapp.com.mx'), (r'autoasistente guatsap', 'Autoasistente WhatsApp'), (r'confirchat i a', 'Autoasistente WhatsApp'), (r'confirm ap', 'Confirmapp'),
            (r'guatsap', 'WhatsApp'), (r'gúgol', 'Google'), (r'áutluk', 'Outlook'), (r'máyic', 'Magic'), (r'\bsiete días', '7 días')]
-PESO = {'confirmapp.com.mx': 10, 'confirmapp': 3, 'whatsapp': 2, 'confirchat': 3, 'ia': 2, '7': 2}
+PESO = {'confirmapp.com.mx': 10, 'confirmapp': 3, 'whatsapp': 2, 'confirchat': 3, 'autoasistente': 3, 'ia': 2, '7': 2}
 
 
 def mostrar(v):

@@ -14,7 +14,7 @@ actúa en consecuencia y menciónalo en el resumen. Para algo en las cuentas de 
 - En el calendario se ve quién viene: ✅ confirmó · 🟡 esperando · ❎ canceló.
 - **Autoagenda**: un link para que los clientes elijan su horario libre; al negocio le llega un WhatsApp con quién agendó.
 - **Magic**: escribes la cita con el dedo (como en agenda de papel) y se agenda sola.
-- **ConfirChat IA**: contesta el WhatsApp del negocio y agenda citas 24/7.
+- **Autoasistente WhatsApp** (antes Autochat / ConfirChat IA; Luis cambió el nombre el 1-ene-2027, usar solo este): contesta el WhatsApp del negocio y agenda citas 24/7.
 - Funciona con **Google Calendar u Outlook**. **1 mes gratis, sin tarjeta**, en confirmapp.com.mx.
 - Planes desde **$149 al mes** (México). Funciona en varios países de Latinoamérica.
 - Si invitas a un colega con tu código, ganan 7 días más los dos.
@@ -30,7 +30,7 @@ actúa en consecuencia y menciónalo en el resumen. Para algo en las cuentas de 
 - No mencionar otras marcas ni competidores. No prometer resultados ("vas a ganar el doble").
 - Precio: solo "desde $149 al mes" o "1 mes gratis".
 - **Pronunciación** (el campo `v` es lo que dice la voz): escribe "Confirm ap" (no Confirmapp), "guatsap" (WhatsApp),
-  "Gúgol" (Google), "Áutluk" (Outlook), "Máyic" (Magic), "Confirchat i a" (ConfirChat IA),
+  "Gúgol" (Google), "Áutluk" (Outlook), "Máyic" (Magic), "Autoasistente guatsap" (Autoasistente WhatsApp),
   "confirm ap punto com punto eme equis" (la página). Números y horas con letra ("siete días", "las once de la noche").
   Sin emojis en `v`.
 - En `t` (título en pantalla) se vale `<mark>palabra</mark>` para resaltar 1–3 palabras. Títulos cortos (máx. ~45 letras).
@@ -42,7 +42,7 @@ actúa en consecuencia y menciónalo en el resumen. Para algo en las cuentas de 
 | `FRASE` | Frase grande a la izquierda (estilo "POV") | `t`, `s` opcional |
 | `LISTA` | Título + 2 a 4 puntos numerados | `t`, `s` = puntos separados por `\|` |
 | `k_gcal` | Calendario con citas confirmadas/canceladas | `t`, `s` |
-| `k_chat` | ConfirChat IA agendando en WhatsApp | `t`, `s` |
+| `k_chat` | Autoasistente WhatsApp agendando | `t`, `s` |
 | `k_magic` | Magic: cita escrita a mano | `t`, `s` |
 | `m_pAutoMenu` | Link de Autoagenda | `t`, `s` |
 | `m_pSusc` | Planes / invita a un colega | `t`, `s` |
@@ -57,7 +57,7 @@ Las capturas cambian solas según el giro (nombres y servicios del giro).
 3. **pov** — FRASE tipo "POV: tus pacientes confirman solos y tú…" → 1–2 capturas → CTA.
 4. **tutorial** — "Así empiezas en 1 minuto" con 2–3 pasos (`01_login`, `02_giro`, `05_google`) → CTA.
 5. **antes-despues** — FRASE "Antes: …" → FRASE "Ahora: …" → captura → CTA.
-6. **funcion** — una sola función a fondo (Magic, ConfirChat IA o Autoagenda) → CTA.
+6. **funcion** — una sola función a fondo (Magic, Autoasistente WhatsApp o Autoagenda) → CTA.
 7. **pregunta** — pregunta frecuente ("¿Y si mi paciente no tiene guatsap?" NO; solo preguntas que se puedan contestar con la info de arriba).
 
 Duración ideal: 15–30 s (3 a 5 escenas). La primera escena es el gancho: corto, que detenga el dedo.
@@ -71,7 +71,7 @@ Antes de escribir, lee los últimos ~10 ganchos del historial y del resumen. **P
   confirmaste a mano esta semana?"), mini-historia ficticia y obvia ("Lunes, 9 am, silla vacía…", sin decir que es real),
   contraste antes/después, "truco que pocos usan", humor ligero de la vida del negocio (nunca de los clientes),
   pregunta para comentar ("¿Tú confirmas por llamada o por guatsap? Te leo").
-- **Funciones distintas**: no los 3 sobre confirmar; rota recordatorio, calendario, Autoagenda, Magic, ConfirChat IA,
+- **Funciones distintas**: no los 3 sobre confirmar; rota recordatorio, calendario, Autoagenda, Magic, Autoasistente WhatsApp,
   Google/Outlook e invita-a-un-colega.
 - **Voces, formatos y giros distintos** (rotar también giros secundarios de `assets/giros.json`).
 - Gancho en los primeros 2 s, frases cortas, y un cierre que invite a comentar, guardar o compartir
@@ -248,10 +248,10 @@ y agrégalos a `pendientes.json` con números nuevos (mayores que cualquiera usa
 - `pantallas`: una por frase, lo que se ve en el celular grande mientras dice esa frase (lo que dice = lo que se ve):
   `null` (gancho, sin celular), `"autoagenda:link"` (mandas tu link), `"autoagenda:elige"` (el cliente escoge horario),
   `"autoagenda:aviso"` (te llega el WhatsApp de quién agendó), `"recordatorio"` (recordatorio → Confirmar → 🟡 pasa a ✅),
-  `"autochat"` (Autochat WhatsApp IA "en vivo": el cliente escribe de madrugada → la IA escribe… → horarios → toca uno → cita
+  `"autochat"` (Autoasistente WhatsApp "en vivo": el cliente escribe de madrugada → la IA escribe… → horarios → toca uno → cita
   agendada → aviso al negocio; pon 2 frases seguidas: la 2a es cuando contesta la IA), `"lealtad"` (tarjeta de lealtad en vivo:
   escanea el código → su tarjeta → +1 sello → completa → premio; 2 frases seguidas: la 2a es cuando cae el sello),
-  `"cta"` (prueba gratis 1 mes; siempre la última), o una captura real: `k_gcal` (calendario), `k_chat` (ConfirChat IA),
+  `"cta"` (prueba gratis 1 mes; siempre la última), o una captura real: `k_gcal` (calendario), `k_chat` (Autoasistente WhatsApp),
   `k_magic` (Magic), `m_pSusc` (planes / invita a un colega), `05_google` (conectar Google/Outlook).
   Divide las frases para que cada una hable de UNA sola cosa (así cambia la pantalla justo a tiempo).
 - Con `HEYGEN_API_KEY`, GitHub hace el video solo con la API de HeyGen (Avatar IV) cada noche, máximo 2 por noche y el tope
