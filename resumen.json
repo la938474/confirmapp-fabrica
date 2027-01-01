@@ -1,10 +1,21 @@
 {
- "leido": "2026-12-31T18:50:36+00:00",
+ "leido": "2027-01-01T00:44:03+00:00",
  "resumen": {
-  "pendientes_por_publicar": 54,
+  "pendientes_por_publicar": 53,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-gt-salon",
+    "giro": "salon",
+    "gancho": "¿Has notado tiempos muertos en tu salón? Esto es lo que ven tus clientas cuando buscan salón de belleza.",
+    "fecha": "2026-12-31",
+    "vistas": 0,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-gt-psicologia",
     "giro": "psicologia",
@@ -429,17 +440,6 @@
     "gancho": "Tu consultorio cierra a las 7. Tus pacientes siguen escribiendo a las 11.",
     "fecha": "2026-12-18",
     "vistas": 41,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-12-07-anuncio-consultor",
-    "giro": "consultor",
-    "gancho": "Estás en junta. Tus clientes quieren agendar una asesoría.",
-    "fecha": "2026-12-18",
-    "vistas": 3,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
