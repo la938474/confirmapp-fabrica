@@ -133,6 +133,10 @@ desenfoque al moverse), `comparativo-bodas.html` y `tutorial.html` (a estos dos 
 - `voz`: `dora_brillante` (mujer) o `alex_grave` (hombre). Alternar.
 - `texto` (caption): antes de los hashtags incluye la línea "💬 Comenta PRUEBA y te mando el video y el link por mensaje 📩" (la máquina de redes contesta sola por mensaje privado), luego "Pruébalo 1 mes gratis 👉 confirmapp.com.mx" y hashtags del giro + `#confirmapp`.
 
+**Ojo (1-ene-2027):** Supabase trae de la cola solo los ids que no tiene; un video rehecho con el **mismo id** NO reemplaza al
+que ya está en fila (los 51 en fila al 1-ene siguen con «7 días gratis» y «Autochat»; Luis decidió dejarlos así). Para cambiar
+uno ya importado hay que usar un id nuevo.
+
 ## Pasos de cada día
 1. `git pull` en `main`.
 2. Leer `resumen.json` (lo guarda GitHub cada hora desde Supabase; `leido` dice cuándo) y `historial.json`.

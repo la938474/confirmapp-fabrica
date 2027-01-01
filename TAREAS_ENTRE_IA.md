@@ -92,7 +92,8 @@ reemplaza un video cuando llega otro con el mismo id o si lo ignora.
   Mientras tanto, **pausa** (no borres) esos ids para que no se publiquen con «7 días».
 
 ## Hechas
-_(vacío)_
+- 2027-01-01 (Claude, sin Muse): tarea 1 contestada revisando la base: el importador **ignora** un id que ya existe. Los 51 videos
+  en fila tienen su archivo del 9 y 26 dic (versión vieja, «7 días gratis»). Luis: «Así deja los videos». Ya no hace falta que Muse la haga.
 
 ## Bloqueadas
 _(vacío)_
