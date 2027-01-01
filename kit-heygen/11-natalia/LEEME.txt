@@ -1,4 +1,4 @@
-Guion 11 · natalia · 32.11 s
+Guion 11 · natalia · 32.37 s
 
 En HeyGen: avatar con foto.jpg, video vertical 9:16, pestaña Audio → sube voz.mp3, genera en 720p.
 Descárgalo, nómbralo 11.mp4 y súbelo a la carpeta avatar/.
@@ -11,5 +11,5 @@ ella elige su horario libre,
 y a ti te llega un guatsap con su cita.
 Con la tarjeta de lealtad, tu clienta escanea tu código y junta sellos en su celular.
 En cada visita, más un sello. Y al completar, su premio.
-Y Autochat guatsap i a contesta tu guatsap y agenda citas por ti, a cualquier hora.
+Y Autoasistente guatsap contesta tus mensajes y agenda citas por ti, a cualquier hora.
 Pruébalo un mes gratis, en confirm ap punto com punto eme equis.

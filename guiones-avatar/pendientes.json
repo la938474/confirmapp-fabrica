@@ -224,12 +224,12 @@
    {
     "img": "k_chat",
     "desde": 24.28,
-    "hasta": 29.53
+    "hasta": 29.8
    },
    {
     "img": "01_login",
-    "desde": 29.53,
-    "hasta": 33.51
+    "desde": 29.8,
+    "hasta": 33.78
    }
   ],
   "capturas_revisadas": true
@@ -301,12 +301,12 @@
    {
     "img": "k_chat",
     "desde": 23.37,
-    "hasta": 28.3
+    "hasta": 28.55
    },
    {
     "img": "01_login",
-    "desde": 28.3,
-    "hasta": 32.11
+    "desde": 28.55,
+    "hasta": 32.37
    }
   ],
   "capturas_revisadas": true
