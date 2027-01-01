@@ -210,6 +210,18 @@
    "historia": true,
    "tipo": "plantilla",
    "portada": "videos/2026-12-26-3d-veterinaria-tips.jpg"
+  },
+  {
+   "id": "historia-sola-planes-2027-01",
+   "video": "videos/historia-sola-planes-2027-01.mp4",
+   "solo_historia": true,
+   "dias": 7,
+   "desde": "2027-01-01T20:00:00+00:00",
+   "texto": "Historia: los 3 planes de Confirmapp (Respóndeme PRUEBA)",
+   "giro": "general",
+   "gancho": "Los 3 planes: Básico $149, Profesional $349, Premium $799 · Respóndeme PRUEBA",
+   "historia": true,
+   "tipo": "historia"
   }
  ]
 }
