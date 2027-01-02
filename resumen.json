@@ -1,16 +1,27 @@
 {
- "leido": "2027-01-01T23:45:43+00:00",
+ "leido": "2027-01-02T06:32:43+00:00",
  "resumen": {
-  "pendientes_por_publicar": 50,
+  "pendientes_por_publicar": 49,
   "comentarios_7_dias": 0,
   "errores": [],
   "publicados": [
+   {
+    "id": "2026-12-08-gt-unas",
+    "giro": "unas",
+    "gancho": "¿Has notado tiempos muertos en tu estudio? Haz esto en un minuto: entra a Mi perfil en el buscador de Confirm ap…",
+    "fecha": "2027-01-02",
+    "vistas": 23,
+    "likes": 0,
+    "compartidos": 0,
+    "guardados": 0,
+    "comentarios": 0
+   },
    {
     "id": "2026-12-08-gt-tutor",
     "giro": "tutor",
     "gancho": "¿Has notado tiempos muertos en tus clases? Mira lo que pasa cuando alguien te busca en Gúgol.",
     "fecha": "2027-01-01",
-    "vistas": 4,
+    "vistas": 5,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -21,7 +32,7 @@
     "giro": "tatuaje",
     "gancho": "¿Has notado tiempos muertos en tu estudio? Esto es lo que ven tus clientes cuando buscan tatuador.",
     "fecha": "2027-01-01",
-    "vistas": 8,
+    "vistas": 9,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
@@ -429,17 +440,6 @@
     "gancho": "Cierras tu consultorio. Tus pacientes quieren agendar su seguimiento.",
     "fecha": "2026-12-20",
     "vistas": 6,
-    "likes": 0,
-    "compartidos": 0,
-    "guardados": 0,
-    "comentarios": 0
-   },
-   {
-    "id": "2026-12-07-anuncio-medico",
-    "giro": "medico",
-    "gancho": "Tu consultorio cierra a las 8. Tus pacientes siguen escribiendo a las 11.",
-    "fecha": "2026-12-19",
-    "vistas": 10,
     "likes": 0,
     "compartidos": 0,
     "guardados": 0,
