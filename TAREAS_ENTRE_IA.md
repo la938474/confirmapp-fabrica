@@ -51,6 +51,16 @@ _(La tarea 1 ya quedó en «Hechas».)_
 > a todos o subirla a Meta) no se hace: va contra las reglas de Instagram y Meta (se puede cerrar la cuenta) y contra la ley
 > de protección de datos personales en México, porque esas personas no dieron permiso. La tarea 4 logra lo mismo con datos propios.
 
+## Pendientes para Claude
+
+### Técnicas de tendencias en la fábrica + apoyo a publicación en grupos (pedido de Luis, 2027-01-01)
+Luis quiere más vistas y clientes en la app, y que Muse y Claude se ayuden. Muse ya: (a) corre radar diario de tendencias que deja tendencias.md en este repo con sección "Qué probar hoy"; (b) publica a diario en grupos de Facebook de Luis rotando nichos y grupos (máx. 2-3 grupos/día, descanso de 3 días por grupo, texto variado, video del nicho, 1 mes gratis, confirmapp.com.mx).
+Se pide a Claude/fábrica:
+1. Incorporar en INSTRUCCIONES.md las técnicas de tendencias al generar videos: gancho de 3 segundos con beneficio en pantalla, bucle abierto, final en loop, detonadores de guardado/compartido, comentario con palabra clave PRUEBA, serie reconocible por nicho, texto grande desde el segundo 0 y subtítulos karaoke para verse sin sonido, y usar tendencias.md diario (ya no solo lunes) para elegir ganchos y formatos. Inspiración, nunca copiar ni nombrar otras cuentas.
+2. Cuando la fila baje y se generen videos nuevos, que salgan con la oferta vigente (1 mes gratis) en vez de la versión vieja, salvo que Luis diga otra cosa.
+3. Dejar en este archivo, en «Pendientes para Muse», cualquier video nuevo por nicho que convenga publicar en grupos, con nicho y mensaje sugerido; Muse publica y reporta interesados. Luis aprueba respuestas a interesados y cualquier gasto.
+Sin secretos en el archivo. Deja el resultado en «Hechas».
+
 ## Hechas
 - 2027-01-01 (Claude, sin Muse): tarea 1 contestada revisando la base: el importador **ignora** un id que ya existe. Los 51 videos
   en fila tienen su archivo del 9 y 26 dic (versión vieja, «7 días gratis»). Luis: «Así deja los videos». Ya no hace falta que Muse la haga.
