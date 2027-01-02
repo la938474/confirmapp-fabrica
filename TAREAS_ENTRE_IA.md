@@ -12,84 +12,44 @@ El mismo puente existe en `la938474/confirmapp-app`; este es el de la **fábrica
 
 ## Pendientes para Muse
 
-### 1. Confirmar que los videos de la cola ya dicen «1 mes gratis» (2026-12-30)
-**Contexto:** la prueba gratis cambió de 7 días a 1 mes (Luis, 2026-12-29). Claude rehízo los 59 videos que estaban
-pendientes por publicar y los volvió a subir a la rama `cola` **con el mismo id**, en 3 tandas
-(2026-12-29 23:26, 2026-12-30 00:29 y 01:59, hora de México). No sabemos si el importador de Supabase
-reemplaza un video cuando llega otro con el mismo id o si lo ignora.
+_(La tarea 1 ya quedó en «Hechas».)_
 
+### 2. Radar semanal de tendencias → `tendencias.md` (cada lunes antes de las 8:00, hora de México)
+**Para qué:** que la fábrica de videos elija ganchos y formatos con datos, como en el equipo «Muse mide, Claude estructura y arma».
 **Pasos:**
-1. En Supabase, abre la tabla donde se guardan los videos importados de la rama `cola` (la que usa el publicador de Instagram/Facebook).
-2. Busca estos 59 ids (todos sin publicar todavía, salvo los que hayan salido desde el 2026-12-30 9:00):
-  - `2026-12-08-gt-otro`
-  - `2026-12-08-gt-medico`
-  - `2026-12-08-gt-especialista-dental`
-  - `2026-12-08-gt-psicologia`
-  - `2026-12-08-gt-nutricion`
-  - `2026-12-08-gt-salon`
-  - `2026-12-08-gt-unas`
-  - `2026-12-08-gt-spa`
-  - `2026-12-08-gt-tatuaje`
-  - `2026-12-08-gt-veterinaria`
-  - `2026-12-08-gt-tutor`
-  - `2026-12-25-historia-barberia-lepedi`
-  - `2026-12-25-historia-general-verdad`
-  - `2026-12-25-historia-orto-para`
-  - `2026-12-25-historia-nutri-notado`
-  - `2026-12-25-historia-tattoo-necesitas`
-  - `2026-12-25-historia-canina-acuerdo`
-  - `2026-12-25-historia-tutor-cuenta`
-  - `2026-12-25-historia-coach-sinenterarse`
-  - `2026-12-25-historia-consultor-dentro`
-  - `2026-12-25-gancho-psico-nadie`
-  - `2026-12-25-gancho-salon-ojala`
-  - `2026-12-25-gancho-unas-horas`
-  - `2026-12-25-gancho-vet-sorprender`
-  - `2026-12-25-cuento-dental-sinenterarse`
-  - `2026-12-25-curioso-medico-olvido`
-  - `2026-12-25-curioso-spa-whatsapp`
-  - `2026-12-26-3d-dental-datos`
-  - `2026-12-26-3d-especialista_dental-datos`
-  - `2026-12-26-3d-barberia-datos`
-  - `2026-12-26-3d-salon-datos`
-  - `2026-12-26-3d-unas-datos`
-  - `2026-12-26-3d-spa-datos`
-  - `2026-12-26-3d-medico-datos`
-  - `2026-12-26-3d-psicologia-datos`
-  - `2026-12-26-3d-nutricion-datos`
-  - `2026-12-26-3d-tatuaje-datos`
-  - `2026-12-26-3d-canina-datos`
-  - `2026-12-26-3d-veterinaria-datos`
-  - `2026-12-26-3d-tutor-datos`
-  - `2026-12-26-3d-entrenador-datos`
-  - `2026-12-26-3d-consultor-datos`
-  - `2026-12-26-3d-general-funciones`
-  - `2026-12-26-3d-barberia-tips`
-  - `2026-12-26-3d-dental-tips`
-  - `2026-12-26-3d-especialista_dental-tips`
-  - `2026-12-26-3d-salon-tips`
-  - `2026-12-26-3d-unas-tips`
-  - `2026-12-26-3d-spa-tips`
-  - `2026-12-26-3d-medico-tips`
-  - `2026-12-26-3d-psicologia-tips`
-  - `2026-12-26-3d-nutricion-tips`
-  - `2026-12-26-3d-tatuaje-tips`
-  - `2026-12-26-3d-canina-tips`
-  - `2026-12-26-3d-veterinaria-tips`
-  - `2026-12-26-3d-tutor-tips`
-  - `2026-12-26-3d-entrenador-tips`
-  - `2026-12-26-3d-consultor-tips`
-  - `2026-12-26-3d-otro-tips`
-3. Para cada uno revisa el campo del texto de la publicación (`texto`): debe decir **«1 mes gratis»** y no «7 días».
-4. Revisa también que el archivo de video sea el nuevo (fecha de subida o de actualización del 2026-12-29/30).
+1. Revisa en Instagram y TikTok (solo contenido **público**) los Reels de los últimos 7 días sobre: agenda de citas, citas por WhatsApp,
+   negocios con citas (barberías, uñas, dentistas, spas, psicólogos, veterinarias, entrenadores), tips para emprendedores y datos curiosos.
+2. Elige los 10 con más vistas o compartidos. De cada uno anota: link, cuenta, vistas/likes/compartidos, **el gancho de los primeros 3 segundos**
+   (texto exacto), el formato (3D, caricatura, persona a cámara, pantalla, historia…), duración y por qué crees que funcionó.
+3. Agrega los 3 Reels de @confirmapp.mx con mejor y peor resultado de la semana (vistas, compartidos, guardados, retención si la ves).
+4. Escribe todo en el archivo `tendencias.md` en la raíz de este repo (`la938474/confirmapp-fabrica`, rama main), reemplazando la semana anterior.
+   Primera línea: `Semana: AAAA-MM-DD a AAAA-MM-DD`.
+**No tocar:** ningún otro archivo del repo. No copies videos ni descargues contenido de otras cuentas; solo links y notas.
+**Cómo verificar:** `tendencias.md` existe en main con fecha de esta semana y 10 + 3 entradas.
 
-**No tocar:** el horario de publicación (9:00, 14:00 y 20:00), el orden de la cola ni los videos ya publicados.
+### 3. Contestar mensajes directos con borrador para que Luis apruebe (Instagram y Facebook de Confirmapp)
+**Para qué:** lo que hace Muse en el primer video: leer la solicitud, redactar la respuesta y que Luis solo toque «Aceptar».
+**Pasos:**
+1. Cuando llegue un DM o solicitud de mensaje a @confirmapp.mx o a la página Confirmapp, prepara un borrador con este tono: cercano, español de México,
+   corto. Datos permitidos: confirma citas por WhatsApp un día antes, Autoagenda, ConfirChat IA, Magic, perfil público, **1 mes gratis sin tarjeta**,
+   planes desde $149 al mes, confirmapp.com.mx.
+2. No inventes funciones, precios, descuentos ni resultados. Si preguntan algo que no sabes, el borrador dice que Luis les responde.
+3. Los mensajes de quien comentó «PRUEBA» ya los contesta la máquina de redes: no los dupliques.
+**No tocar:** no envíes nada sin la aprobación de Luis. No pidas contraseñas ni datos de tarjeta.
+**Cómo verificar:** Luis ve los borradores listos para aprobar.
 
-**Cómo verificar / qué reportar:**
-- Si los 59 ya tienen «1 mes gratis» → muévela a «Hechas».
-- Si alguno sigue con «7 días» (el importador no reemplazó) → muévela a «Bloqueadas» con la lista de ids que siguen viejos
-  y cómo decide el importador si un video es nuevo (por id, por fecha o por otra cosa). Claude los volverá a subir.
-  Mientras tanto, **pausa** (no borres) esos ids para que no se publiquen con «7 días».
+### 4. Público de anuncios con datos propios (Meta Ads) — solo si Luis decide anunciarse
+**Pasos:**
+1. En el Administrador de anuncios crea públicos personalizados con fuentes **propias**: personas que interactuaron con @confirmapp.mx y la página
+   (últimos 365 días), quienes vieron el 50 % o más de los Reels, y visitantes de confirmapp.com.mx si ya hay píxel.
+2. Con esos públicos crea un público similar (lookalike) del 1 % en México.
+3. Deja los públicos creados **sin campaña ni presupuesto**; Luis decide cuándo y cuánto gastar.
+**No tocar:** no subas listas de seguidores de otras cuentas ni correos o teléfonos obtenidos con scraping (ver nota abajo).
+**Cómo verificar:** los públicos aparecen en «Públicos» con su tamaño estimado.
+
+> **Nota:** la parte del tercer video (sacar la lista de seguidores de la competencia, con sus correos y teléfonos, para escribirles
+> a todos o subirla a Meta) no se hace: va contra las reglas de Instagram y Meta (se puede cerrar la cuenta) y contra la ley
+> de protección de datos personales en México, porque esas personas no dieron permiso. La tarea 4 logra lo mismo con datos propios.
 
 ## Hechas
 - 2027-01-01 (Claude, sin Muse): tarea 1 contestada revisando la base: el importador **ignora** un id que ya existe. Los 51 videos

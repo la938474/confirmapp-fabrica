@@ -139,7 +139,8 @@ uno ya importado hay que usar un id nuevo.
 
 ## Pasos de cada día
 1. `git pull` en `main`.
-2. Leer `resumen.json` (lo guarda GitHub cada hora desde Supabase; `leido` dice cuándo) y `historial.json`.
+2. Si existe `tendencias.md` (lo escribe Muse cada lunes), úsalo para elegir ganchos y formatos de la semana
+   (inspiración, nunca copiar ni nombrar otras cuentas). Leer `resumen.json` (lo guarda GitHub cada hora desde Supabase; `leido` dice cuándo) y `historial.json`.
    Si `resumen.json` no existe o tiene más de 6 horas, se toma como "no se pudo leer".
    - Si `pendientes_por_publicar` es **9 o más**: no hagas videos hoy (ya hay 3 días en fila).
    - Si no: haz **3 videos**.
