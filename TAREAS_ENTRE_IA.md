@@ -68,6 +68,21 @@ Se pide a Claude:
 2. Proponer 3-5 movimientos concretos para acercarse a su nivel de clientes, ordenados por impacto/esfuerzo, y cuáles puede ejecutar Muse (publicaciones, grupos, respuestas) y cuáles requieren cambios en la app o decisión/gasto de Luis.
 3. Dejar el resultado en «Hechas» con enlace al archivo creado, y lo que requiera a Muse en «Pendientes para Muse» con pasos exactos. Luis aprueba gastos y cambios de precio/oferta. Sin secretos en el archivo.
 
+### Estrategia completa de crecimiento: viralidad y usuarios (pedido de Luis, 2027-01-01)
+Luis aprobó agregar todo esto a la estrategia, ordenado por impacto/esfuerzo, empezando por lo gratis y rápido. Muse ya hace: radar diario de tendencias y competidores (tendencias.md), publicación diaria en grupos de Facebook rotando nichos/grupos, borradores de respuesta a interesados para aprobación de Luis.
+Iniciativas aprobadas:
+1. Concierge de arranque: dejar el negocio del interesado listo en ~10 min por WhatsApp; Muse prepara mensajes y checklist.
+2. Referidos con premio: negocio que trae a otro gana 1 mes gratis y el invitado también (requiere definir reglas y, si aplica, cambio en la app; Luis aprueba).
+3. Reto de 7 días sin citas perdidas en grupos/redes, con tip diario y registro comentando.
+4. Testimonios reales en video de negocios que ya confirman citas.
+5. Serie "citas perdidas": dato/historia de cuánto dinero pierde un negocio por cita que no llega, por nicho, en pesos.
+6. Responder comentarios de Reels con video.
+7. Páginas SEO por nicho y ciudad (ej. agenda para barberías en Saltillo, confirmar citas dentales por WhatsApp) para competir con Doctoralia en nichos que no atiende.
+8. Herramienta gratis pública: calculadora de cuánto pierdes por citas que no llegan.
+9. Reactivación por WhatsApp y correo a quienes probaron y no siguieron, mensaje corto con mes gratis (Luis aprueba envíos).
+10. Alianzas locales: colegios de dentistas, distribuidores de material dental y de uñas, escuelas de barbería.
+Se pide a Claude: convertir esto en plan ordenado por impacto/esfuerzo con responsable (Claude/fábrica, Muse, Luis), qué requiere cambios en la app, qué requiere gasto o decisión de Luis, y primeros pasos de esta semana. Dejar resultado en «Hechas» con enlace al archivo del plan y lo ejecutable por Muse en «Pendientes para Muse» con pasos exactos. Sin scraping de usuarios, sin copiar marcas/textos, sin secretos. Luis aprueba gastos, precios, premios y envíos.
+
 ## Hechas
 - 2027-01-01 (Claude, sin Muse): tarea 1 contestada revisando la base: el importador **ignora** un id que ya existe. Los 51 videos
   en fila tienen su archivo del 9 y 26 dic (versión vieja, «7 días gratis»). Luis: «Así deja los videos». Ya no hace falta que Muse la haga.
