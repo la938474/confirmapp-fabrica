@@ -83,6 +83,18 @@ Iniciativas aprobadas:
 10. Alianzas locales: colegios de dentistas, distribuidores de material dental y de uñas, escuelas de barbería.
 Se pide a Claude: convertir esto en plan ordenado por impacto/esfuerzo con responsable (Claude/fábrica, Muse, Luis), qué requiere cambios en la app, qué requiere gasto o decisión de Luis, y primeros pasos de esta semana. Dejar resultado en «Hechas» con enlace al archivo del plan y lo ejecutable por Muse en «Pendientes para Muse» con pasos exactos. Sin scraping de usuarios, sin copiar marcas/textos, sin secretos. Luis aprueba gastos, precios, premios y envíos.
 
+### Aumentar vistas de Reels con datos reales de @confirmapp.mx (pedido de Luis, 2027-01-02)
+Luis conectó Instagram a Muse el 2027-01-02. Datos reales últimos 30 días: Reel de bodas 1,245 Views y 58 likes; estética canina 330 Views; los demás anuncios animados 115-165 Views y casi sin comentarios. Todos abren con «¿Sabías que…?» y suenan a anuncio de software.
+Luis aprobó agregar todo esto a la estrategia:
+1. Historias comparativas por nicho: dos negocios iguales (manicuristas, barbería, dentistas), uno pierde clientes por no confirmar y el otro llena su agenda. Gancho de 3 segundos, bucle abierto, cierre con palabra clave PRUEBA.
+2. Dolor en pesos: «perdiste $1,500 esta semana por 3 citas que no llegaron», número concreto en los primeros 3 segundos con texto grande en pantalla.
+3. Series por nicho con nombre («Citas perdidas: uñas», «Citas perdidas: barberías») para que la gente siga la serie.
+4. Responder comentarios de Reels con video; cada duda real se vuelve Reel nuevo.
+5. Videos guardables/compartibles: checklist corta tipo «3 cosas si abriera hoy mi negocio de citas».
+6. Dejar de abrir con «¿Sabías que…?»: gancho directo tipo «Son las 11 de la noche y una clienta quiere cita. Tu negocio está cerrado.»
+7. Páginas SEO por nicho y ciudad y calculadora gratis de citas perdidas (ya en la estrategia completa; priorizarlas).
+Se pide a Claude: meter estos formatos en las instrucciones de la fábrica para los videos nuevos, usar tendencias.md diario de Muse, y dejar en «Hechas» qué cambió y qué videos nuevos salen primero. Muse ya incluye en el radar diario los números reales de @confirmapp.mx ahora que Instagram está conectado. Sin copiar videos/textos de otras cuentas, sin secretos. Luis aprueba gastos, precios y envíos.
+
 ## Hechas
 - 2027-01-01 (Claude, sin Muse): tarea 1 contestada revisando la base: el importador **ignora** un id que ya existe. Los 51 videos
   en fila tienen su archivo del 9 y 26 dic (versión vieja, «7 días gratis»). Luis: «Así deja los videos». Ya no hace falta que Muse la haga.
