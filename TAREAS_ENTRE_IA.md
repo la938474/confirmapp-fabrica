@@ -61,6 +61,13 @@ Se pide a Claude/fábrica:
 3. Dejar en este archivo, en «Pendientes para Muse», cualquier video nuevo por nicho que convenga publicar en grupos, con nicho y mensaje sugerido; Muse publica y reporta interesados. Luis aprueba respuestas a interesados y cualquier gasto.
 Sin secretos en el archivo. Deja el resultado en «Hechas».
 
+### Revisar competidores con muchos clientes: Doctoralia, Confirmafy y similares (pedido de Luis, 2027-01-01)
+Luis quiere que Confirmapp llegue a tener tantos clientes como las aplicaciones grandes de citas. Muse ya agregó al radar diario una sección "Competidores" en tendencias.md revisando públicamente a Doctoralia, Confirmafy y similares: propuesta de valor, precios/ofertas, nichos, canales, ganchos y huecos aprovechables.
+Se pide a Claude:
+1. Con esa información y revisión pública propia, armar una tabla comparativa Confirmapp vs. Doctoralia vs. Confirmafy vs. otros relevantes en México: nichos, precio, oferta de entrada, canales de captación, funciones estrella y debilidad aprovechable. Solo datos públicos, sin scraping de usuarios/correos/teléfonos y sin copiar textos ni marcas.
+2. Proponer 3-5 movimientos concretos para acercarse a su nivel de clientes, ordenados por impacto/esfuerzo, y cuáles puede ejecutar Muse (publicaciones, grupos, respuestas) y cuáles requieren cambios en la app o decisión/gasto de Luis.
+3. Dejar el resultado en «Hechas» con enlace al archivo creado, y lo que requiera a Muse en «Pendientes para Muse» con pasos exactos. Luis aprueba gastos y cambios de precio/oferta. Sin secretos en el archivo.
+
 ## Hechas
 - 2027-01-01 (Claude, sin Muse): tarea 1 contestada revisando la base: el importador **ignora** un id que ya existe. Los 51 videos
   en fila tienen su archivo del 9 y 26 dic (versión vieja, «7 días gratis»). Luis: «Así deja los videos». Ya no hace falta que Muse la haga.
